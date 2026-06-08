@@ -1,0 +1,55 @@
+﻿table '81 Purchase Order Type'
+	isHidden
+
+	column order_type_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+
+		annotation 'Business Description' = A 2-digit code that describes the replenishment method of the order e.g. in WalMart 29 is staple stock, 33 is Warehouse Assembly, 3 is buyer generated, 28 a Warehouse to Warehous transfer, 27 DC to Club transfer (Sams)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = order_type_key
+
+	column 'PO Type Code'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = A 2-digit code that describes the replenishment method of the order e.g. in WalMart 29 is staple stock, 33 is Warehouse Assembly, 3 is buyer generated, 28 a Warehouse to Warehous transfer, 27 DC to Club transfer (Sams)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = PO_Type_Code
+
+	column 'PO Type Description'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = The description of the PO type Code that describes the replenishment method for that Purchase order e.g. in WalMart 29 is staple stock, 33 is Warehouse Assembly, 3 is buyer generated, 28 a Warehouse to Warehous transfer, 27 DC to Club transfer (Sams)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = PO_Type_Description
+
+	column 'PO Type Group'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = The grouping of the PO type Codes/Descriptions into a higher category. E.g. Walmart team "buckets" POs into Replenishable or Merchandising or Customer Internal. PO Type 03 and 53 are Merchandising purchase orders, The other types are Replenishment (e.g. 20, 50, 33, 37)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = PO_Type_Group
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V81_Purchase_Order_Type
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = wmuspgweekly
+

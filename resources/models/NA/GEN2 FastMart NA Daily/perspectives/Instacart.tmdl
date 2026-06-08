@@ -1,0 +1,704 @@
+﻿perspective Instacart
+
+	perspectiveTable '00 Measures'
+
+		perspectiveMeasure '$ Sales'
+
+		perspectiveMeasure '$ Sales IYA'
+
+		perspectiveMeasure '$ Sales YA'
+
+		perspectiveMeasure 'Absolute Lost Units'
+
+		perspectiveMeasure 'Custom Store Measure Real 01'
+
+		perspectiveMeasure 'Custom Store Measure Real 03'
+
+		perspectiveMeasure 'Custom Store Measure Real 04'
+
+		perspectiveMeasure 'Custom Store Measure Real 08'
+
+		perspectiveMeasure 'Custom Store Measure Real 12 Avg'
+
+		perspectiveMeasure 'Custom Store Measure Real 13 Avg'
+
+		perspectiveMeasure custom_store_measure_501_text
+
+		perspectiveMeasure custom_store_measure_502_text
+
+		perspectiveMeasure custom_store_measure_503_text
+
+		perspectiveMeasure custom_store_measure_504_text
+
+		perspectiveMeasure custom_store_measure_505_text
+
+		perspectiveMeasure custom_store_measure_506_text
+
+		perspectiveMeasure custom_store_measure_507_text
+
+		perspectiveMeasure custom_store_measure_508_text
+
+		perspectiveMeasure custom_store_measure_509_text
+
+		perspectiveMeasure custom_store_measure_510_text
+
+		perspectiveMeasure custom_store_measure_511_text
+
+		perspectiveMeasure custom_store_measure_512_text
+
+		perspectiveMeasure 'Lost Opportunity Units'
+
+		perspectiveMeasure 'P&G Dollar Share'
+
+		perspectiveMeasure 'P&G Dollar Share CYA'
+
+		perspectiveMeasure 'P&G Dollar Share IYA'
+
+		perspectiveMeasure 'P&G Dollar Share YA'
+
+		perspectiveMeasure 'Replaced Dollars'
+
+		perspectiveMeasure 'Replaced Units'
+
+		perspectiveMeasure 'Retailer Store Out of Stock Lost Sales $ Sum'
+
+		perspectiveMeasure 'Unit Sales'
+
+		perspectiveMeasure 'Unit Sales YA'
+
+		perspectiveMeasure 'Value Share'
+
+	perspectiveTable '10 Data Provider'
+
+		perspectiveColumn 'Source System ID'
+
+	perspectiveTable '20 Time'
+
+		perspectiveColumn '# of days in Month (445)'
+
+		perspectiveColumn '# of days in Month (Cust)'
+
+		perspectiveColumn '# of days in Month (Mkt)'
+
+		perspectiveColumn '# of days in Month (Real)'
+
+		perspectiveColumn '# of days in Quarter (445)'
+
+		perspectiveColumn '# of days in Quarter (Cust)'
+
+		perspectiveColumn '# of days in Quarter (Mkt)'
+
+		perspectiveColumn '# of days in Quarter (Real)'
+
+		perspectiveColumn '# of days in Week (445)'
+
+		perspectiveColumn '# of days in Week (Cust)'
+
+		perspectiveColumn '# of days in Week (Mkt)'
+
+		perspectiveColumn '# of days in Year (445)'
+
+		perspectiveColumn '# of days in Year (Cust)'
+
+		perspectiveColumn '# of days in Year (Mkt)'
+
+		perspectiveColumn '# of days in Year (Real)'
+
+		perspectiveColumn 'Cal Month (Cust)'
+
+		perspectiveColumn 'Cal Month (Mkt)'
+
+		perspectiveColumn 'Cal Quarter (Cust)'
+
+		perspectiveColumn 'Cal Quarter (Mkt)'
+
+		perspectiveColumn 'Cal Week (Cust)'
+
+		perspectiveColumn 'Cal Week (Mkt)'
+
+		perspectiveColumn 'Cal Year (Cust)'
+
+		perspectiveColumn 'Cal Year (Mkt)'
+
+		perspectiveColumn 'Cal Year Order Name (Cust)'
+
+		perspectiveColumn 'Cal Year Order Name (Mkt)'
+
+		perspectiveColumn 'Customer Name (Time)'
+
+		perspectiveColumn data_provider_key
+
+		perspectiveColumn 'Day (445)'
+
+		perspectiveColumn 'Day (Cust)'
+
+		perspectiveColumn 'Day (Mkt)'
+
+		perspectiveColumn 'Day (Real)'
+
+		perspectiveColumn 'Day Date (445)'
+
+		perspectiveColumn 'Day Date (Cust)'
+
+		perspectiveColumn 'Day Date (Mkt)'
+
+		perspectiveColumn 'Day Date (Real)'
+
+		perspectiveColumn 'Day of Month (445)'
+
+		perspectiveColumn 'Day of Month (Cust)'
+
+		perspectiveColumn 'Day of Month (Mkt)'
+
+		perspectiveColumn 'Day of Month (Real)'
+
+		perspectiveColumn 'Day of Quarter (445)'
+
+		perspectiveColumn 'Day of Quarter (Cust)'
+
+		perspectiveColumn 'Day of Quarter (Mkt)'
+
+		perspectiveColumn 'Day of Quarter (Real)'
+
+		perspectiveColumn 'Day of Week (445)'
+
+		perspectiveColumn 'Day of Week (Cust)'
+
+		perspectiveColumn 'Day of Week (Mkt)'
+
+		perspectiveColumn 'Day of Year (445)'
+
+		perspectiveColumn 'Day of Year (Cust)'
+
+		perspectiveColumn 'Day of Year (Mkt)'
+
+		perspectiveColumn 'Day of Year (Real)'
+
+		perspectiveColumn 'Day Order (445)'
+
+		perspectiveColumn 'Day Order (Cust)'
+
+		perspectiveColumn 'Day Order (Mkt)'
+
+		perspectiveColumn 'Day Order (Real)'
+
+		perspectiveColumn day_date
+
+		perspectiveColumn day_date_364
+
+		perspectiveColumn day_date_365
+
+		perspectiveColumn dp_time_key
+
+		perspectiveColumn dp_time_key_364
+
+		perspectiveColumn dp_time_key_365
+
+		perspectiveColumn 'Month (445)'
+
+		perspectiveColumn 'Month (Cust)'
+
+		perspectiveColumn 'Month (Mkt)'
+
+		perspectiveColumn 'Month (Real)'
+
+		perspectiveColumn 'Month Abbr (445)'
+
+		perspectiveColumn 'Month Abbr (Cust)'
+
+		perspectiveColumn 'Month Abbr (Mkt)'
+
+		perspectiveColumn 'Month Abbr (Real)'
+
+		perspectiveColumn 'Month End Date (445)'
+
+		perspectiveColumn 'Month End Date (Cust)'
+
+		perspectiveColumn 'Month End Date (Mkt)'
+
+		perspectiveColumn 'Month End Date (Real)'
+
+		perspectiveColumn 'Month Name (445)'
+
+		perspectiveColumn 'Month Name (Cust)'
+
+		perspectiveColumn 'Month Name (Mkt)'
+
+		perspectiveColumn 'Month Name (Real)'
+
+		perspectiveColumn 'Month of Quarter (445)'
+
+		perspectiveColumn 'Month of Quarter (Cust)'
+
+		perspectiveColumn 'Month of Quarter (Mkt)'
+
+		perspectiveColumn 'Month of Quarter (Real)'
+
+		perspectiveColumn 'Month of Year (445)'
+
+		perspectiveColumn 'Month of Year (Cust)'
+
+		perspectiveColumn 'Month of Year (Mkt)'
+
+		perspectiveColumn 'Month of Year (Real)'
+
+		perspectiveColumn 'Month Order (445)'
+
+		perspectiveColumn 'Month Order (Cust)'
+
+		perspectiveColumn 'Month Order (Mkt)'
+
+		perspectiveColumn 'Month Order (Real)'
+
+		perspectiveColumn 'Month Start Date (445)'
+
+		perspectiveColumn 'Month Start Date (Cust)'
+
+		perspectiveColumn 'Month Start Date (Mkt)'
+
+		perspectiveColumn 'Month Start Date (Real)'
+
+		perspectiveColumn 'PG Month (445)'
+
+		perspectiveColumn 'PG Month (Cust)'
+
+		perspectiveColumn 'PG Month (Mkt)'
+
+		perspectiveColumn 'PG Month (Real)'
+
+		perspectiveColumn 'PG Quarter (445)'
+
+		perspectiveColumn 'PG Quarter (Cust)'
+
+		perspectiveColumn 'PG Quarter (Mkt)'
+
+		perspectiveColumn 'PG Quarter (Real)'
+
+		perspectiveColumn 'PG Week (445)'
+
+		perspectiveColumn 'PG Week (Cust)'
+
+		perspectiveColumn 'PG Week (Mkt)'
+
+		perspectiveColumn 'PG Year (445)'
+
+		perspectiveColumn 'PG Year (Cust)'
+
+		perspectiveColumn 'PG Year (Mkt)'
+
+		perspectiveColumn 'PG Year (Real)'
+
+		perspectiveColumn 'PG Year Order Name (445)'
+
+		perspectiveColumn 'PG Year Order Name (Cust)'
+
+		perspectiveColumn 'PG Year Order Name (Mkt)'
+
+		perspectiveColumn 'PG Year Order Name (Real)'
+
+		perspectiveColumn 'Quarter (445)'
+
+		perspectiveColumn 'Quarter (Cust)'
+
+		perspectiveColumn 'Quarter (Mkt)'
+
+		perspectiveColumn 'Quarter (Real)'
+
+		perspectiveColumn 'Quarter Abbr (445)'
+
+		perspectiveColumn 'Quarter Abbr (Cust)'
+
+		perspectiveColumn 'Quarter Abbr (Mkt)'
+
+		perspectiveColumn 'Quarter Abbr (Real)'
+
+		perspectiveColumn 'Quarter End Date (445)'
+
+		perspectiveColumn 'Quarter End Date (Cust)'
+
+		perspectiveColumn 'Quarter End Date (Mkt)'
+
+		perspectiveColumn 'Quarter End Date (Real)'
+
+		perspectiveColumn 'Quarter Start Date (445)'
+
+		perspectiveColumn 'Quarter Start Date (Cust)'
+
+		perspectiveColumn 'Quarter Start Date (Mkt)'
+
+		perspectiveColumn 'Quarter Start Date (Real)'
+
+		perspectiveColumn 'Source System ID (Time)'
+
+		perspectiveColumn 'Store Inv Day Order (445)'
+
+		perspectiveColumn 'Store Inv Day Order (Cust)'
+
+		perspectiveColumn 'Store Inv Day Order (Mkt)'
+
+		perspectiveColumn 'Store Inv Day Order (Real)'
+
+		perspectiveColumn 'Store Inv Week Order (445)'
+
+		perspectiveColumn 'Store Inv Week Order (Cust)'
+
+		perspectiveColumn 'Store Inv Week Order (Mkt)'
+
+		perspectiveColumn 'Week (445)'
+
+		perspectiveColumn 'Week (Cust)'
+
+		perspectiveColumn 'Week (Mkt)'
+
+		perspectiveColumn 'Week Abbr (445)'
+
+		perspectiveColumn 'Week Abbr (Cust)'
+
+		perspectiveColumn 'Week Abbr (Mkt)'
+
+		perspectiveColumn 'Week End Date (445)'
+
+		perspectiveColumn 'Week End Date (Cust)'
+
+		perspectiveColumn 'Week End Date (Mkt)'
+
+		perspectiveColumn 'Week ending Fri (445)'
+
+		perspectiveColumn 'Week ending Mon (445)'
+
+		perspectiveColumn 'Week ending Sat (445)'
+
+		perspectiveColumn 'Week ending Sun (445)'
+
+		perspectiveColumn 'Week ending Thu (445)'
+
+		perspectiveColumn 'Week ending Tue (445)'
+
+		perspectiveColumn 'Week ending Wed (445)'
+
+		perspectiveColumn 'Week of Month (445)'
+
+		perspectiveColumn 'Week of Month (Cust)'
+
+		perspectiveColumn 'Week of Month (Mkt)'
+
+		perspectiveColumn 'Week of Quarter (445)'
+
+		perspectiveColumn 'Week of Quarter (Cust)'
+
+		perspectiveColumn 'Week of Quarter (Mkt)'
+
+		perspectiveColumn 'Week of Year (445)'
+
+		perspectiveColumn 'Week of Year (Cust)'
+
+		perspectiveColumn 'Week of Year (Mkt)'
+
+		perspectiveColumn 'Week Order (445)'
+
+		perspectiveColumn 'Week Order (Cust)'
+
+		perspectiveColumn 'Week Order (Mkt)'
+
+		perspectiveColumn 'Week Start Date (445)'
+
+		perspectiveColumn 'Week Start Date (Cust)'
+
+		perspectiveColumn 'Week Start Date (Mkt)'
+
+		perspectiveColumn 'Weekday Long Name (445)'
+
+		perspectiveColumn 'Weekday Long Name (Cust)'
+
+		perspectiveColumn 'Weekday Long Name (Mkt)'
+
+		perspectiveColumn 'Weekday Long Name (Real)'
+
+		perspectiveColumn 'Weekday Name (445)'
+
+		perspectiveColumn 'Weekday Name (Cust)'
+
+		perspectiveColumn 'Weekday Name (Mkt)'
+
+		perspectiveColumn 'Weekday Name (Real)'
+
+		perspectiveColumn 'Whse Inv Day Order (445)'
+
+		perspectiveColumn 'Whse Inv Day Order (Cust)'
+
+		perspectiveColumn 'Whse Inv Day Order (Mkt)'
+
+		perspectiveColumn 'Whse Inv Day Order (Real)'
+
+		perspectiveColumn 'Whse Inv Week Order (445)'
+
+		perspectiveColumn 'Whse Inv Week Order (Cust)'
+
+		perspectiveColumn 'Whse Inv Week Order (Mkt)'
+
+		perspectiveColumn 'Year (445)'
+
+		perspectiveColumn 'Year (Cust)'
+
+		perspectiveColumn 'Year (Mkt)'
+
+		perspectiveColumn 'Year (Real)'
+
+		perspectiveColumn 'Year Abbr (445)'
+
+		perspectiveColumn 'Year Abbr (Cust)'
+
+		perspectiveColumn 'Year Abbr (Mkt)'
+
+		perspectiveColumn 'Year Abbr (Real)'
+
+		perspectiveColumn 'Year End Date (445)'
+
+		perspectiveColumn 'Year End Date (Cust)'
+
+		perspectiveColumn 'Year End Date (Mkt)'
+
+		perspectiveColumn 'Year End Date (Real)'
+
+		perspectiveColumn 'Year Order Name (445)'
+
+		perspectiveColumn 'Year Order Name (Cust)'
+
+		perspectiveColumn 'Year Order Name (Mkt)'
+
+		perspectiveColumn 'Year Order Name (Real)'
+
+		perspectiveColumn 'Year Start Date (445)'
+
+		perspectiveColumn 'Year Start Date (Cust)'
+
+		perspectiveColumn 'Year Start Date (Mkt)'
+
+		perspectiveColumn 'Year Start Date (Real)'
+
+	perspectiveTable '21 Time Rolling (Cust)'
+
+		perspectiveColumn '# of days in period (Cust)'
+
+		perspectiveColumn 'Customer Name (Time Rolling (Cust))'
+
+		perspectiveColumn data_provider_key
+
+		perspectiveColumn day_date
+
+		perspectiveColumn dp_time_key
+
+		perspectiveColumn dp_time_key_ya
+
+		perspectiveColumn 'End Date (Cust)'
+
+		perspectiveColumn 'Order (Cust)'
+
+		perspectiveColumn 'Period Name (Cust)'
+
+		perspectiveColumn 'Period Name for YA (Cust)'
+
+		perspectiveColumn 'Period Type (Cust)'
+
+		perspectiveColumn 'Sort (Cust)'
+
+		perspectiveColumn 'Source System ID (Time Rolling (Cust))'
+
+		perspectiveColumn 'Start Date (Cust)'
+
+		perspectiveColumn 'Year Indicator (Cust)'
+
+	perspectiveTable '21 Time Rolling (Mkt)'
+
+		perspectiveColumn '# of days in period (Mkt)'
+
+		perspectiveColumn 'Customer Name (Time Rolling (Mkt))'
+
+		perspectiveColumn data_provider_key
+
+		perspectiveColumn day_date
+
+		perspectiveColumn dp_time_key
+
+		perspectiveColumn dp_time_key_ya
+
+		perspectiveColumn 'End Date (Mkt)'
+
+		perspectiveColumn 'Order (Mkt)'
+
+		perspectiveColumn 'Period Name (Mkt)'
+
+		perspectiveColumn 'Period Name for YA (Mkt)'
+
+		perspectiveColumn 'Period Type (Mkt)'
+
+		perspectiveColumn 'Sort (Mkt)'
+
+		perspectiveColumn 'Source System ID (Time Rolling (Mkt))'
+
+		perspectiveColumn 'Start Date (Mkt)'
+
+		perspectiveColumn 'Year Indicator (Mkt)'
+
+	perspectiveTable '21 Time Rolling (Real)'
+
+		perspectiveColumn '# of days in period (Real)'
+
+		perspectiveColumn 'Customer Name (Time Rolling (Real))'
+
+		perspectiveColumn data_provider_key
+
+		perspectiveColumn day_date
+
+		perspectiveColumn dp_time_key
+
+		perspectiveColumn dp_time_key_ya
+
+		perspectiveColumn 'End Date (Real)'
+
+		perspectiveColumn 'Order (Real)'
+
+		perspectiveColumn 'Period Name (Real)'
+
+		perspectiveColumn 'Period Name for YA (Real)'
+
+		perspectiveColumn 'Period Type (Real)'
+
+		perspectiveColumn 'Sort (Real)'
+
+		perspectiveColumn 'Source System ID (Time Rolling (Real))'
+
+		perspectiveColumn 'Start Date (Real)'
+
+		perspectiveColumn 'Year Indicator (Real)'
+
+	perspectiveTable '31 Product'
+
+		perspectiveColumn Brand
+
+		perspectiveColumn Category
+
+		perspectiveColumn 'Cust Brand'
+
+		perspectiveColumn 'Cust Category'
+
+		perspectiveColumn 'Cust Class'
+
+		perspectiveColumn 'Cust Item Number'
+
+		perspectiveColumn 'Cust Product Group'
+
+		perspectiveColumn 'Cust Product Name'
+
+		perspectiveColumn 'Cust Sub Category'
+
+		perspectiveColumn 'Cust UPC Barcode'
+
+		perspectiveColumn 'Custom Product Attribute Text 01'
+
+		perspectiveColumn 'Market GTIN'
+
+		perspectiveColumn 'MasterMinder Product ID'
+
+		perspectiveColumn 'PG Std Brand'
+
+		perspectiveColumn 'PG Std Brand (Hier)'
+
+		perspectiveColumn 'PG Std Brand Detail (Hier)'
+
+		perspectiveColumn 'PG Std Brand Element (Hier)'
+
+		perspectiveColumn 'PG Std Case GTIN Code'
+
+		perspectiveColumn 'PG Std Category'
+
+		perspectiveColumn 'PG Std Category (Hier)'
+
+		perspectiveColumn 'PG Std Form'
+
+		perspectiveColumn 'PG Std Form (Hier)'
+
+		perspectiveColumn 'PG Std FPC'
+
+		perspectiveColumn 'PG Std Freq of Use'
+
+		perspectiveColumn 'PG Std Gender'
+
+		perspectiveColumn 'PG Std GTIN'
+
+		perspectiveColumn 'PG Std Life Cycle Stage'
+
+		perspectiveColumn 'PG Std Manufacturer'
+
+		perspectiveColumn 'PG Std Price Tier'
+
+		perspectiveColumn 'PG Std Product Form Detail'
+
+		perspectiveColumn 'PG Std Product Form Group'
+
+		perspectiveColumn 'PG Std Product Name'
+
+		perspectiveColumn 'PG Std Product Size'
+
+		perspectiveColumn 'PG Std Product Tier'
+
+		perspectiveColumn 'PG Std Product Usage'
+
+		perspectiveColumn 'PG Std Scent Detail'
+
+		perspectiveColumn 'PG Std Scent Group'
+
+		perspectiveColumn 'PG Std Sector'
+
+		perspectiveColumn 'PG Std Sector (Hier)'
+
+		perspectiveColumn 'PG Std Segment'
+
+		perspectiveColumn 'PG Std Segment (Hier)'
+
+		perspectiveColumn 'PG Std Stat Factor'
+
+		perspectiveColumn 'PG Std Sub Brand'
+
+		perspectiveColumn 'PG Std Sub Sector'
+
+		perspectiveColumn 'PG Std Sub Sector (Hier)'
+
+		perspectiveColumn 'PG Std Total Products (Hier)'
+
+		perspectiveColumn Sector
+
+		perspectiveColumn 'Sub Category'
+
+		perspectiveColumn 'Sub Sector'
+
+		perspectiveColumn UPC
+
+	perspectiveTable '61 Store'
+
+		perspectiveColumn City
+
+		perspectiveColumn 'Custom Store Attribute Text 01'
+
+		perspectiveColumn 'Custom Store Attribute Text 02'
+
+		perspectiveColumn 'Customer Banner Name'
+
+		perspectiveColumn 'MasterMinder Store ID'
+
+		perspectiveColumn State
+
+		perspectiveColumn 'Store Name'
+
+		perspectiveColumn 'Store Number'
+
+		perspectiveColumn Street
+
+		perspectiveColumn 'Warehouse Location ID'
+
+		perspectiveColumn 'Zip Code'
+
+	annotation associated_ssids = cds_4039
+
+	annotation code = P22
+

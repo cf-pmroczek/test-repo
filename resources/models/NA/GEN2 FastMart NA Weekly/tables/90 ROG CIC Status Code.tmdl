@@ -1,0 +1,18 @@
+﻿table '90 ROG CIC Status Code'
+
+	column 'ROG CIC Status Code'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumn = ROG_CIC_Status_Code
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V90_ROG_CIC_Status_Code
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = fmnaweekly
+

@@ -1,0 +1,22 @@
+﻿table '80 PO Original Delivery Deadline'
+
+	column 'PO Original Delivery Deadline'
+		dataType: dateTime
+		summarizeBy: none
+
+		annotation 'Business Description' = The original date on the Purchase Order.  In WalMart this is called the original MABD, the Must Arrive by Date on the PO.  Must Arrive by Date compliance is measured against this original Must Arrive by Date.  ***Date which should be used to join to calendar tables. So this is the date used to join the PO data to the Sales date in the POS data.***
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = PO_Original_Delivery_Deadline
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = v80_po_original_delivery_deadline
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = lumdaily
+

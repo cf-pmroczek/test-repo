@@ -1,0 +1,18 @@
+﻿table '90 Return Type Code'
+
+	column 'Return Type Code'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumn = Return_Type_Code
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V90_Return_Type_Code
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = wmuspgdaily
+

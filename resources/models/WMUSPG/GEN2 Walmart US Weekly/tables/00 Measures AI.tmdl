@@ -1,0 +1,903 @@
+﻿table '00 Measures AI'
+
+	measure 'Avg Unit Retail Price % Chg AI' = [Avg Unit Retail Price % Chg]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [Avg Unit Retail Price % Chg]
+
+	measure 'Avg Unit Retail Price AI' = [Avg Unit Retail Price]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [Avg Unit Retail Price]
+
+	measure 'Avg Unit Retail Price IYA AI' = [Avg Unit Retail Price IYA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [Avg Unit Retail Price IYA]
+
+	measure 'Avg Unit Retail Price YA AI' = [Avg Unit Retail Price YA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [Avg Unit Retail Price YA]
+
+	measure 'BIS $ Sales % Chg AI' = [BIS $ Sales % Chg]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [BIS $ Sales % Chg]
+
+	measure 'BIS $ Sales AI' = [BIS $ Sales]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [BIS $ Sales]
+
+	measure 'BIS $ Sales CYA AI' = [BIS $ Sales CYA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [BIS $ Sales CYA]
+
+	measure 'BIS $ Sales IYA AI' = [BIS $ Sales IYA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [BIS $ Sales IYA]
+
+	measure 'BIS $ Sales YA AI' = [BIS $ Sales YA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [BIS $ Sales YA]
+
+	measure 'BIS Unit Sales % Chg AI' = [BIS Unit Sales % Chg]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [BIS Unit Sales % Chg]
+
+	measure 'BIS Unit Sales AI' = [BIS Unit Sales]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [BIS Unit Sales]
+
+	measure 'BIS Unit Sales CYA AI' = [BIS Unit Sales CYA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [BIS Unit Sales CYA]
+
+	measure 'BIS Unit Sales IYA AI' = [BIS Unit Sales IYA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [BIS Unit Sales IYA]
+
+	measure 'BIS Unit Sales YA AI' = [BIS Unit Sales YA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [BIS Unit Sales YA]
+
+	measure 'Delivery $ Sales % Chg AI' = [Delivery $ Sales % Chg]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [Delivery $ Sales % Chg]
+
+	measure 'Delivery $ Sales AI' = [Delivery $ Sales]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [Delivery $ Sales]
+
+	measure 'Delivery $ Sales CYA AI' = [Delivery $ Sales CYA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [Delivery $ Sales CYA]
+
+	measure 'Delivery $ Sales IYA AI' = [Delivery $ Sales IYA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [Delivery $ Sales IYA]
+
+	measure 'Delivery $ Sales YA AI' = [Delivery $ Sales YA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [Delivery $ Sales YA]
+
+	measure 'Delivery Unit Sales % Chg AI' = [Delivery Unit Sales % Chg]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [Delivery Unit Sales % Chg]
+
+	measure 'Delivery Unit Sales AI' = [Delivery Unit Sales]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [Delivery Unit Sales]
+
+	measure 'Delivery Unit Sales CYA AI' = [Delivery Unit Sales CYA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [Delivery Unit Sales CYA]
+
+	measure 'Delivery Unit Sales IYA AI' = [Delivery Unit Sales IYA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [Delivery Unit Sales IYA]
+
+	measure 'Delivery Unit Sales YA AI' = [Delivery Unit Sales YA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [Delivery Unit Sales YA]
+
+	measure 'Digital $ Sales % Chg AI' = [Digital $ Sales % Chg]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [Digital $ Sales % Chg]
+
+	measure 'Digital $ Sales AI' = [Digital $ Sales]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [Digital $ Sales]
+
+	measure 'Digital $ Sales CYA AI' = [Digital $ Sales CYA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [Digital $ Sales CYA]
+
+	measure 'Digital $ Sales IYA AI' = [Digital $ Sales IYA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [Digital $ Sales IYA]
+
+	measure 'Digital $ Sales YA AI' = [Digital $ Sales YA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [Digital $ Sales YA]
+
+	measure 'Digital Unit Sales % Chg AI' = [Digital Unit Sales % Chg]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [Digital Unit Sales % Chg]
+
+	measure 'Digital Unit Sales AI' = [Digital Unit Sales]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [Digital Unit Sales]
+
+	measure 'Digital Unit Sales CYA AI' = [Digital Unit Sales CYA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [Digital Unit Sales CYA]
+
+	measure 'Digital Unit Sales IYA AI' = [Digital Unit Sales IYA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [Digital Unit Sales IYA]
+
+	measure 'Digital Unit Sales YA AI' = [Digital Unit Sales YA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [Digital Unit Sales YA]
+
+	measure 'Nil Pick Numerator (Qty) AI' = [Nil Pick Numerator (Qty)]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [Nil Pick Numerator (Qty)]
+
+	measure 'Nil Pick Numerator (Qty) YA AI' = [Nil Pick Numerator (Qty) YA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [Nil Pick Numerator (Qty) YA]
+
+	measure 'Nil Pick Rate AI' = [Nil Pick Rate]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [Nil Pick Rate]
+
+	measure 'Nil Pick Rate YA AI' = [Nil Pick Rate YA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [Nil Pick Rate YA]
+
+	measure 'Pickup $ Sales % Chg AI' = [Pickup $ Sales % Chg]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [Pickup $ Sales % Chg]
+
+	measure 'Pickup $ Sales AI' = [Pickup $ Sales]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [Pickup $ Sales]
+
+	measure 'Pickup $ Sales CYA AI' = [Pickup $ Sales CYA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [Pickup $ Sales CYA]
+
+	measure 'Pickup $ Sales IYA AI' = [Pickup $ Sales IYA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [Pickup $ Sales IYA]
+
+	measure 'Pickup $ Sales YA AI' = [Pickup $ Sales YA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [Pickup $ Sales YA]
+
+	measure 'Pickup Unit Sales % Chg AI' = [Pickup Unit Sales % Chg]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [Pickup Unit Sales % Chg]
+
+	measure 'Pickup Unit Sales AI' = [Pickup Unit Sales]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [Pickup Unit Sales]
+
+	measure 'Pickup Unit Sales CYA AI' = [Pickup Unit Sales CYA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [Pickup Unit Sales CYA]
+
+	measure 'Pickup Unit Sales IYA AI' = [Pickup Unit Sales IYA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [Pickup Unit Sales IYA]
+
+	measure 'Pickup Unit Sales YA AI' = [Pickup Unit Sales YA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [Pickup Unit Sales YA]
+
+	measure 'POS $ Sales % Chg AI' = [POS $ Sales % Chg]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [POS $ Sales % Chg]
+
+	measure 'POS $ Sales AI' = [POS $ Sales]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [POS $ Sales]
+
+	measure 'POS $ Sales CYA AI' = [POS $ Sales CYA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [POS $ Sales CYA]
+
+	measure 'POS $ Sales IYA AI' = [POS $ Sales IYA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [POS $ Sales IYA]
+
+	measure 'POS $ Sales YA AI' = [POS $ Sales YA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [POS $ Sales YA]
+
+	measure 'POS Unit Sales % Chg AI' = [POS Unit Sales % Chg]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [POS Unit Sales % Chg]
+
+	measure 'POS Unit Sales AI' = [POS Unit Sales]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [POS Unit Sales]
+
+	measure 'POS Unit Sales CYA AI' = [POS Unit Sales CYA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [POS Unit Sales CYA]
+
+	measure 'POS Unit Sales IYA AI' = [POS Unit Sales IYA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [POS Unit Sales IYA]
+
+	measure 'POS Unit Sales YA AI' = [POS Unit Sales YA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [POS Unit Sales YA]
+
+	measure 'Post Sub Rate AI' = [Post Sub Rate]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [Post Sub Rate]
+
+	measure 'Post Sub Rate YA AI' = [Post Sub Rate YA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [Post Sub Rate YA]
+
+	measure 'Pre Sub Rate AI' = [Pre Sub Rate]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [Pre Sub Rate]
+
+	measure 'Pre Sub Rate YA AI' = [Pre Sub Rate YA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [Pre Sub Rate YA]
+
+	measure 'S2H $ Sales % Chg AI' = [S2H $ Sales % Chg]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [S2H $ Sales % Chg]
+
+	measure 'S2H $ Sales AI' = [S2H $ Sales]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [S2H $ Sales]
+
+	measure 'S2H $ Sales CYA AI' = [S2H $ Sales CYA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [S2H $ Sales CYA]
+
+	measure 'S2H $ Sales IYA AI' = [S2H $ Sales IYA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [S2H $ Sales IYA]
+
+	measure 'S2H $ Sales YA AI' = [S2H $ Sales YA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [S2H $ Sales YA]
+
+	measure 'S2H Unit Sales % Chg AI' = [S2H Unit Sales % Chg]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [S2H Unit Sales % Chg]
+
+	measure 'S2H Unit Sales AI' = [S2H Unit Sales]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [S2H Unit Sales]
+
+	measure 'S2H Unit Sales CYA AI' = [S2H Unit Sales CYA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [S2H Unit Sales CYA]
+
+	measure 'S2H Unit Sales IYA AI' = [S2H Unit Sales IYA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [S2H Unit Sales IYA]
+
+	measure 'S2H Unit Sales YA AI' = [S2H Unit Sales YA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [S2H Unit Sales YA]
+
+	measure 'S2S $ Sales % Chg AI' = [S2S $ Sales % Chg]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [S2S $ Sales % Chg]
+
+	measure 'S2S $ Sales AI' = [S2S $ Sales]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [S2S $ Sales]
+
+	measure 'S2S $ Sales CYA AI' = [S2S $ Sales CYA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [S2S $ Sales CYA]
+
+	measure 'S2S $ Sales IYA AI' = [S2S $ Sales IYA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [S2S $ Sales IYA]
+
+	measure 'S2S $ Sales YA AI' = [S2S $ Sales YA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [S2S $ Sales YA]
+
+	measure 'S2S Unit Sales % Chg AI' = [S2S Unit Sales % Chg]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [S2S Unit Sales % Chg]
+
+	measure 'S2S Unit Sales AI' = [S2S Unit Sales]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [S2S Unit Sales]
+
+	measure 'S2S Unit Sales CYA AI' = [S2S Unit Sales CYA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [S2S Unit Sales CYA]
+
+	measure 'S2S Unit Sales IYA AI' = [S2S Unit Sales IYA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [S2S Unit Sales IYA]
+
+	measure 'S2S Unit Sales YA AI' = [S2S Unit Sales YA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [S2S Unit Sales YA]
+
+	measure 'SFS $ Sales % Chg AI' = [SFS $ Sales % Chg]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [SFS $ Sales % Chg]
+
+	measure 'SFS $ Sales AI' = [SFS $ Sales]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [SFS $ Sales]
+
+	measure 'SFS $ Sales CYA AI' = [SFS $ Sales CYA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [SFS $ Sales CYA]
+
+	measure 'SFS $ Sales IYA AI' = [SFS $ Sales IYA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [SFS $ Sales IYA]
+
+	measure 'SFS $ Sales YA AI' = [SFS $ Sales YA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [SFS $ Sales YA]
+
+	measure 'SFS Unit Sales % Chg AI' = [SFS Unit Sales % Chg]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [SFS Unit Sales % Chg]
+
+	measure 'SFS Unit Sales AI' = [SFS Unit Sales]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [SFS Unit Sales]
+
+	measure 'SFS Unit Sales CYA AI' = [SFS Unit Sales CYA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [SFS Unit Sales CYA]
+
+	measure 'SFS Unit Sales IYA AI' = [SFS Unit Sales IYA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [SFS Unit Sales IYA]
+
+	measure 'SFS Unit Sales YA AI' = [SFS Unit Sales YA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [SFS Unit Sales YA]
+
+	measure 'Traited Distribution Points % Chg AI' = [Traited Distribution Points % Chg]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [Traited Distribution Points % Chg]
+
+	measure 'Traited Distribution Points AI' = [Traited Distribution Points]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [Traited Distribution Points]
+
+	measure 'Traited Distribution Points IYA AI' = [Traited Distribution Points IYA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [Traited Distribution Points IYA]
+
+	measure 'Traited Distribution Points YA AI' = [Traited Distribution Points YA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [Traited Distribution Points YA]
+
+	measure 'WM Replen In Stock % AI' = [WM Replen In Stock %]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [WM Replen In Stock %]
+
+	measure 'WM Replen In Stock % YA AI' = [WM Replen In Stock % YA]
+		isHidden
+
+		annotation scenario = a
+
+		annotation 'scenario A' = XXXX
+
+		annotation 'scenario A XXXX' = [WM Replen In Stock % YA]
+
+	column '00 Measures AI'
+		dataType: string
+		isHidden
+		summarizeBy: none
+
+		annotation 'Business Description' = Dummy
+
+		annotation sourceColumn = 00_AI_Measures
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V00_Measures
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = wmuspgweekly
+

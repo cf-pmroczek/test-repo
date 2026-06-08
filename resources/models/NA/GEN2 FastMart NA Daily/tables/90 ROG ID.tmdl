@@ -1,0 +1,18 @@
+﻿table '90 ROG ID'
+
+	column 'ROG ID'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumn = ROG_ID
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V90_ROG_ID
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = fmnadaily
+

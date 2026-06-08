@@ -1,0 +1,18 @@
+﻿table '90 Consumer Return Scan ID'
+
+	column 'Consumer Return Scan ID'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumn = Consumer_Return_Scan_ID
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V90_Consumer_Return_Scan_ID
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = wmuspgweekly
+

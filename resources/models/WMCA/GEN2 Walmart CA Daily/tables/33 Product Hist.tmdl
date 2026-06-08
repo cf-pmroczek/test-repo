@@ -1,0 +1,58 @@
+﻿table '33 Product Hist'
+
+	column data_provider_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumnDbr = data_provider_key
+
+	column dp_time_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumnDbr = dp_time_key
+
+	column prod_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumnDbr = prod_key
+
+	column 'Retail Price'
+		dataType: decimal
+		formatString: #,##0.00
+		summarizeBy: none
+
+		annotation sourceColumnDbr = retail_price
+
+	column 'Retail Price Date'
+		dataType: dateTime
+		summarizeBy: none
+
+		annotation sourceColumnDbr = day_date
+
+	column 'Source System ID (Product Hist)'
+		dataType: string
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumnDbr = srce_sys_id
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V33_Product_Hist
+
+	annotation fromClause = wmcadaily.D_prod_scd_dim_vw;
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = wmcadaily
+

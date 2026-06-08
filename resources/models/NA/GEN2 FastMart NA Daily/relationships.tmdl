@@ -1,0 +1,3179 @@
+﻿relationship '21 Time Rolling (445).dp_time_key->20 Time.dp_time_key'
+	crossFilteringBehavior: bothDirections
+	relyOnReferentialIntegrity
+	fromColumn: '21 Time Rolling (445)'.dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship '21 Time Rolling (Cust).dp_time_key->20 Time.dp_time_key'
+	crossFilteringBehavior: bothDirections
+	relyOnReferentialIntegrity
+	fromColumn: '21 Time Rolling (Cust)'.dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship '21 Time Rolling (Mkt).dp_time_key->20 Time.dp_time_key'
+	crossFilteringBehavior: bothDirections
+	relyOnReferentialIntegrity
+	fromColumn: '21 Time Rolling (Mkt)'.dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship '21 Time Rolling (Real).dp_time_key->20 Time.dp_time_key'
+	crossFilteringBehavior: bothDirections
+	relyOnReferentialIntegrity
+	fromColumn: '21 Time Rolling (Real)'.dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship '23_Time_Sales_Forecast_DAY.dp_time_key->20 Time.dp_time_key'
+	isActive: false
+	fromColumn: 23_Time_Sales_Forecast_DAY.dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship '23_Time_Sales_Forecast_DAY.forecast_key->23 Time Sales Forecast.forecast_key'
+	isActive: false
+	fromColumn: 23_Time_Sales_Forecast_DAY.forecast_key
+	toColumn: '23 Time Sales Forecast'.forecast_key
+
+relationship '32 Product Group.prod_key->31 Product.prod_key'
+	crossFilteringBehavior: bothDirections
+	fromColumn: '32 Product Group'.prod_key
+	toColumn: '31 Product'.prod_key
+
+relationship '62 Store Group.store_key->61 Store.store_key'
+	crossFilteringBehavior: bothDirections
+	fromColumn: '62 Store Group'.store_key
+	toColumn: '61 Store'.store_key
+
+relationship 'Bridge_Store_Prod_Whse.prod_key->31 Product.prod_key'
+	isActive: false
+	fromColumn: Bridge_Store_Prod_Whse.prod_key
+	toColumn: '31 Product'.prod_key
+
+relationship 'Bridge_Store_Prod_Whse.store_key->61 Store.store_key'
+	fromColumn: Bridge_Store_Prod_Whse.store_key
+	toColumn: '61 Store'.store_key
+
+relationship 'Bridge_Store_Prod_Whse.wh_key->51 Warehouse.wh_key'
+	fromColumn: Bridge_Store_Prod_Whse.wh_key
+	toColumn: '51 Warehouse'.wh_key
+
+relationship 'Bridge_Whse_Prod_Store.store_key->61 Store.store_key'
+	fromColumn: Bridge_Whse_Prod_Store.store_key
+	toColumn: '61 Store'.store_key
+
+relationship 'Bridge_Whse_Prod_Store.wh_key->51 Warehouse.wh_key'
+	fromColumn: Bridge_Whse_Prod_Store.wh_key
+	toColumn: '51 Warehouse'.wh_key
+
+relationship 'Bridge_Whse_Prod_Store.wh_prod_key->Bridge_Whse_Prod.wh_prod_key'
+	crossFilteringBehavior: bothDirections
+	fromColumn: Bridge_Whse_Prod_Store.wh_prod_key
+	toColumn: Bridge_Whse_Prod.wh_prod_key
+
+relationship 'F_Calls.Call Recorded Date->81 Store Calls Call Recorded Date.Call Recorded Date'
+	relyOnReferentialIntegrity
+	fromColumn: F_Calls.'Call Recorded Date'
+	toColumn: '81 Store Calls Call Recorded Date'.'Call Recorded Date'
+
+relationship 'F_Calls.Call Time->81 Store Calls Call Time.Call Time'
+	relyOnReferentialIntegrity
+	fromColumn: F_Calls.'Call Time'
+	toColumn: '81 Store Calls Call Time'.'Call Time'
+
+relationship 'F_Calls.call_key->81 Store Calls.call_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Calls.call_key
+	toColumn: '81 Store Calls'.call_key
+
+relationship 'F_Calls.data_provider_key->10 Data Provider.data_provider_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Calls.data_provider_key
+	toColumn: '10 Data Provider'.data_provider_key
+
+relationship 'F_Calls.dp_time_key->20 Time.dp_time_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Calls.dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship 'F_Calls.dp_time_key->20 Time.dp_time_key_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Calls.dp_time_key
+	toColumn: '20 Time'.dp_time_key_364
+
+relationship 'F_Calls.dp_time_key->20 Time.dp_time_key_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Calls.dp_time_key
+	toColumn: '20 Time'.dp_time_key_365
+
+relationship 'F_Calls.Event ID->81 Store Calls Event ID.Event ID'
+	relyOnReferentialIntegrity
+	fromColumn: F_Calls.'Event ID'
+	toColumn: '81 Store Calls Event ID'.'Event ID'
+
+relationship 'F_Calls.prod_key->31 Product.prod_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Calls.prod_key
+	toColumn: '31 Product'.prod_key
+
+relationship 'F_Calls.retail_visit_key->81 Store Calls Call Photo Link.retail_visit_key'
+	toCardinality: many
+	fromColumn: F_Calls.retail_visit_key
+	toColumn: '81 Store Calls Call Photo Link'.retail_visit_key
+
+relationship 'F_Calls.store_key->61 Store.store_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Calls.store_key
+	toColumn: '61 Store'.store_key
+
+relationship 'F_Calls_SPC.Call Recorded Date->81 Store Calls Call Recorded Date.Call Recorded Date'
+	relyOnReferentialIntegrity
+	fromColumn: F_Calls_SPC.'Call Recorded Date'
+	toColumn: '81 Store Calls Call Recorded Date'.'Call Recorded Date'
+
+relationship 'F_Calls_SPC.Call Time->81 Store Calls Call Time.Call Time'
+	relyOnReferentialIntegrity
+	fromColumn: F_Calls_SPC.'Call Time'
+	toColumn: '81 Store Calls Call Time'.'Call Time'
+
+relationship 'F_Calls_SPC.call_key->81 Store Calls.call_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Calls_SPC.call_key
+	toColumn: '81 Store Calls'.call_key
+
+relationship 'F_Calls_SPC.data_provider_key->10 Data Provider.data_provider_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Calls_SPC.data_provider_key
+	toColumn: '10 Data Provider'.data_provider_key
+
+relationship 'F_Calls_SPC.dp_time_key->20 Time.dp_time_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Calls_SPC.dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship 'F_Calls_SPC.dp_time_key->20 Time.dp_time_key_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Calls_SPC.dp_time_key
+	toColumn: '20 Time'.dp_time_key_364
+
+relationship 'F_Calls_SPC.dp_time_key->20 Time.dp_time_key_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Calls_SPC.dp_time_key
+	toColumn: '20 Time'.dp_time_key_365
+
+relationship 'F_Calls_SPC.Event ID->81 Store Calls Event ID.Event ID'
+	relyOnReferentialIntegrity
+	fromColumn: F_Calls_SPC.'Event ID'
+	toColumn: '81 Store Calls Event ID'.'Event ID'
+
+relationship 'F_Calls_SPC.pre_dur_post->64 Pre During Post.Pre During Post'
+	relyOnReferentialIntegrity
+	fromColumn: F_Calls_SPC.pre_dur_post
+	toColumn: '64 Pre During Post'.'Pre During Post'
+
+relationship 'F_Calls_SPC.prod_key->31 Product.prod_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Calls_SPC.prod_key
+	toColumn: '31 Product'.prod_key
+
+relationship 'F_Calls_SPC.retail_visit_key->81 Store Calls Call Photo Link.retail_visit_key'
+	toCardinality: many
+	fromColumn: F_Calls_SPC.retail_visit_key
+	toColumn: '81 Store Calls Call Photo Link'.retail_visit_key
+
+relationship 'F_Calls_SPC.store_key->61 Store.store_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Calls_SPC.store_key
+	toColumn: '61 Store'.store_key
+
+relationship 'F_Calls_SPC.store_prod_group_seg_key->63 Store Product Group.group_seg_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Calls_SPC.store_prod_group_seg_key
+	toColumn: '63 Store Product Group'.group_seg_key
+
+relationship 'F_DP.Source System ID (F_DP)->10 Data Provider.Source System ID'
+	relyOnReferentialIntegrity
+	fromColumn: F_DP.'Source System ID (F_DP)'
+	toColumn: '10 Data Provider'.'Source System ID'
+
+relationship 'F_DP.Source System ID (F_DP)->31 Product.Source System ID (Product)'
+	relyOnReferentialIntegrity
+	toCardinality: many
+	fromColumn: F_DP.'Source System ID (F_DP)'
+	toColumn: '31 Product'.'Source System ID (Product)'
+
+relationship 'F_DP.Source System ID (F_DP)->51 Warehouse.Source System ID (Warehouse)'
+	relyOnReferentialIntegrity
+	toCardinality: many
+	fromColumn: F_DP.'Source System ID (F_DP)'
+	toColumn: '51 Warehouse'.'Source System ID (Warehouse)'
+
+relationship 'F_DP.Source System ID (F_DP)->61 Store.Source System ID (Store)'
+	relyOnReferentialIntegrity
+	toCardinality: many
+	fromColumn: F_DP.'Source System ID (F_DP)'
+	toColumn: '61 Store'.'Source System ID (Store)'
+
+relationship 'F_DP.Source System ID (F_DP)->71 Event.Source System ID (Event)'
+	relyOnReferentialIntegrity
+	toCardinality: many
+	fromColumn: F_DP.'Source System ID (F_DP)'
+	toColumn: '71 Event'.'Source System ID (Event)'
+
+relationship 'F_DP.Source System ID (F_DP)->72 Event (5).Source System ID (Event (5))'
+	relyOnReferentialIntegrity
+	toCardinality: many
+	fromColumn: F_DP.'Source System ID (F_DP)'
+	toColumn: '72 Event (5)'.'Source System ID (Event (5))'
+
+relationship 'F_Num_Days.data_provider_key->10 Data Provider.data_provider_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Num_Days.data_provider_key
+	toColumn: '10 Data Provider'.data_provider_key
+
+relationship 'F_Num_Days.dp_time_key->20 Time.dp_time_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Num_Days.dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship 'F_Order_Forecast.data_provider_key->10 Data Provider.data_provider_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Order_Forecast.data_provider_key
+	toColumn: '10 Data Provider'.data_provider_key
+
+relationship 'F_Order_Forecast.dp_time_key->20 Time.dp_time_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Order_Forecast.dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship 'F_Order_Forecast.dp_time_key->20 Time.dp_time_key_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Order_Forecast.dp_time_key
+	toColumn: '20 Time'.dp_time_key_364
+
+relationship 'F_Order_Forecast.dp_time_key->20 Time.dp_time_key_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Order_Forecast.dp_time_key
+	toColumn: '20 Time'.dp_time_key_365
+
+relationship 'F_Order_Forecast.forecast_key->22 Time Order Forecast.forecast_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Order_Forecast.forecast_key
+	toColumn: '22 Time Order Forecast'.forecast_key
+
+relationship 'F_Order_Forecast.prod_key->31 Product.prod_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Order_Forecast.prod_key
+	toColumn: '31 Product'.prod_key
+
+relationship 'F_Order_Forecast.store_key->51 Warehouse.wh_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Order_Forecast.store_key
+	toColumn: '51 Warehouse'.wh_key
+
+relationship 'F_PO.Custom_PO_Measure_Date_11->80 PO Date.PO Date'
+	fromColumn: F_PO.Custom_PO_Measure_Date_11
+	toColumn: '80 PO Date'.'PO Date'
+
+relationship 'F_PO.data_provider_key->10 Data Provider.data_provider_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_PO.data_provider_key
+	toColumn: '10 Data Provider'.data_provider_key
+
+relationship 'F_PO.Direct to Store Flag->80 PO Direct to Store Flag.Direct to Store Flag'
+	fromColumn: F_PO.'Direct to Store Flag'
+	toColumn: '80 PO Direct to Store Flag'.'Direct to Store Flag'
+
+relationship 'F_PO.dp_time_key->20 Time.dp_time_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_PO.dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship 'F_PO.dp_time_key->20 Time.dp_time_key_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_PO.dp_time_key
+	toColumn: '20 Time'.dp_time_key_364
+
+relationship 'F_PO.dp_time_key->20 Time.dp_time_key_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_PO.dp_time_key
+	toColumn: '20 Time'.dp_time_key_365
+
+relationship 'F_PO.order_create_dp_time_key->20 Time.dp_time_key'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_PO.order_create_dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship 'F_PO.order_create_dp_time_key->20 Time.dp_time_key_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_PO.order_create_dp_time_key
+	toColumn: '20 Time'.dp_time_key_364
+
+relationship 'F_PO.order_create_dp_time_key->20 Time.dp_time_key_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_PO.order_create_dp_time_key
+	toColumn: '20 Time'.dp_time_key_365
+
+relationship 'F_PO.order_type_key->81 Purchase Order Type.order_type_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_PO.order_type_key
+	toColumn: '81 Purchase Order Type'.order_type_key
+
+relationship 'F_PO.PO Buyer->80 PO Buyer.PO Buyer'
+	fromColumn: F_PO.'PO Buyer'
+	toColumn: '80 PO Buyer'.'PO Buyer'
+
+relationship 'F_PO.PO Create Date->80 PO Create Date.PO Create Date'
+	fromColumn: F_PO.'PO Create Date'
+	toColumn: '80 PO Create Date'.'PO Create Date'
+
+relationship 'F_PO.PO Current Cancel If Not Shipped Date->80 PO Current Cancel If Not Shipped Date.PO Current Cancel If Not Shipped Date'
+	fromColumn: F_PO.'PO Current Cancel If Not Shipped Date'
+	toColumn: '80 PO Current Cancel If Not Shipped Date'.'PO Current Cancel If Not Shipped Date'
+
+relationship 'F_PO.PO Current Delivery Deadline->80 PO Current Delivery Deadline.PO Current Delivery Deadline'
+	fromColumn: F_PO.'PO Current Delivery Deadline'
+	toColumn: '80 PO Current Delivery Deadline'.'PO Current Delivery Deadline'
+
+relationship 'F_PO.PO Delivered Date->80 PO Delivered Date.PO Delivered Date'
+	fromColumn: F_PO.'PO Delivered Date'
+	toColumn: '80 PO Delivered Date'.'PO Delivered Date'
+
+relationship 'F_PO.PO Event->80 PO Event.PO Event'
+	fromColumn: F_PO.'PO Event'
+	toColumn: '80 PO Event'.'PO Event'
+
+relationship 'F_PO.PO Line Number->80 PO Line Number.PO Line Number'
+	fromColumn: F_PO.'PO Line Number'
+	toColumn: '80 PO Line Number'.'PO Line Number'
+
+relationship 'F_PO.PO Line Status->80 PO Line Status.PO Line Status'
+	fromColumn: F_PO.'PO Line Status'
+	toColumn: '80 PO Line Status'.'PO Line Status'
+
+relationship 'F_PO.PO Number->80 PO Number.PO Number'
+	fromColumn: F_PO.'PO Number'
+	toColumn: '80 PO Number'.'PO Number'
+
+relationship 'F_PO.PO Original Delivery Deadline->80 PO Original Delivery Deadline.PO Original Delivery Deadline'
+	fromColumn: F_PO.'PO Original Delivery Deadline'
+	toColumn: '80 PO Original Delivery Deadline'.'PO Original Delivery Deadline'
+
+relationship 'F_PO.PO Status->80 PO Status.PO Status'
+	fromColumn: F_PO.'PO Status'
+	toColumn: '80 PO Status'.'PO Status'
+
+relationship 'F_PO.prod_key->31 Product.prod_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_PO.prod_key
+	toColumn: '31 Product'.prod_key
+
+relationship 'F_PO.wh_key->51 Warehouse.wh_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_PO.wh_key
+	toColumn: '51 Warehouse'.wh_key
+
+relationship 'F_PO.wh_prod_key->Bridge_Whse_Prod.wh_prod_key'
+	isActive: false
+	fromColumn: F_PO.wh_prod_key
+	toColumn: Bridge_Whse_Prod.wh_prod_key
+
+relationship 'F_PO_SWL1.Custom_PO_Measure_Date_11->80 PO Date.PO Date'
+	fromColumn: F_PO_SWL1.Custom_PO_Measure_Date_11
+	toColumn: '80 PO Date'.'PO Date'
+
+relationship 'F_PO_SWL1.data_provider_key->10 Data Provider.data_provider_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_PO_SWL1.data_provider_key
+	toColumn: '10 Data Provider'.data_provider_key
+
+relationship 'F_PO_SWL1.Direct to Store Flag->80 PO Direct to Store Flag.Direct to Store Flag'
+	fromColumn: F_PO_SWL1.'Direct to Store Flag'
+	toColumn: '80 PO Direct to Store Flag'.'Direct to Store Flag'
+
+relationship 'F_PO_SWL1.dp_time_key->20 Time.dp_time_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_PO_SWL1.dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship 'F_PO_SWL1.dp_time_key->20 Time.dp_time_key_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_PO_SWL1.dp_time_key
+	toColumn: '20 Time'.dp_time_key_364
+
+relationship 'F_PO_SWL1.dp_time_key->20 Time.dp_time_key_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_PO_SWL1.dp_time_key
+	toColumn: '20 Time'.dp_time_key_365
+
+relationship 'F_PO_SWL1.order_create_dp_time_key->20 Time.dp_time_key'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_PO_SWL1.order_create_dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship 'F_PO_SWL1.order_create_dp_time_key->20 Time.dp_time_key_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_PO_SWL1.order_create_dp_time_key
+	toColumn: '20 Time'.dp_time_key_364
+
+relationship 'F_PO_SWL1.order_create_dp_time_key->20 Time.dp_time_key_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_PO_SWL1.order_create_dp_time_key
+	toColumn: '20 Time'.dp_time_key_365
+
+relationship 'F_PO_SWL1.order_type_key->81 Purchase Order Type.order_type_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_PO_SWL1.order_type_key
+	toColumn: '81 Purchase Order Type'.order_type_key
+
+relationship 'F_PO_SWL1.PO Buyer->80 PO Buyer.PO Buyer'
+	fromColumn: F_PO_SWL1.'PO Buyer'
+	toColumn: '80 PO Buyer'.'PO Buyer'
+
+relationship 'F_PO_SWL1.PO Create Date->80 PO Create Date.PO Create Date'
+	fromColumn: F_PO_SWL1.'PO Create Date'
+	toColumn: '80 PO Create Date'.'PO Create Date'
+
+relationship 'F_PO_SWL1.PO Current Cancel If Not Shipped Date->80 PO Current Cancel If Not Shipped Date.PO Current Cancel If Not Shipped Date'
+	fromColumn: F_PO_SWL1.'PO Current Cancel If Not Shipped Date'
+	toColumn: '80 PO Current Cancel If Not Shipped Date'.'PO Current Cancel If Not Shipped Date'
+
+relationship 'F_PO_SWL1.PO Current Delivery Deadline->80 PO Current Delivery Deadline.PO Current Delivery Deadline'
+	fromColumn: F_PO_SWL1.'PO Current Delivery Deadline'
+	toColumn: '80 PO Current Delivery Deadline'.'PO Current Delivery Deadline'
+
+relationship 'F_PO_SWL1.PO Delivered Date->80 PO Delivered Date.PO Delivered Date'
+	fromColumn: F_PO_SWL1.'PO Delivered Date'
+	toColumn: '80 PO Delivered Date'.'PO Delivered Date'
+
+relationship 'F_PO_SWL1.PO Event->80 PO Event.PO Event'
+	fromColumn: F_PO_SWL1.'PO Event'
+	toColumn: '80 PO Event'.'PO Event'
+
+relationship 'F_PO_SWL1.PO Line Number->80 PO Line Number.PO Line Number'
+	fromColumn: F_PO_SWL1.'PO Line Number'
+	toColumn: '80 PO Line Number'.'PO Line Number'
+
+relationship 'F_PO_SWL1.PO Line Status->80 PO Line Status.PO Line Status'
+	fromColumn: F_PO_SWL1.'PO Line Status'
+	toColumn: '80 PO Line Status'.'PO Line Status'
+
+relationship 'F_PO_SWL1.PO Number->80 PO Number.PO Number'
+	fromColumn: F_PO_SWL1.'PO Number'
+	toColumn: '80 PO Number'.'PO Number'
+
+relationship 'F_PO_SWL1.PO Original Delivery Deadline->80 PO Original Delivery Deadline.PO Original Delivery Deadline'
+	fromColumn: F_PO_SWL1.'PO Original Delivery Deadline'
+	toColumn: '80 PO Original Delivery Deadline'.'PO Original Delivery Deadline'
+
+relationship 'F_PO_SWL1.PO Status->80 PO Status.PO Status'
+	fromColumn: F_PO_SWL1.'PO Status'
+	toColumn: '80 PO Status'.'PO Status'
+
+relationship 'F_PO_SWL1.prod_key->31 Product.prod_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_PO_SWL1.prod_key
+	toColumn: '31 Product'.prod_key
+
+relationship 'F_PO_SWL1.store_key->61 Store.store_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_PO_SWL1.store_key
+	toColumn: '61 Store'.store_key
+
+relationship 'F_PO_SWL1.wh_key->51 Warehouse.wh_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_PO_SWL1.wh_key
+	toColumn: '51 Warehouse'.wh_key
+
+relationship 'F_POS_S.business_event_key->71 Event.business_event_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S.business_event_key
+	toColumn: '71 Event'.business_event_key
+
+relationship 'F_POS_S.Cancel_When_Out_Flag->90 Cancel When Out Flag.Cancel When Out Flag'
+	fromColumn: F_POS_S.Cancel_When_Out_Flag
+	toColumn: '90 Cancel When Out Flag'.'Cancel When Out Flag'
+
+relationship 'F_POS_S.Clearance_Indicator->90 Clearance Indicator.Clearance Indicator'
+	fromColumn: F_POS_S.Clearance_Indicator
+	toColumn: '90 Clearance Indicator'.'Clearance Indicator'
+
+relationship 'F_POS_S.Custom_Store_Measure_Date_31->90 Last Order Date.Last Order Date'
+	fromColumn: F_POS_S.Custom_Store_Measure_Date_31
+	toColumn: '90 Last Order Date'.'Last Order Date'
+
+relationship 'F_POS_S.Custom_Store_Measure_Date_31->90 Presentation Stock Last Update.Presentation Stock Last Update'
+	fromColumn: F_POS_S.Custom_Store_Measure_Date_31
+	toColumn: '90 Presentation Stock Last Update'.'Presentation Stock Last Update'
+
+relationship 'F_POS_S.Custom_Store_Measure_Date_32->90 Last Received Date.Last Received Date'
+	fromColumn: F_POS_S.Custom_Store_Measure_Date_32
+	toColumn: '90 Last Received Date'.'Last Received Date'
+
+relationship 'F_POS_S.Custom_Store_Measure_Date_32->90 Store Auth First Date.Store Auth First Date'
+	fromColumn: F_POS_S.Custom_Store_Measure_Date_32
+	toColumn: '90 Store Auth First Date'.'Store Auth First Date'
+
+relationship 'F_POS_S.Custom_Store_Measure_Date_33->90 Store Auth Last Date.Store Auth Last Date'
+	fromColumn: F_POS_S.Custom_Store_Measure_Date_33
+	toColumn: '90 Store Auth Last Date'.'Store Auth Last Date'
+
+relationship 'F_POS_S.Custom_Store_Measure_Text_21->90 Auth Flag.Auth Flag'
+	fromColumn: F_POS_S.Custom_Store_Measure_Text_21
+	toColumn: '90 Auth Flag'.'Auth Flag'
+
+relationship 'F_POS_S.Custom_Store_Measure_Text_21->90 Push Only.Push Only'
+	fromColumn: F_POS_S.Custom_Store_Measure_Text_21
+	toColumn: '90 Push Only'.'Push Only'
+
+relationship 'F_POS_S.Custom_Store_Measure_Text_21->90 ROG ID.ROG ID'
+	fromColumn: F_POS_S.Custom_Store_Measure_Text_21
+	toColumn: '90 ROG ID'.'ROG ID'
+
+relationship 'F_POS_S.Custom_Store_Measure_Text_22->90 AOG Order Flag.AOG Order Flag'
+	fromColumn: F_POS_S.Custom_Store_Measure_Text_22
+	toColumn: '90 AOG Order Flag'.'AOG Order Flag'
+
+relationship 'F_POS_S.Custom_Store_Measure_Text_22->90 Item Auto Replenishment Flag.Item Auto Replenishment Flag'
+	fromColumn: F_POS_S.Custom_Store_Measure_Text_22
+	toColumn: '90 Item Auto Replenishment Flag'.'Item Auto Replenishment Flag'
+
+relationship 'F_POS_S.Custom_Store_Measure_Text_22->90 Source DC.Sourced DC or Vendor'
+	fromColumn: F_POS_S.Custom_Store_Measure_Text_22
+	toColumn: '90 Source DC'.'Sourced DC or Vendor'
+
+relationship 'F_POS_S.Custom_Store_Measure_Text_23->90 Backroom Inventory.Backroom Inventory'
+	fromColumn: F_POS_S.Custom_Store_Measure_Text_23
+	toColumn: '90 Backroom Inventory'.'Backroom Inventory'
+
+relationship 'F_POS_S.Custom_Store_Measure_Text_23->90 Delivery Type.Key'
+	fromColumn: F_POS_S.Custom_Store_Measure_Text_23
+	toColumn: '90 Delivery Type'.Key
+
+relationship 'F_POS_S.Custom_Store_Measure_Text_24->90 Item Restricted Flag.Item Restricted Flag'
+	fromColumn: F_POS_S.Custom_Store_Measure_Text_24
+	toColumn: '90 Item Restricted Flag'.'Item Restricted Flag'
+
+relationship 'F_POS_S.Custom_Store_Measure_Text_24->90 Promo Indicator.Promo Indicator'
+	fromColumn: F_POS_S.Custom_Store_Measure_Text_24
+	toColumn: '90 Promo Indicator'.'Promo Indicator'
+
+relationship 'F_POS_S.Custom_Store_Measure_Text_26->90 ROG CIC Status Code.ROG CIC Status Code'
+	fromColumn: F_POS_S.Custom_Store_Measure_Text_26
+	toColumn: '90 ROG CIC Status Code'.'ROG CIC Status Code'
+
+relationship 'F_POS_S.Custom_Store_Measure_Text_27->90 ROG UPC Status Code.ROG UPC Status Code'
+	fromColumn: F_POS_S.Custom_Store_Measure_Text_27
+	toColumn: '90 ROG UPC Status Code'.'ROG UPC Status Code'
+
+relationship 'F_POS_S.Custom_Store_Measure_Text_28->90 Corp CIC Status Code.Corp CIC Status Code'
+	fromColumn: F_POS_S.Custom_Store_Measure_Text_28
+	toColumn: '90 Corp CIC Status Code'.'Corp CIC Status Code'
+
+relationship 'F_POS_S.Custom_Store_Measure_Text_36->90 Display Item Indicator.Display Item Indicator'
+	fromColumn: F_POS_S.Custom_Store_Measure_Text_36
+	toColumn: '90 Display Item Indicator'.'Display Item Indicator'
+
+relationship 'F_POS_S.Custom_Store_Measure_Text_37->90 Presentation Type Desc.Presentation Type Desc'
+	fromColumn: F_POS_S.Custom_Store_Measure_Text_37
+	toColumn: '90 Presentation Type Desc'.'Presentation Type Desc'
+
+relationship 'F_POS_S.Custom_Store_Measure_Text_38->90 Store Auth Status Code.Store Auth Status Code'
+	fromColumn: F_POS_S.Custom_Store_Measure_Text_38
+	toColumn: '90 Store Auth Status Code'.'Store Auth Status Code'
+
+relationship 'F_POS_S.Customer_In_Stock_Flag->90 Customer In Stock Flag.Customer In Stock Flag'
+	fromColumn: F_POS_S.Customer_In_Stock_Flag
+	toColumn: '90 Customer In Stock Flag'.'Customer In Stock Flag'
+
+relationship 'F_POS_S.day_date->20 Time Test.day_date'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S.day_date
+	toColumn: '20 Time Test'.day_date
+
+relationship 'F_POS_S.day_date->20 Time Test.day_date_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S.day_date
+	toColumn: '20 Time Test'.day_date_364
+
+relationship 'F_POS_S.day_date->20 Time Test.day_date_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S.day_date
+	toColumn: '20 Time Test'.day_date_365
+
+relationship 'F_POS_S.First_Available_Date->90 First Available Date.First Available Date'
+	fromColumn: F_POS_S.First_Available_Date
+	toColumn: '90 First Available Date'.'First Available Date'
+
+relationship 'F_POS_S.Order_Book_Flag->90 Order Book Flag.Order Book Flag'
+	fromColumn: F_POS_S.Order_Book_Flag
+	toColumn: '90 Order Book Flag'.'Order Book Flag'
+
+relationship 'F_POS_S.parent_data_provider_key->10 Data Provider.data_provider_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S.parent_data_provider_key
+	toColumn: '10 Data Provider'.data_provider_key
+
+relationship 'F_POS_S.parent_dp_time_key->20 Time.dp_time_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S.parent_dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship 'F_POS_S.parent_dp_time_key->20 Time.dp_time_key_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S.parent_dp_time_key
+	toColumn: '20 Time'.dp_time_key_364
+
+relationship 'F_POS_S.parent_dp_time_key->20 Time.dp_time_key_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S.parent_dp_time_key
+	toColumn: '20 Time'.dp_time_key_365
+
+relationship 'F_POS_S.POS_Trait_Ind->90 Banner Auth Flag.Banner Auth Flag'
+	fromColumn: F_POS_S.POS_Trait_Ind
+	toColumn: '90 Banner Auth Flag'.'Banner Auth Flag'
+
+relationship 'F_POS_S.POS_Valid_Ind->90 Store Auth Flag.Store Auth Flag'
+	fromColumn: F_POS_S.POS_Valid_Ind
+	toColumn: '90 Store Auth Flag'.'Store Auth Flag'
+
+relationship 'F_POS_S.Priority->90 Priority.Priority'
+	fromColumn: F_POS_S.Priority
+	toColumn: '90 Priority'.Priority
+
+relationship 'F_POS_S.prod_key->31 Product.prod_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S.prod_key
+	toColumn: '31 Product'.prod_key
+
+relationship 'F_POS_S.Register->90 Register.Register'
+	fromColumn: F_POS_S.Register
+	toColumn: '90 Register'.Register
+
+relationship 'F_POS_S.Store_Item_Status_Code->90 Status Code.Status Code'
+	fromColumn: F_POS_S.Store_Item_Status_Code
+	toColumn: '90 Status Code'.'Status Code'
+
+relationship 'F_POS_S.Store_Item_Status_Code->90 Store Item Status Code.Store Item Status Code'
+	fromColumn: F_POS_S.Store_Item_Status_Code
+	toColumn: '90 Store Item Status Code'.'Store Item Status Code'
+
+relationship 'F_POS_S.store_prod_key->Bridge_Store_Prod_Whse.store_prod_key'
+	fromColumn: F_POS_S.store_prod_key
+	toColumn: Bridge_Store_Prod_Whse.store_prod_key
+
+relationship 'F_POS_S.Traited_Distribution_Points->90 Store Authorized.Store Authorized'
+	fromColumn: F_POS_S.Traited_Distribution_Points
+	toColumn: '90 Store Authorized'.'Store Authorized'
+
+relationship 'F_POS_S.Transaction->90 Transaction.Transaction'
+	fromColumn: F_POS_S.Transaction
+	toColumn: '90 Transaction'.Transaction
+
+relationship 'F_POS_S.Valid_Distribution_Points->90 Retail Status Active Indicator.Retail Status Active Indicator'
+	fromColumn: F_POS_S.Valid_Distribution_Points
+	toColumn: '90 Retail Status Active Indicator'.'Retail Status Active Indicator'
+
+relationship 'F_POS_S_ALL.business_event_key->71 Event.business_event_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_ALL.business_event_key
+	toColumn: '71 Event'.business_event_key
+
+relationship 'F_POS_S_ALL.Cancel_When_Out_Flag->90 Cancel When Out Flag.Cancel When Out Flag'
+	fromColumn: F_POS_S_ALL.Cancel_When_Out_Flag
+	toColumn: '90 Cancel When Out Flag'.'Cancel When Out Flag'
+
+relationship 'F_POS_S_ALL.Custom_Store_Measure_Date_31->90 Last Order Date.Last Order Date'
+	fromColumn: F_POS_S_ALL.Custom_Store_Measure_Date_31
+	toColumn: '90 Last Order Date'.'Last Order Date'
+
+relationship 'F_POS_S_ALL.Custom_Store_Measure_Date_31->90 Presentation Stock Last Update.Presentation Stock Last Update'
+	fromColumn: F_POS_S_ALL.Custom_Store_Measure_Date_31
+	toColumn: '90 Presentation Stock Last Update'.'Presentation Stock Last Update'
+
+relationship 'F_POS_S_ALL.Custom_Store_Measure_Date_32->90 Last Received Date.Last Received Date'
+	fromColumn: F_POS_S_ALL.Custom_Store_Measure_Date_32
+	toColumn: '90 Last Received Date'.'Last Received Date'
+
+relationship 'F_POS_S_ALL.Custom_Store_Measure_Date_32->90 Store Auth First Date.Store Auth First Date'
+	fromColumn: F_POS_S_ALL.Custom_Store_Measure_Date_32
+	toColumn: '90 Store Auth First Date'.'Store Auth First Date'
+
+relationship 'F_POS_S_ALL.Custom_Store_Measure_Date_33->90 Store Auth Last Date.Store Auth Last Date'
+	fromColumn: F_POS_S_ALL.Custom_Store_Measure_Date_33
+	toColumn: '90 Store Auth Last Date'.'Store Auth Last Date'
+
+relationship 'F_POS_S_ALL.Custom_Store_Measure_Text_21->90 Push Only.Push Only'
+	fromColumn: F_POS_S_ALL.Custom_Store_Measure_Text_21
+	toColumn: '90 Push Only'.'Push Only'
+
+relationship 'F_POS_S_ALL.Custom_Store_Measure_Text_21->90 ROG ID.ROG ID'
+	fromColumn: F_POS_S_ALL.Custom_Store_Measure_Text_21
+	toColumn: '90 ROG ID'.'ROG ID'
+
+relationship 'F_POS_S_ALL.Custom_Store_Measure_Text_22->90 AOG Order Flag.AOG Order Flag'
+	fromColumn: F_POS_S_ALL.Custom_Store_Measure_Text_22
+	toColumn: '90 AOG Order Flag'.'AOG Order Flag'
+
+relationship 'F_POS_S_ALL.Custom_Store_Measure_Text_22->90 Item Auto Replenishment Flag.Item Auto Replenishment Flag'
+	fromColumn: F_POS_S_ALL.Custom_Store_Measure_Text_22
+	toColumn: '90 Item Auto Replenishment Flag'.'Item Auto Replenishment Flag'
+
+relationship 'F_POS_S_ALL.Custom_Store_Measure_Text_22->90 Source DC.Sourced DC or Vendor'
+	fromColumn: F_POS_S_ALL.Custom_Store_Measure_Text_22
+	toColumn: '90 Source DC'.'Sourced DC or Vendor'
+
+relationship 'F_POS_S_ALL.Custom_Store_Measure_Text_23->90 Backroom Inventory.Backroom Inventory'
+	fromColumn: F_POS_S_ALL.Custom_Store_Measure_Text_23
+	toColumn: '90 Backroom Inventory'.'Backroom Inventory'
+
+relationship 'F_POS_S_ALL.Custom_Store_Measure_Text_23->90 Delivery Type.Key'
+	fromColumn: F_POS_S_ALL.Custom_Store_Measure_Text_23
+	toColumn: '90 Delivery Type'.Key
+
+relationship 'F_POS_S_ALL.Custom_Store_Measure_Text_24->90 Item Restricted Flag.Item Restricted Flag'
+	fromColumn: F_POS_S_ALL.Custom_Store_Measure_Text_24
+	toColumn: '90 Item Restricted Flag'.'Item Restricted Flag'
+
+relationship 'F_POS_S_ALL.Custom_Store_Measure_Text_24->90 Promo Indicator.Promo Indicator'
+	fromColumn: F_POS_S_ALL.Custom_Store_Measure_Text_24
+	toColumn: '90 Promo Indicator'.'Promo Indicator'
+
+relationship 'F_POS_S_ALL.Custom_Store_Measure_Text_26->90 ROG CIC Status Code.ROG CIC Status Code'
+	fromColumn: F_POS_S_ALL.Custom_Store_Measure_Text_26
+	toColumn: '90 ROG CIC Status Code'.'ROG CIC Status Code'
+
+relationship 'F_POS_S_ALL.Custom_Store_Measure_Text_27->90 ROG UPC Status Code.ROG UPC Status Code'
+	fromColumn: F_POS_S_ALL.Custom_Store_Measure_Text_27
+	toColumn: '90 ROG UPC Status Code'.'ROG UPC Status Code'
+
+relationship 'F_POS_S_ALL.Custom_Store_Measure_Text_28->90 Corp CIC Status Code.Corp CIC Status Code'
+	fromColumn: F_POS_S_ALL.Custom_Store_Measure_Text_28
+	toColumn: '90 Corp CIC Status Code'.'Corp CIC Status Code'
+
+relationship 'F_POS_S_ALL.Custom_Store_Measure_Text_36->90 Display Item Indicator.Display Item Indicator'
+	fromColumn: F_POS_S_ALL.Custom_Store_Measure_Text_36
+	toColumn: '90 Display Item Indicator'.'Display Item Indicator'
+
+relationship 'F_POS_S_ALL.Custom_Store_Measure_Text_37->90 Presentation Type Desc.Presentation Type Desc'
+	fromColumn: F_POS_S_ALL.Custom_Store_Measure_Text_37
+	toColumn: '90 Presentation Type Desc'.'Presentation Type Desc'
+
+relationship 'F_POS_S_ALL.Custom_Store_Measure_Text_38->90 Store Auth Status Code.Store Auth Status Code'
+	fromColumn: F_POS_S_ALL.Custom_Store_Measure_Text_38
+	toColumn: '90 Store Auth Status Code'.'Store Auth Status Code'
+
+relationship 'F_POS_S_ALL.Customer_In_Stock_Flag->90 Customer In Stock Flag.Customer In Stock Flag'
+	fromColumn: F_POS_S_ALL.Customer_In_Stock_Flag
+	toColumn: '90 Customer In Stock Flag'.'Customer In Stock Flag'
+
+relationship 'F_POS_S_ALL.day_date->20 Time Test.day_date'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_ALL.day_date
+	toColumn: '20 Time Test'.day_date
+
+relationship 'F_POS_S_ALL.day_date->20 Time Test.day_date_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_ALL.day_date
+	toColumn: '20 Time Test'.day_date_364
+
+relationship 'F_POS_S_ALL.day_date->20 Time Test.day_date_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_ALL.day_date
+	toColumn: '20 Time Test'.day_date_365
+
+relationship 'F_POS_S_ALL.Order_Book_Flag->90 Order Book Flag.Order Book Flag'
+	fromColumn: F_POS_S_ALL.Order_Book_Flag
+	toColumn: '90 Order Book Flag'.'Order Book Flag'
+
+relationship 'F_POS_S_ALL.parent_data_provider_key->10 Data Provider.data_provider_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_ALL.parent_data_provider_key
+	toColumn: '10 Data Provider'.data_provider_key
+
+relationship 'F_POS_S_ALL.parent_dp_time_key->20 Time.dp_time_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_ALL.parent_dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship 'F_POS_S_ALL.parent_dp_time_key->20 Time.dp_time_key_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_ALL.parent_dp_time_key
+	toColumn: '20 Time'.dp_time_key_364
+
+relationship 'F_POS_S_ALL.parent_dp_time_key->20 Time.dp_time_key_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_ALL.parent_dp_time_key
+	toColumn: '20 Time'.dp_time_key_365
+
+relationship 'F_POS_S_ALL.prod_key->31 Product.prod_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_ALL.prod_key
+	toColumn: '31 Product'.prod_key
+
+relationship 'F_POS_S_ALL.Store_Item_Status_Code->90 Status Code.Status Code'
+	fromColumn: F_POS_S_ALL.Store_Item_Status_Code
+	toColumn: '90 Status Code'.'Status Code'
+
+relationship 'F_POS_S_ALL.Store_Item_Status_Code->90 Store Item Status Code.Store Item Status Code'
+	fromColumn: F_POS_S_ALL.Store_Item_Status_Code
+	toColumn: '90 Store Item Status Code'.'Store Item Status Code'
+
+relationship 'F_POS_S_ALL.store_key->61 Store.store_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_ALL.store_key
+	toColumn: '61 Store'.store_key
+
+relationship 'F_POS_S_ALL.Traited_Distribution_Points->90 Store Authorized.Store Authorized'
+	fromColumn: F_POS_S_ALL.Traited_Distribution_Points
+	toColumn: '90 Store Authorized'.'Store Authorized'
+
+relationship 'F_POS_S_ALL.Valid_Distribution_Points->90 Retail Status Active Indicator.Retail Status Active Indicator'
+	fromColumn: F_POS_S_ALL.Valid_Distribution_Points
+	toColumn: '90 Retail Status Active Indicator'.'Retail Status Active Indicator'
+
+relationship 'F_POS_S_PROMO5.business_event_key->72 Event (5).business_event_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_PROMO5.business_event_key
+	toColumn: '72 Event (5)'.business_event_key
+
+relationship 'F_POS_S_PROMO5.Cancel_When_Out_Flag->90 Cancel When Out Flag.Cancel When Out Flag'
+	fromColumn: F_POS_S_PROMO5.Cancel_When_Out_Flag
+	toColumn: '90 Cancel When Out Flag'.'Cancel When Out Flag'
+
+relationship 'F_POS_S_PROMO5.Custom_Store_Measure_Date_31->90 Last Order Date.Last Order Date'
+	fromColumn: F_POS_S_PROMO5.Custom_Store_Measure_Date_31
+	toColumn: '90 Last Order Date'.'Last Order Date'
+
+relationship 'F_POS_S_PROMO5.Custom_Store_Measure_Date_31->90 Presentation Stock Last Update.Presentation Stock Last Update'
+	fromColumn: F_POS_S_PROMO5.Custom_Store_Measure_Date_31
+	toColumn: '90 Presentation Stock Last Update'.'Presentation Stock Last Update'
+
+relationship 'F_POS_S_PROMO5.Custom_Store_Measure_Date_32->90 Last Received Date.Last Received Date'
+	fromColumn: F_POS_S_PROMO5.Custom_Store_Measure_Date_32
+	toColumn: '90 Last Received Date'.'Last Received Date'
+
+relationship 'F_POS_S_PROMO5.Custom_Store_Measure_Date_32->90 Store Auth First Date.Store Auth First Date'
+	fromColumn: F_POS_S_PROMO5.Custom_Store_Measure_Date_32
+	toColumn: '90 Store Auth First Date'.'Store Auth First Date'
+
+relationship 'F_POS_S_PROMO5.Custom_Store_Measure_Date_33->90 Store Auth Last Date.Store Auth Last Date'
+	fromColumn: F_POS_S_PROMO5.Custom_Store_Measure_Date_33
+	toColumn: '90 Store Auth Last Date'.'Store Auth Last Date'
+
+relationship 'F_POS_S_PROMO5.Custom_Store_Measure_Text_21->90 Push Only.Push Only'
+	fromColumn: F_POS_S_PROMO5.Custom_Store_Measure_Text_21
+	toColumn: '90 Push Only'.'Push Only'
+
+relationship 'F_POS_S_PROMO5.Custom_Store_Measure_Text_21->90 ROG ID.ROG ID'
+	fromColumn: F_POS_S_PROMO5.Custom_Store_Measure_Text_21
+	toColumn: '90 ROG ID'.'ROG ID'
+
+relationship 'F_POS_S_PROMO5.Custom_Store_Measure_Text_22->90 AOG Order Flag.AOG Order Flag'
+	fromColumn: F_POS_S_PROMO5.Custom_Store_Measure_Text_22
+	toColumn: '90 AOG Order Flag'.'AOG Order Flag'
+
+relationship 'F_POS_S_PROMO5.Custom_Store_Measure_Text_22->90 Item Auto Replenishment Flag.Item Auto Replenishment Flag'
+	fromColumn: F_POS_S_PROMO5.Custom_Store_Measure_Text_22
+	toColumn: '90 Item Auto Replenishment Flag'.'Item Auto Replenishment Flag'
+
+relationship 'F_POS_S_PROMO5.Custom_Store_Measure_Text_22->90 Source DC.Sourced DC or Vendor'
+	fromColumn: F_POS_S_PROMO5.Custom_Store_Measure_Text_22
+	toColumn: '90 Source DC'.'Sourced DC or Vendor'
+
+relationship 'F_POS_S_PROMO5.Custom_Store_Measure_Text_23->90 Backroom Inventory.Backroom Inventory'
+	fromColumn: F_POS_S_PROMO5.Custom_Store_Measure_Text_23
+	toColumn: '90 Backroom Inventory'.'Backroom Inventory'
+
+relationship 'F_POS_S_PROMO5.Custom_Store_Measure_Text_24->90 Item Restricted Flag.Item Restricted Flag'
+	fromColumn: F_POS_S_PROMO5.Custom_Store_Measure_Text_24
+	toColumn: '90 Item Restricted Flag'.'Item Restricted Flag'
+
+relationship 'F_POS_S_PROMO5.Custom_Store_Measure_Text_24->90 Promo Indicator.Promo Indicator'
+	fromColumn: F_POS_S_PROMO5.Custom_Store_Measure_Text_24
+	toColumn: '90 Promo Indicator'.'Promo Indicator'
+
+relationship 'F_POS_S_PROMO5.Custom_Store_Measure_Text_26->90 ROG CIC Status Code.ROG CIC Status Code'
+	fromColumn: F_POS_S_PROMO5.Custom_Store_Measure_Text_26
+	toColumn: '90 ROG CIC Status Code'.'ROG CIC Status Code'
+
+relationship 'F_POS_S_PROMO5.Custom_Store_Measure_Text_27->90 ROG UPC Status Code.ROG UPC Status Code'
+	fromColumn: F_POS_S_PROMO5.Custom_Store_Measure_Text_27
+	toColumn: '90 ROG UPC Status Code'.'ROG UPC Status Code'
+
+relationship 'F_POS_S_PROMO5.Custom_Store_Measure_Text_28->90 Corp CIC Status Code.Corp CIC Status Code'
+	fromColumn: F_POS_S_PROMO5.Custom_Store_Measure_Text_28
+	toColumn: '90 Corp CIC Status Code'.'Corp CIC Status Code'
+
+relationship 'F_POS_S_PROMO5.Custom_Store_Measure_Text_36->90 Display Item Indicator.Display Item Indicator'
+	fromColumn: F_POS_S_PROMO5.Custom_Store_Measure_Text_36
+	toColumn: '90 Display Item Indicator'.'Display Item Indicator'
+
+relationship 'F_POS_S_PROMO5.Custom_Store_Measure_Text_37->90 Presentation Type Desc.Presentation Type Desc'
+	fromColumn: F_POS_S_PROMO5.Custom_Store_Measure_Text_37
+	toColumn: '90 Presentation Type Desc'.'Presentation Type Desc'
+
+relationship 'F_POS_S_PROMO5.Custom_Store_Measure_Text_38->90 Store Auth Status Code.Store Auth Status Code'
+	fromColumn: F_POS_S_PROMO5.Custom_Store_Measure_Text_38
+	toColumn: '90 Store Auth Status Code'.'Store Auth Status Code'
+
+relationship 'F_POS_S_PROMO5.Customer_In_Stock_Flag->90 Customer In Stock Flag.Customer In Stock Flag'
+	fromColumn: F_POS_S_PROMO5.Customer_In_Stock_Flag
+	toColumn: '90 Customer In Stock Flag'.'Customer In Stock Flag'
+
+relationship 'F_POS_S_PROMO5.day_date->20 Time Test.day_date'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_PROMO5.day_date
+	toColumn: '20 Time Test'.day_date
+
+relationship 'F_POS_S_PROMO5.day_date->20 Time Test.day_date_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_PROMO5.day_date
+	toColumn: '20 Time Test'.day_date_364
+
+relationship 'F_POS_S_PROMO5.day_date->20 Time Test.day_date_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_PROMO5.day_date
+	toColumn: '20 Time Test'.day_date_365
+
+relationship 'F_POS_S_PROMO5.Order_Book_Flag->90 Order Book Flag.Order Book Flag'
+	fromColumn: F_POS_S_PROMO5.Order_Book_Flag
+	toColumn: '90 Order Book Flag'.'Order Book Flag'
+
+relationship 'F_POS_S_PROMO5.parent_data_provider_key->10 Data Provider.data_provider_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_PROMO5.parent_data_provider_key
+	toColumn: '10 Data Provider'.data_provider_key
+
+relationship 'F_POS_S_PROMO5.parent_dp_time_key->20 Time.dp_time_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_PROMO5.parent_dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship 'F_POS_S_PROMO5.parent_dp_time_key->20 Time.dp_time_key_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_PROMO5.parent_dp_time_key
+	toColumn: '20 Time'.dp_time_key_364
+
+relationship 'F_POS_S_PROMO5.parent_dp_time_key->20 Time.dp_time_key_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_PROMO5.parent_dp_time_key
+	toColumn: '20 Time'.dp_time_key_365
+
+relationship 'F_POS_S_PROMO5.prod_key->31 Product.prod_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_PROMO5.prod_key
+	toColumn: '31 Product'.prod_key
+
+relationship 'F_POS_S_PROMO5.Store_Item_Status_Code->90 Status Code.Status Code'
+	fromColumn: F_POS_S_PROMO5.Store_Item_Status_Code
+	toColumn: '90 Status Code'.'Status Code'
+
+relationship 'F_POS_S_PROMO5.Store_Item_Status_Code->90 Store Item Status Code.Store Item Status Code'
+	fromColumn: F_POS_S_PROMO5.Store_Item_Status_Code
+	toColumn: '90 Store Item Status Code'.'Store Item Status Code'
+
+relationship 'F_POS_S_PROMO5.store_key->61 Store.store_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_PROMO5.store_key
+	toColumn: '61 Store'.store_key
+
+relationship 'F_POS_S_PROMO5.Traited_Distribution_Points->90 Store Authorized.Store Authorized'
+	fromColumn: F_POS_S_PROMO5.Traited_Distribution_Points
+	toColumn: '90 Store Authorized'.'Store Authorized'
+
+relationship 'F_POS_S_PROMO5.Valid_Distribution_Points->90 Retail Status Active Indicator.Retail Status Active Indicator'
+	fromColumn: F_POS_S_PROMO5.Valid_Distribution_Points
+	toColumn: '90 Retail Status Active Indicator'.'Retail Status Active Indicator'
+
+relationship 'F_POS_S_S0.business_event_key->71 Event.business_event_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_S0.business_event_key
+	toColumn: '71 Event'.business_event_key
+
+relationship 'F_POS_S_S0.day_date->20 Time Test.day_date'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_S0.day_date
+	toColumn: '20 Time Test'.day_date
+
+relationship 'F_POS_S_S0.day_date->20 Time Test.day_date_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_S0.day_date
+	toColumn: '20 Time Test'.day_date_364
+
+relationship 'F_POS_S_S0.day_date->20 Time Test.day_date_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_S0.day_date
+	toColumn: '20 Time Test'.day_date_365
+
+relationship 'F_POS_S_S0.parent_data_provider_key->10 Data Provider.data_provider_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_S0.parent_data_provider_key
+	toColumn: '10 Data Provider'.data_provider_key
+
+relationship 'F_POS_S_S0.parent_dp_time_key->20 Time.dp_time_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_S0.parent_dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship 'F_POS_S_S0.parent_dp_time_key->20 Time.dp_time_key_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_S0.parent_dp_time_key
+	toColumn: '20 Time'.dp_time_key_364
+
+relationship 'F_POS_S_S0.parent_dp_time_key->20 Time.dp_time_key_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_S0.parent_dp_time_key
+	toColumn: '20 Time'.dp_time_key_365
+
+relationship 'F_POS_S_S0.prod_key->31 Product.prod_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_S0.prod_key
+	toColumn: '31 Product'.prod_key
+
+relationship 'F_POS_S_SBCC.business_event_key->71 Event.business_event_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SBCC.business_event_key
+	toColumn: '71 Event'.business_event_key
+
+relationship 'F_POS_S_SBCC.day_date->20 Time Test.day_date'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SBCC.day_date
+	toColumn: '20 Time Test'.day_date
+
+relationship 'F_POS_S_SBCC.day_date->20 Time Test.day_date_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SBCC.day_date
+	toColumn: '20 Time Test'.day_date_364
+
+relationship 'F_POS_S_SBCC.day_date->20 Time Test.day_date_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SBCC.day_date
+	toColumn: '20 Time Test'.day_date_365
+
+relationship 'F_POS_S_SBCC.parent_data_provider_key->10 Data Provider.data_provider_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SBCC.parent_data_provider_key
+	toColumn: '10 Data Provider'.data_provider_key
+
+relationship 'F_POS_S_SBCC.parent_dp_time_key->20 Time.dp_time_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SBCC.parent_dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship 'F_POS_S_SBCC.parent_dp_time_key->20 Time.dp_time_key_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SBCC.parent_dp_time_key
+	toColumn: '20 Time'.dp_time_key_364
+
+relationship 'F_POS_S_SBCC.parent_dp_time_key->20 Time.dp_time_key_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SBCC.parent_dp_time_key
+	toColumn: '20 Time'.dp_time_key_365
+
+relationship 'F_POS_S_SBCC.prod_key->31 Product.prod_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SBCC.prod_key
+	toColumn: '31 Product'.prod_key
+
+relationship 'F_POS_S_SBCC.sbcc_key->61 Store.store_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SBCC.sbcc_key
+	toColumn: '61 Store'.store_key
+
+relationship 'F_POS_S_SPC.business_event_key->71 Event.business_event_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SPC.business_event_key
+	toColumn: '71 Event'.business_event_key
+
+relationship 'F_POS_S_SPC.Cancel_When_Out_Flag->90 Cancel When Out Flag.Cancel When Out Flag'
+	fromColumn: F_POS_S_SPC.Cancel_When_Out_Flag
+	toColumn: '90 Cancel When Out Flag'.'Cancel When Out Flag'
+
+relationship 'F_POS_S_SPC.Custom_Store_Measure_Date_31->90 Last Order Date.Last Order Date'
+	fromColumn: F_POS_S_SPC.Custom_Store_Measure_Date_31
+	toColumn: '90 Last Order Date'.'Last Order Date'
+
+relationship 'F_POS_S_SPC.Custom_Store_Measure_Date_31->90 Presentation Stock Last Update.Presentation Stock Last Update'
+	fromColumn: F_POS_S_SPC.Custom_Store_Measure_Date_31
+	toColumn: '90 Presentation Stock Last Update'.'Presentation Stock Last Update'
+
+relationship 'F_POS_S_SPC.Custom_Store_Measure_Date_32->90 Last Received Date.Last Received Date'
+	fromColumn: F_POS_S_SPC.Custom_Store_Measure_Date_32
+	toColumn: '90 Last Received Date'.'Last Received Date'
+
+relationship 'F_POS_S_SPC.Custom_Store_Measure_Date_32->90 Store Auth First Date.Store Auth First Date'
+	fromColumn: F_POS_S_SPC.Custom_Store_Measure_Date_32
+	toColumn: '90 Store Auth First Date'.'Store Auth First Date'
+
+relationship 'F_POS_S_SPC.Custom_Store_Measure_Date_33->90 Store Auth Last Date.Store Auth Last Date'
+	fromColumn: F_POS_S_SPC.Custom_Store_Measure_Date_33
+	toColumn: '90 Store Auth Last Date'.'Store Auth Last Date'
+
+relationship 'F_POS_S_SPC.Custom_Store_Measure_Text_21->90 Push Only.Push Only'
+	fromColumn: F_POS_S_SPC.Custom_Store_Measure_Text_21
+	toColumn: '90 Push Only'.'Push Only'
+
+relationship 'F_POS_S_SPC.Custom_Store_Measure_Text_21->90 ROG ID.ROG ID'
+	fromColumn: F_POS_S_SPC.Custom_Store_Measure_Text_21
+	toColumn: '90 ROG ID'.'ROG ID'
+
+relationship 'F_POS_S_SPC.Custom_Store_Measure_Text_22->90 AOG Order Flag.AOG Order Flag'
+	fromColumn: F_POS_S_SPC.Custom_Store_Measure_Text_22
+	toColumn: '90 AOG Order Flag'.'AOG Order Flag'
+
+relationship 'F_POS_S_SPC.Custom_Store_Measure_Text_22->90 Item Auto Replenishment Flag.Item Auto Replenishment Flag'
+	fromColumn: F_POS_S_SPC.Custom_Store_Measure_Text_22
+	toColumn: '90 Item Auto Replenishment Flag'.'Item Auto Replenishment Flag'
+
+relationship 'F_POS_S_SPC.Custom_Store_Measure_Text_22->90 Source DC.Sourced DC or Vendor'
+	fromColumn: F_POS_S_SPC.Custom_Store_Measure_Text_22
+	toColumn: '90 Source DC'.'Sourced DC or Vendor'
+
+relationship 'F_POS_S_SPC.Custom_Store_Measure_Text_23->90 Backroom Inventory.Backroom Inventory'
+	fromColumn: F_POS_S_SPC.Custom_Store_Measure_Text_23
+	toColumn: '90 Backroom Inventory'.'Backroom Inventory'
+
+relationship 'F_POS_S_SPC.Custom_Store_Measure_Text_24->90 Item Restricted Flag.Item Restricted Flag'
+	fromColumn: F_POS_S_SPC.Custom_Store_Measure_Text_24
+	toColumn: '90 Item Restricted Flag'.'Item Restricted Flag'
+
+relationship 'F_POS_S_SPC.Custom_Store_Measure_Text_24->90 Promo Indicator.Promo Indicator'
+	fromColumn: F_POS_S_SPC.Custom_Store_Measure_Text_24
+	toColumn: '90 Promo Indicator'.'Promo Indicator'
+
+relationship 'F_POS_S_SPC.Custom_Store_Measure_Text_26->90 ROG CIC Status Code.ROG CIC Status Code'
+	fromColumn: F_POS_S_SPC.Custom_Store_Measure_Text_26
+	toColumn: '90 ROG CIC Status Code'.'ROG CIC Status Code'
+
+relationship 'F_POS_S_SPC.Custom_Store_Measure_Text_27->90 ROG UPC Status Code.ROG UPC Status Code'
+	fromColumn: F_POS_S_SPC.Custom_Store_Measure_Text_27
+	toColumn: '90 ROG UPC Status Code'.'ROG UPC Status Code'
+
+relationship 'F_POS_S_SPC.Custom_Store_Measure_Text_28->90 Corp CIC Status Code.Corp CIC Status Code'
+	fromColumn: F_POS_S_SPC.Custom_Store_Measure_Text_28
+	toColumn: '90 Corp CIC Status Code'.'Corp CIC Status Code'
+
+relationship 'F_POS_S_SPC.Custom_Store_Measure_Text_36->90 Display Item Indicator.Display Item Indicator'
+	fromColumn: F_POS_S_SPC.Custom_Store_Measure_Text_36
+	toColumn: '90 Display Item Indicator'.'Display Item Indicator'
+
+relationship 'F_POS_S_SPC.Custom_Store_Measure_Text_37->90 Presentation Type Desc.Presentation Type Desc'
+	fromColumn: F_POS_S_SPC.Custom_Store_Measure_Text_37
+	toColumn: '90 Presentation Type Desc'.'Presentation Type Desc'
+
+relationship 'F_POS_S_SPC.Custom_Store_Measure_Text_38->90 Store Auth Status Code.Store Auth Status Code'
+	fromColumn: F_POS_S_SPC.Custom_Store_Measure_Text_38
+	toColumn: '90 Store Auth Status Code'.'Store Auth Status Code'
+
+relationship 'F_POS_S_SPC.Customer_In_Stock_Flag->90 Customer In Stock Flag.Customer In Stock Flag'
+	fromColumn: F_POS_S_SPC.Customer_In_Stock_Flag
+	toColumn: '90 Customer In Stock Flag'.'Customer In Stock Flag'
+
+relationship 'F_POS_S_SPC.day_date->20 Time Test.day_date'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SPC.day_date
+	toColumn: '20 Time Test'.day_date
+
+relationship 'F_POS_S_SPC.day_date->20 Time Test.day_date_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SPC.day_date
+	toColumn: '20 Time Test'.day_date_364
+
+relationship 'F_POS_S_SPC.day_date->20 Time Test.day_date_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SPC.day_date
+	toColumn: '20 Time Test'.day_date_365
+
+relationship 'F_POS_S_SPC.Order_Book_Flag->90 Order Book Flag.Order Book Flag'
+	fromColumn: F_POS_S_SPC.Order_Book_Flag
+	toColumn: '90 Order Book Flag'.'Order Book Flag'
+
+relationship 'F_POS_S_SPC.parent_data_provider_key->10 Data Provider.data_provider_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SPC.parent_data_provider_key
+	toColumn: '10 Data Provider'.data_provider_key
+
+relationship 'F_POS_S_SPC.parent_dp_time_key->20 Time.dp_time_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SPC.parent_dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship 'F_POS_S_SPC.parent_dp_time_key->20 Time.dp_time_key_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SPC.parent_dp_time_key
+	toColumn: '20 Time'.dp_time_key_364
+
+relationship 'F_POS_S_SPC.parent_dp_time_key->20 Time.dp_time_key_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SPC.parent_dp_time_key
+	toColumn: '20 Time'.dp_time_key_365
+
+relationship 'F_POS_S_SPC.pre_dur_post->64 Pre During Post.Pre During Post'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SPC.pre_dur_post
+	toColumn: '64 Pre During Post'.'Pre During Post'
+
+relationship 'F_POS_S_SPC.prod_key->31 Product.prod_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SPC.prod_key
+	toColumn: '31 Product'.prod_key
+
+relationship 'F_POS_S_SPC.Store_Item_Status_Code->90 Status Code.Status Code'
+	fromColumn: F_POS_S_SPC.Store_Item_Status_Code
+	toColumn: '90 Status Code'.'Status Code'
+
+relationship 'F_POS_S_SPC.Store_Item_Status_Code->90 Store Item Status Code.Store Item Status Code'
+	fromColumn: F_POS_S_SPC.Store_Item_Status_Code
+	toColumn: '90 Store Item Status Code'.'Store Item Status Code'
+
+relationship 'F_POS_S_SPC.store_key->61 Store.store_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SPC.store_key
+	toColumn: '61 Store'.store_key
+
+relationship 'F_POS_S_SPC.store_prod_group_seg_key->63 Store Product Group.group_seg_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SPC.store_prod_group_seg_key
+	toColumn: '63 Store Product Group'.group_seg_key
+
+relationship 'F_POS_S_SPC.Traited_Distribution_Points->90 Store Authorized.Store Authorized'
+	fromColumn: F_POS_S_SPC.Traited_Distribution_Points
+	toColumn: '90 Store Authorized'.'Store Authorized'
+
+relationship 'F_POS_S_SPC.Valid_Distribution_Points->90 Retail Status Active Indicator.Retail Status Active Indicator'
+	fromColumn: F_POS_S_SPC.Valid_Distribution_Points
+	toColumn: '90 Retail Status Active Indicator'.'Retail Status Active Indicator'
+
+relationship 'F_POS_S_SWL1.business_event_key->71 Event.business_event_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL1.business_event_key
+	toColumn: '71 Event'.business_event_key
+
+relationship 'F_POS_S_SWL1.Cancel_When_Out_Flag->90 Cancel When Out Flag.Cancel When Out Flag'
+	fromColumn: F_POS_S_SWL1.Cancel_When_Out_Flag
+	toColumn: '90 Cancel When Out Flag'.'Cancel When Out Flag'
+
+relationship 'F_POS_S_SWL1.Custom_Store_Measure_Date_31->90 Last Order Date.Last Order Date'
+	fromColumn: F_POS_S_SWL1.Custom_Store_Measure_Date_31
+	toColumn: '90 Last Order Date'.'Last Order Date'
+
+relationship 'F_POS_S_SWL1.Custom_Store_Measure_Date_31->90 Presentation Stock Last Update.Presentation Stock Last Update'
+	fromColumn: F_POS_S_SWL1.Custom_Store_Measure_Date_31
+	toColumn: '90 Presentation Stock Last Update'.'Presentation Stock Last Update'
+
+relationship 'F_POS_S_SWL1.Custom_Store_Measure_Date_32->90 Last Received Date.Last Received Date'
+	fromColumn: F_POS_S_SWL1.Custom_Store_Measure_Date_32
+	toColumn: '90 Last Received Date'.'Last Received Date'
+
+relationship 'F_POS_S_SWL1.Custom_Store_Measure_Date_32->90 Store Auth First Date.Store Auth First Date'
+	fromColumn: F_POS_S_SWL1.Custom_Store_Measure_Date_32
+	toColumn: '90 Store Auth First Date'.'Store Auth First Date'
+
+relationship 'F_POS_S_SWL1.Custom_Store_Measure_Date_33->90 Store Auth Last Date.Store Auth Last Date'
+	fromColumn: F_POS_S_SWL1.Custom_Store_Measure_Date_33
+	toColumn: '90 Store Auth Last Date'.'Store Auth Last Date'
+
+relationship 'F_POS_S_SWL1.Custom_Store_Measure_Text_21->90 Push Only.Push Only'
+	fromColumn: F_POS_S_SWL1.Custom_Store_Measure_Text_21
+	toColumn: '90 Push Only'.'Push Only'
+
+relationship 'F_POS_S_SWL1.Custom_Store_Measure_Text_21->90 ROG ID.ROG ID'
+	fromColumn: F_POS_S_SWL1.Custom_Store_Measure_Text_21
+	toColumn: '90 ROG ID'.'ROG ID'
+
+relationship 'F_POS_S_SWL1.Custom_Store_Measure_Text_22->90 AOG Order Flag.AOG Order Flag'
+	fromColumn: F_POS_S_SWL1.Custom_Store_Measure_Text_22
+	toColumn: '90 AOG Order Flag'.'AOG Order Flag'
+
+relationship 'F_POS_S_SWL1.Custom_Store_Measure_Text_22->90 Item Auto Replenishment Flag.Item Auto Replenishment Flag'
+	fromColumn: F_POS_S_SWL1.Custom_Store_Measure_Text_22
+	toColumn: '90 Item Auto Replenishment Flag'.'Item Auto Replenishment Flag'
+
+relationship 'F_POS_S_SWL1.Custom_Store_Measure_Text_22->90 Source DC.Sourced DC or Vendor'
+	fromColumn: F_POS_S_SWL1.Custom_Store_Measure_Text_22
+	toColumn: '90 Source DC'.'Sourced DC or Vendor'
+
+relationship 'F_POS_S_SWL1.Custom_Store_Measure_Text_23->90 Backroom Inventory.Backroom Inventory'
+	fromColumn: F_POS_S_SWL1.Custom_Store_Measure_Text_23
+	toColumn: '90 Backroom Inventory'.'Backroom Inventory'
+
+relationship 'F_POS_S_SWL1.Custom_Store_Measure_Text_24->90 Item Restricted Flag.Item Restricted Flag'
+	fromColumn: F_POS_S_SWL1.Custom_Store_Measure_Text_24
+	toColumn: '90 Item Restricted Flag'.'Item Restricted Flag'
+
+relationship 'F_POS_S_SWL1.Custom_Store_Measure_Text_24->90 Promo Indicator.Promo Indicator'
+	fromColumn: F_POS_S_SWL1.Custom_Store_Measure_Text_24
+	toColumn: '90 Promo Indicator'.'Promo Indicator'
+
+relationship 'F_POS_S_SWL1.Custom_Store_Measure_Text_26->90 ROG CIC Status Code.ROG CIC Status Code'
+	fromColumn: F_POS_S_SWL1.Custom_Store_Measure_Text_26
+	toColumn: '90 ROG CIC Status Code'.'ROG CIC Status Code'
+
+relationship 'F_POS_S_SWL1.Custom_Store_Measure_Text_27->90 ROG UPC Status Code.ROG UPC Status Code'
+	fromColumn: F_POS_S_SWL1.Custom_Store_Measure_Text_27
+	toColumn: '90 ROG UPC Status Code'.'ROG UPC Status Code'
+
+relationship 'F_POS_S_SWL1.Custom_Store_Measure_Text_28->90 Corp CIC Status Code.Corp CIC Status Code'
+	fromColumn: F_POS_S_SWL1.Custom_Store_Measure_Text_28
+	toColumn: '90 Corp CIC Status Code'.'Corp CIC Status Code'
+
+relationship 'F_POS_S_SWL1.Custom_Store_Measure_Text_36->90 Display Item Indicator.Display Item Indicator'
+	fromColumn: F_POS_S_SWL1.Custom_Store_Measure_Text_36
+	toColumn: '90 Display Item Indicator'.'Display Item Indicator'
+
+relationship 'F_POS_S_SWL1.Custom_Store_Measure_Text_37->90 Presentation Type Desc.Presentation Type Desc'
+	fromColumn: F_POS_S_SWL1.Custom_Store_Measure_Text_37
+	toColumn: '90 Presentation Type Desc'.'Presentation Type Desc'
+
+relationship 'F_POS_S_SWL1.Custom_Store_Measure_Text_38->90 Store Auth Status Code.Store Auth Status Code'
+	fromColumn: F_POS_S_SWL1.Custom_Store_Measure_Text_38
+	toColumn: '90 Store Auth Status Code'.'Store Auth Status Code'
+
+relationship 'F_POS_S_SWL1.Customer_In_Stock_Flag->90 Customer In Stock Flag.Customer In Stock Flag'
+	fromColumn: F_POS_S_SWL1.Customer_In_Stock_Flag
+	toColumn: '90 Customer In Stock Flag'.'Customer In Stock Flag'
+
+relationship 'F_POS_S_SWL1.day_date->20 Time Test.day_date'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL1.day_date
+	toColumn: '20 Time Test'.day_date
+
+relationship 'F_POS_S_SWL1.day_date->20 Time Test.day_date_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL1.day_date
+	toColumn: '20 Time Test'.day_date_364
+
+relationship 'F_POS_S_SWL1.day_date->20 Time Test.day_date_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL1.day_date
+	toColumn: '20 Time Test'.day_date_365
+
+relationship 'F_POS_S_SWL1.Order_Book_Flag->90 Order Book Flag.Order Book Flag'
+	fromColumn: F_POS_S_SWL1.Order_Book_Flag
+	toColumn: '90 Order Book Flag'.'Order Book Flag'
+
+relationship 'F_POS_S_SWL1.parent_data_provider_key->10 Data Provider.data_provider_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL1.parent_data_provider_key
+	toColumn: '10 Data Provider'.data_provider_key
+
+relationship 'F_POS_S_SWL1.parent_dp_time_key->20 Time.dp_time_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL1.parent_dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship 'F_POS_S_SWL1.parent_dp_time_key->20 Time.dp_time_key_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL1.parent_dp_time_key
+	toColumn: '20 Time'.dp_time_key_364
+
+relationship 'F_POS_S_SWL1.parent_dp_time_key->20 Time.dp_time_key_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL1.parent_dp_time_key
+	toColumn: '20 Time'.dp_time_key_365
+
+relationship 'F_POS_S_SWL1.prod_key->31 Product.prod_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL1.prod_key
+	toColumn: '31 Product'.prod_key
+
+relationship 'F_POS_S_SWL1.Store_Item_Status_Code->90 Status Code.Status Code'
+	fromColumn: F_POS_S_SWL1.Store_Item_Status_Code
+	toColumn: '90 Status Code'.'Status Code'
+
+relationship 'F_POS_S_SWL1.Store_Item_Status_Code->90 Store Item Status Code.Store Item Status Code'
+	fromColumn: F_POS_S_SWL1.Store_Item_Status_Code
+	toColumn: '90 Store Item Status Code'.'Store Item Status Code'
+
+relationship 'F_POS_S_SWL1.store_key->61 Store.store_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL1.store_key
+	toColumn: '61 Store'.store_key
+
+relationship 'F_POS_S_SWL1.Traited_Distribution_Points->90 Store Authorized.Store Authorized'
+	fromColumn: F_POS_S_SWL1.Traited_Distribution_Points
+	toColumn: '90 Store Authorized'.'Store Authorized'
+
+relationship 'F_POS_S_SWL1.Valid_Distribution_Points->90 Retail Status Active Indicator.Retail Status Active Indicator'
+	fromColumn: F_POS_S_SWL1.Valid_Distribution_Points
+	toColumn: '90 Retail Status Active Indicator'.'Retail Status Active Indicator'
+
+relationship 'F_POS_S_SWL1.wh_key->51 Warehouse.wh_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL1.wh_key
+	toColumn: '51 Warehouse'.wh_key
+
+relationship 'F_POS_S_SWL1_SPC.business_event_key->71 Event.business_event_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL1_SPC.business_event_key
+	toColumn: '71 Event'.business_event_key
+
+relationship 'F_POS_S_SWL1_SPC.Cancel_When_Out_Flag->90 Cancel When Out Flag.Cancel When Out Flag'
+	fromColumn: F_POS_S_SWL1_SPC.Cancel_When_Out_Flag
+	toColumn: '90 Cancel When Out Flag'.'Cancel When Out Flag'
+
+relationship 'F_POS_S_SWL1_SPC.Custom_Store_Measure_Date_31->90 Last Order Date.Last Order Date'
+	fromColumn: F_POS_S_SWL1_SPC.Custom_Store_Measure_Date_31
+	toColumn: '90 Last Order Date'.'Last Order Date'
+
+relationship 'F_POS_S_SWL1_SPC.Custom_Store_Measure_Date_31->90 Presentation Stock Last Update.Presentation Stock Last Update'
+	fromColumn: F_POS_S_SWL1_SPC.Custom_Store_Measure_Date_31
+	toColumn: '90 Presentation Stock Last Update'.'Presentation Stock Last Update'
+
+relationship 'F_POS_S_SWL1_SPC.Custom_Store_Measure_Date_32->90 Last Received Date.Last Received Date'
+	fromColumn: F_POS_S_SWL1_SPC.Custom_Store_Measure_Date_32
+	toColumn: '90 Last Received Date'.'Last Received Date'
+
+relationship 'F_POS_S_SWL1_SPC.Custom_Store_Measure_Date_32->90 Store Auth First Date.Store Auth First Date'
+	fromColumn: F_POS_S_SWL1_SPC.Custom_Store_Measure_Date_32
+	toColumn: '90 Store Auth First Date'.'Store Auth First Date'
+
+relationship 'F_POS_S_SWL1_SPC.Custom_Store_Measure_Date_33->90 Store Auth Last Date.Store Auth Last Date'
+	fromColumn: F_POS_S_SWL1_SPC.Custom_Store_Measure_Date_33
+	toColumn: '90 Store Auth Last Date'.'Store Auth Last Date'
+
+relationship 'F_POS_S_SWL1_SPC.Custom_Store_Measure_Text_21->90 Push Only.Push Only'
+	fromColumn: F_POS_S_SWL1_SPC.Custom_Store_Measure_Text_21
+	toColumn: '90 Push Only'.'Push Only'
+
+relationship 'F_POS_S_SWL1_SPC.Custom_Store_Measure_Text_21->90 ROG ID.ROG ID'
+	fromColumn: F_POS_S_SWL1_SPC.Custom_Store_Measure_Text_21
+	toColumn: '90 ROG ID'.'ROG ID'
+
+relationship 'F_POS_S_SWL1_SPC.Custom_Store_Measure_Text_22->90 AOG Order Flag.AOG Order Flag'
+	fromColumn: F_POS_S_SWL1_SPC.Custom_Store_Measure_Text_22
+	toColumn: '90 AOG Order Flag'.'AOG Order Flag'
+
+relationship 'F_POS_S_SWL1_SPC.Custom_Store_Measure_Text_22->90 Item Auto Replenishment Flag.Item Auto Replenishment Flag'
+	fromColumn: F_POS_S_SWL1_SPC.Custom_Store_Measure_Text_22
+	toColumn: '90 Item Auto Replenishment Flag'.'Item Auto Replenishment Flag'
+
+relationship 'F_POS_S_SWL1_SPC.Custom_Store_Measure_Text_22->90 Source DC.Sourced DC or Vendor'
+	fromColumn: F_POS_S_SWL1_SPC.Custom_Store_Measure_Text_22
+	toColumn: '90 Source DC'.'Sourced DC or Vendor'
+
+relationship 'F_POS_S_SWL1_SPC.Custom_Store_Measure_Text_23->90 Backroom Inventory.Backroom Inventory'
+	fromColumn: F_POS_S_SWL1_SPC.Custom_Store_Measure_Text_23
+	toColumn: '90 Backroom Inventory'.'Backroom Inventory'
+
+relationship 'F_POS_S_SWL1_SPC.Custom_Store_Measure_Text_24->90 Item Restricted Flag.Item Restricted Flag'
+	fromColumn: F_POS_S_SWL1_SPC.Custom_Store_Measure_Text_24
+	toColumn: '90 Item Restricted Flag'.'Item Restricted Flag'
+
+relationship 'F_POS_S_SWL1_SPC.Custom_Store_Measure_Text_24->90 Promo Indicator.Promo Indicator'
+	fromColumn: F_POS_S_SWL1_SPC.Custom_Store_Measure_Text_24
+	toColumn: '90 Promo Indicator'.'Promo Indicator'
+
+relationship 'F_POS_S_SWL1_SPC.Custom_Store_Measure_Text_26->90 ROG CIC Status Code.ROG CIC Status Code'
+	fromColumn: F_POS_S_SWL1_SPC.Custom_Store_Measure_Text_26
+	toColumn: '90 ROG CIC Status Code'.'ROG CIC Status Code'
+
+relationship 'F_POS_S_SWL1_SPC.Custom_Store_Measure_Text_27->90 ROG UPC Status Code.ROG UPC Status Code'
+	fromColumn: F_POS_S_SWL1_SPC.Custom_Store_Measure_Text_27
+	toColumn: '90 ROG UPC Status Code'.'ROG UPC Status Code'
+
+relationship 'F_POS_S_SWL1_SPC.Custom_Store_Measure_Text_28->90 Corp CIC Status Code.Corp CIC Status Code'
+	fromColumn: F_POS_S_SWL1_SPC.Custom_Store_Measure_Text_28
+	toColumn: '90 Corp CIC Status Code'.'Corp CIC Status Code'
+
+relationship 'F_POS_S_SWL1_SPC.Custom_Store_Measure_Text_36->90 Display Item Indicator.Display Item Indicator'
+	fromColumn: F_POS_S_SWL1_SPC.Custom_Store_Measure_Text_36
+	toColumn: '90 Display Item Indicator'.'Display Item Indicator'
+
+relationship 'F_POS_S_SWL1_SPC.Custom_Store_Measure_Text_37->90 Presentation Type Desc.Presentation Type Desc'
+	fromColumn: F_POS_S_SWL1_SPC.Custom_Store_Measure_Text_37
+	toColumn: '90 Presentation Type Desc'.'Presentation Type Desc'
+
+relationship 'F_POS_S_SWL1_SPC.Custom_Store_Measure_Text_38->90 Store Auth Status Code.Store Auth Status Code'
+	fromColumn: F_POS_S_SWL1_SPC.Custom_Store_Measure_Text_38
+	toColumn: '90 Store Auth Status Code'.'Store Auth Status Code'
+
+relationship 'F_POS_S_SWL1_SPC.Customer_In_Stock_Flag->90 Customer In Stock Flag.Customer In Stock Flag'
+	fromColumn: F_POS_S_SWL1_SPC.Customer_In_Stock_Flag
+	toColumn: '90 Customer In Stock Flag'.'Customer In Stock Flag'
+
+relationship 'F_POS_S_SWL1_SPC.day_date->20 Time Test.day_date'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL1_SPC.day_date
+	toColumn: '20 Time Test'.day_date
+
+relationship 'F_POS_S_SWL1_SPC.day_date->20 Time Test.day_date_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL1_SPC.day_date
+	toColumn: '20 Time Test'.day_date_364
+
+relationship 'F_POS_S_SWL1_SPC.day_date->20 Time Test.day_date_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL1_SPC.day_date
+	toColumn: '20 Time Test'.day_date_365
+
+relationship 'F_POS_S_SWL1_SPC.Order_Book_Flag->90 Order Book Flag.Order Book Flag'
+	fromColumn: F_POS_S_SWL1_SPC.Order_Book_Flag
+	toColumn: '90 Order Book Flag'.'Order Book Flag'
+
+relationship 'F_POS_S_SWL1_SPC.parent_data_provider_key->10 Data Provider.data_provider_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL1_SPC.parent_data_provider_key
+	toColumn: '10 Data Provider'.data_provider_key
+
+relationship 'F_POS_S_SWL1_SPC.parent_dp_time_key->20 Time.dp_time_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL1_SPC.parent_dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship 'F_POS_S_SWL1_SPC.parent_dp_time_key->20 Time.dp_time_key_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL1_SPC.parent_dp_time_key
+	toColumn: '20 Time'.dp_time_key_364
+
+relationship 'F_POS_S_SWL1_SPC.parent_dp_time_key->20 Time.dp_time_key_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL1_SPC.parent_dp_time_key
+	toColumn: '20 Time'.dp_time_key_365
+
+relationship 'F_POS_S_SWL1_SPC.pre_dur_post->64 Pre During Post.Pre During Post'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL1_SPC.pre_dur_post
+	toColumn: '64 Pre During Post'.'Pre During Post'
+
+relationship 'F_POS_S_SWL1_SPC.prod_key->31 Product.prod_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL1_SPC.prod_key
+	toColumn: '31 Product'.prod_key
+
+relationship 'F_POS_S_SWL1_SPC.Store_Item_Status_Code->90 Status Code.Status Code'
+	fromColumn: F_POS_S_SWL1_SPC.Store_Item_Status_Code
+	toColumn: '90 Status Code'.'Status Code'
+
+relationship 'F_POS_S_SWL1_SPC.Store_Item_Status_Code->90 Store Item Status Code.Store Item Status Code'
+	fromColumn: F_POS_S_SWL1_SPC.Store_Item_Status_Code
+	toColumn: '90 Store Item Status Code'.'Store Item Status Code'
+
+relationship 'F_POS_S_SWL1_SPC.store_key->61 Store.store_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL1_SPC.store_key
+	toColumn: '61 Store'.store_key
+
+relationship 'F_POS_S_SWL1_SPC.store_prod_group_seg_key->63 Store Product Group.group_seg_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL1_SPC.store_prod_group_seg_key
+	toColumn: '63 Store Product Group'.group_seg_key
+
+relationship 'F_POS_S_SWL1_SPC.Traited_Distribution_Points->90 Store Authorized.Store Authorized'
+	fromColumn: F_POS_S_SWL1_SPC.Traited_Distribution_Points
+	toColumn: '90 Store Authorized'.'Store Authorized'
+
+relationship 'F_POS_S_SWL1_SPC.Valid_Distribution_Points->90 Retail Status Active Indicator.Retail Status Active Indicator'
+	fromColumn: F_POS_S_SWL1_SPC.Valid_Distribution_Points
+	toColumn: '90 Retail Status Active Indicator'.'Retail Status Active Indicator'
+
+relationship 'F_POS_S_SWL1_SPC.wh_key->51 Warehouse.wh_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL1_SPC.wh_key
+	toColumn: '51 Warehouse'.wh_key
+
+relationship 'F_POS_S_SWL2.business_event_key->71 Event.business_event_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL2.business_event_key
+	toColumn: '71 Event'.business_event_key
+
+relationship 'F_POS_S_SWL2.day_date->20 Time Test.day_date'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL2.day_date
+	toColumn: '20 Time Test'.day_date
+
+relationship 'F_POS_S_SWL2.day_date->20 Time Test.day_date_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL2.day_date
+	toColumn: '20 Time Test'.day_date_364
+
+relationship 'F_POS_S_SWL2.day_date->20 Time Test.day_date_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL2.day_date
+	toColumn: '20 Time Test'.day_date_365
+
+relationship 'F_POS_S_SWL2.parent_data_provider_key->10 Data Provider.data_provider_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL2.parent_data_provider_key
+	toColumn: '10 Data Provider'.data_provider_key
+
+relationship 'F_POS_S_SWL2.parent_dp_time_key->20 Time.dp_time_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL2.parent_dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship 'F_POS_S_SWL2.parent_dp_time_key->20 Time.dp_time_key_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL2.parent_dp_time_key
+	toColumn: '20 Time'.dp_time_key_364
+
+relationship 'F_POS_S_SWL2.parent_dp_time_key->20 Time.dp_time_key_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL2.parent_dp_time_key
+	toColumn: '20 Time'.dp_time_key_365
+
+relationship 'F_POS_S_SWL2.prod_key->31 Product.prod_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL2.prod_key
+	toColumn: '31 Product'.prod_key
+
+relationship 'F_POS_S_SWL2.wh_key->51 Warehouse.wh_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL2.wh_key
+	toColumn: '51 Warehouse'.wh_key
+
+relationship 'F_POS_S_SWL3.business_event_key->71 Event.business_event_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL3.business_event_key
+	toColumn: '71 Event'.business_event_key
+
+relationship 'F_POS_S_SWL3.day_date->20 Time Test.day_date'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL3.day_date
+	toColumn: '20 Time Test'.day_date
+
+relationship 'F_POS_S_SWL3.day_date->20 Time Test.day_date_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL3.day_date
+	toColumn: '20 Time Test'.day_date_364
+
+relationship 'F_POS_S_SWL3.day_date->20 Time Test.day_date_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL3.day_date
+	toColumn: '20 Time Test'.day_date_365
+
+relationship 'F_POS_S_SWL3.parent_data_provider_key->10 Data Provider.data_provider_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL3.parent_data_provider_key
+	toColumn: '10 Data Provider'.data_provider_key
+
+relationship 'F_POS_S_SWL3.parent_dp_time_key->20 Time.dp_time_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL3.parent_dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship 'F_POS_S_SWL3.parent_dp_time_key->20 Time.dp_time_key_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL3.parent_dp_time_key
+	toColumn: '20 Time'.dp_time_key_364
+
+relationship 'F_POS_S_SWL3.parent_dp_time_key->20 Time.dp_time_key_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL3.parent_dp_time_key
+	toColumn: '20 Time'.dp_time_key_365
+
+relationship 'F_POS_S_SWL3.prod_key->31 Product.prod_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL3.prod_key
+	toColumn: '31 Product'.prod_key
+
+relationship 'F_POS_S_SWL3.store_key->61 Store.store_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL3.store_key
+	toColumn: '61 Store'.store_key
+
+relationship 'F_POS_S_SWL3.wh_key->51 Warehouse.wh_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL3.wh_key
+	toColumn: '51 Warehouse'.wh_key
+
+relationship 'F_POS_S_SWL3_SPC.business_event_key->71 Event.business_event_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL3_SPC.business_event_key
+	toColumn: '71 Event'.business_event_key
+
+relationship 'F_POS_S_SWL3_SPC.day_date->20 Time Test.day_date'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL3_SPC.day_date
+	toColumn: '20 Time Test'.day_date
+
+relationship 'F_POS_S_SWL3_SPC.day_date->20 Time Test.day_date_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL3_SPC.day_date
+	toColumn: '20 Time Test'.day_date_364
+
+relationship 'F_POS_S_SWL3_SPC.day_date->20 Time Test.day_date_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL3_SPC.day_date
+	toColumn: '20 Time Test'.day_date_365
+
+relationship 'F_POS_S_SWL3_SPC.parent_data_provider_key->10 Data Provider.data_provider_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL3_SPC.parent_data_provider_key
+	toColumn: '10 Data Provider'.data_provider_key
+
+relationship 'F_POS_S_SWL3_SPC.parent_dp_time_key->20 Time.dp_time_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL3_SPC.parent_dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship 'F_POS_S_SWL3_SPC.parent_dp_time_key->20 Time.dp_time_key_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL3_SPC.parent_dp_time_key
+	toColumn: '20 Time'.dp_time_key_364
+
+relationship 'F_POS_S_SWL3_SPC.parent_dp_time_key->20 Time.dp_time_key_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL3_SPC.parent_dp_time_key
+	toColumn: '20 Time'.dp_time_key_365
+
+relationship 'F_POS_S_SWL3_SPC.pre_dur_post->64 Pre During Post.Pre During Post'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL3_SPC.pre_dur_post
+	toColumn: '64 Pre During Post'.'Pre During Post'
+
+relationship 'F_POS_S_SWL3_SPC.prod_key->31 Product.prod_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL3_SPC.prod_key
+	toColumn: '31 Product'.prod_key
+
+relationship 'F_POS_S_SWL3_SPC.store_key->61 Store.store_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL3_SPC.store_key
+	toColumn: '61 Store'.store_key
+
+relationship 'F_POS_S_SWL3_SPC.store_prod_group_seg_key->63 Store Product Group.group_seg_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL3_SPC.store_prod_group_seg_key
+	toColumn: '63 Store Product Group'.group_seg_key
+
+relationship 'F_POS_S_SWL3_SPC.wh_key->51 Warehouse.wh_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_S_SWL3_SPC.wh_key
+	toColumn: '51 Warehouse'.wh_key
+
+relationship 'F_POS_W.Custom_Warehouse_Measure_Date_09->95 DC Status Effective Date.DC Status Effective Date'
+	fromColumn: F_POS_W.Custom_Warehouse_Measure_Date_09
+	toColumn: '95 DC Status Effective Date'.'DC Status Effective Date'
+
+relationship 'F_POS_W.Custom_Warehouse_Measure_Text_06->95 Cust Ord Item Flag.Cust Ord Item Flag'
+	fromColumn: F_POS_W.Custom_Warehouse_Measure_Text_06
+	toColumn: '95 Cust Ord Item Flag'.'Cust Ord Item Flag'
+
+relationship 'F_POS_W.Custom_Warehouse_Measure_Text_06->95 Whse Item Status Code.Whse Item Status Code'
+	fromColumn: F_POS_W.Custom_Warehouse_Measure_Text_06
+	toColumn: '95 Whse Item Status Code'.'Whse Item Status Code'
+
+relationship 'F_POS_W.Custom_Warehouse_Measure_Text_07->95 CGO Orderable.CGO Orderable'
+	fromColumn: F_POS_W.Custom_Warehouse_Measure_Text_07
+	toColumn: '95 CGO Orderable'.'CGO Orderable'
+
+relationship 'F_POS_W.Custom_Warehouse_Measure_Text_07->95 Division Orderable Flag.Division Orderable Flag'
+	fromColumn: F_POS_W.Custom_Warehouse_Measure_Text_07
+	toColumn: '95 Division Orderable Flag'.'Division Orderable Flag'
+
+relationship 'F_POS_W.Custom_Warehouse_Measure_Text_07->95 On Order Ind.On Order Ind'
+	fromColumn: F_POS_W.Custom_Warehouse_Measure_Text_07
+	toColumn: '95 On Order Ind'.'On Order Ind'
+
+relationship 'F_POS_W.Custom_Warehouse_Measure_Text_08->95 Buyer Name.Buyer Name'
+	fromColumn: F_POS_W.Custom_Warehouse_Measure_Text_08
+	toColumn: '95 Buyer Name'.'Buyer Name'
+
+relationship 'F_POS_W.Custom_Warehouse_Measure_Text_08->95 DC Status Code.DC Status Code'
+	fromColumn: F_POS_W.Custom_Warehouse_Measure_Text_08
+	toColumn: '95 DC Status Code'.'DC Status Code'
+
+relationship 'F_POS_W.Custom_Warehouse_Measure_Text_22->95 Buyer ID.Buyer ID'
+	fromColumn: F_POS_W.Custom_Warehouse_Measure_Text_22
+	toColumn: '95 Buyer ID'.'Buyer ID'
+
+relationship 'F_POS_W.Custom_Warehouse_Measure_Text_23->95 DC Status Reason.DC Status Reason'
+	fromColumn: F_POS_W.Custom_Warehouse_Measure_Text_23
+	toColumn: '95 DC Status Reason'.'DC Status Reason'
+
+relationship 'F_POS_W.parent_data_provider_key->10 Data Provider.data_provider_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_W.parent_data_provider_key
+	toColumn: '10 Data Provider'.data_provider_key
+
+relationship 'F_POS_W.parent_dp_time_key->20 Time.dp_time_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_W.parent_dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship 'F_POS_W.parent_dp_time_key->20 Time.dp_time_key_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_W.parent_dp_time_key
+	toColumn: '20 Time'.dp_time_key_364
+
+relationship 'F_POS_W.parent_dp_time_key->20 Time.dp_time_key_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_W.parent_dp_time_key
+	toColumn: '20 Time'.dp_time_key_365
+
+relationship 'F_POS_W.prod_key->31 Product.prod_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_W.prod_key
+	toColumn: '31 Product'.prod_key
+
+relationship 'F_POS_W.wh_key->51 Warehouse.wh_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_W.wh_key
+	toColumn: '51 Warehouse'.wh_key
+
+relationship 'F_POS_W.wh_prod_key->Bridge_Whse_Prod.wh_prod_key'
+	isActive: false
+	fromColumn: F_POS_W.wh_prod_key
+	toColumn: Bridge_Whse_Prod.wh_prod_key
+
+relationship 'F_POS_W_SWL1.Custom_Warehouse_Measure_Date_09->95 DC Status Effective Date.DC Status Effective Date'
+	fromColumn: F_POS_W_SWL1.Custom_Warehouse_Measure_Date_09
+	toColumn: '95 DC Status Effective Date'.'DC Status Effective Date'
+
+relationship 'F_POS_W_SWL1.Custom_Warehouse_Measure_Text_06->95 Cust Ord Item Flag.Cust Ord Item Flag'
+	fromColumn: F_POS_W_SWL1.Custom_Warehouse_Measure_Text_06
+	toColumn: '95 Cust Ord Item Flag'.'Cust Ord Item Flag'
+
+relationship 'F_POS_W_SWL1.Custom_Warehouse_Measure_Text_06->95 Whse Item Status Code.Whse Item Status Code'
+	fromColumn: F_POS_W_SWL1.Custom_Warehouse_Measure_Text_06
+	toColumn: '95 Whse Item Status Code'.'Whse Item Status Code'
+
+relationship 'F_POS_W_SWL1.Custom_Warehouse_Measure_Text_07->95 CGO Orderable.CGO Orderable'
+	fromColumn: F_POS_W_SWL1.Custom_Warehouse_Measure_Text_07
+	toColumn: '95 CGO Orderable'.'CGO Orderable'
+
+relationship 'F_POS_W_SWL1.Custom_Warehouse_Measure_Text_07->95 Division Orderable Flag.Division Orderable Flag'
+	fromColumn: F_POS_W_SWL1.Custom_Warehouse_Measure_Text_07
+	toColumn: '95 Division Orderable Flag'.'Division Orderable Flag'
+
+relationship 'F_POS_W_SWL1.Custom_Warehouse_Measure_Text_07->95 On Order Ind.On Order Ind'
+	fromColumn: F_POS_W_SWL1.Custom_Warehouse_Measure_Text_07
+	toColumn: '95 On Order Ind'.'On Order Ind'
+
+relationship 'F_POS_W_SWL1.Custom_Warehouse_Measure_Text_08->95 Buyer Name.Buyer Name'
+	fromColumn: F_POS_W_SWL1.Custom_Warehouse_Measure_Text_08
+	toColumn: '95 Buyer Name'.'Buyer Name'
+
+relationship 'F_POS_W_SWL1.Custom_Warehouse_Measure_Text_08->95 DC Status Code.DC Status Code'
+	fromColumn: F_POS_W_SWL1.Custom_Warehouse_Measure_Text_08
+	toColumn: '95 DC Status Code'.'DC Status Code'
+
+relationship 'F_POS_W_SWL1.Custom_Warehouse_Measure_Text_22->95 Buyer ID.Buyer ID'
+	fromColumn: F_POS_W_SWL1.Custom_Warehouse_Measure_Text_22
+	toColumn: '95 Buyer ID'.'Buyer ID'
+
+relationship 'F_POS_W_SWL1.Custom_Warehouse_Measure_Text_23->95 DC Status Reason.DC Status Reason'
+	fromColumn: F_POS_W_SWL1.Custom_Warehouse_Measure_Text_23
+	toColumn: '95 DC Status Reason'.'DC Status Reason'
+
+relationship 'F_POS_W_SWL1.parent_data_provider_key->10 Data Provider.data_provider_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_W_SWL1.parent_data_provider_key
+	toColumn: '10 Data Provider'.data_provider_key
+
+relationship 'F_POS_W_SWL1.parent_dp_time_key->20 Time.dp_time_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_W_SWL1.parent_dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship 'F_POS_W_SWL1.parent_dp_time_key->20 Time.dp_time_key_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_W_SWL1.parent_dp_time_key
+	toColumn: '20 Time'.dp_time_key_364
+
+relationship 'F_POS_W_SWL1.parent_dp_time_key->20 Time.dp_time_key_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_W_SWL1.parent_dp_time_key
+	toColumn: '20 Time'.dp_time_key_365
+
+relationship 'F_POS_W_SWL1.prod_key->31 Product.prod_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_W_SWL1.prod_key
+	toColumn: '31 Product'.prod_key
+
+relationship 'F_POS_W_SWL1.store_key->61 Store.store_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_W_SWL1.store_key
+	toColumn: '61 Store'.store_key
+
+relationship 'F_POS_W_SWL1.wh_key->51 Warehouse.wh_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_W_SWL1.wh_key
+	toColumn: '51 Warehouse'.wh_key
+
+relationship 'F_POS_W_SWL1_SPC.Custom_Warehouse_Measure_Date_09->95 DC Status Effective Date.DC Status Effective Date'
+	fromColumn: F_POS_W_SWL1_SPC.Custom_Warehouse_Measure_Date_09
+	toColumn: '95 DC Status Effective Date'.'DC Status Effective Date'
+
+relationship 'F_POS_W_SWL1_SPC.Custom_Warehouse_Measure_Text_06->95 Cust Ord Item Flag.Cust Ord Item Flag'
+	fromColumn: F_POS_W_SWL1_SPC.Custom_Warehouse_Measure_Text_06
+	toColumn: '95 Cust Ord Item Flag'.'Cust Ord Item Flag'
+
+relationship 'F_POS_W_SWL1_SPC.Custom_Warehouse_Measure_Text_06->95 Whse Item Status Code.Whse Item Status Code'
+	fromColumn: F_POS_W_SWL1_SPC.Custom_Warehouse_Measure_Text_06
+	toColumn: '95 Whse Item Status Code'.'Whse Item Status Code'
+
+relationship 'F_POS_W_SWL1_SPC.Custom_Warehouse_Measure_Text_07->95 CGO Orderable.CGO Orderable'
+	fromColumn: F_POS_W_SWL1_SPC.Custom_Warehouse_Measure_Text_07
+	toColumn: '95 CGO Orderable'.'CGO Orderable'
+
+relationship 'F_POS_W_SWL1_SPC.Custom_Warehouse_Measure_Text_07->95 Division Orderable Flag.Division Orderable Flag'
+	fromColumn: F_POS_W_SWL1_SPC.Custom_Warehouse_Measure_Text_07
+	toColumn: '95 Division Orderable Flag'.'Division Orderable Flag'
+
+relationship 'F_POS_W_SWL1_SPC.Custom_Warehouse_Measure_Text_07->95 On Order Ind.On Order Ind'
+	fromColumn: F_POS_W_SWL1_SPC.Custom_Warehouse_Measure_Text_07
+	toColumn: '95 On Order Ind'.'On Order Ind'
+
+relationship 'F_POS_W_SWL1_SPC.Custom_Warehouse_Measure_Text_08->95 Buyer Name.Buyer Name'
+	fromColumn: F_POS_W_SWL1_SPC.Custom_Warehouse_Measure_Text_08
+	toColumn: '95 Buyer Name'.'Buyer Name'
+
+relationship 'F_POS_W_SWL1_SPC.Custom_Warehouse_Measure_Text_08->95 DC Status Code.DC Status Code'
+	fromColumn: F_POS_W_SWL1_SPC.Custom_Warehouse_Measure_Text_08
+	toColumn: '95 DC Status Code'.'DC Status Code'
+
+relationship 'F_POS_W_SWL1_SPC.Custom_Warehouse_Measure_Text_22->95 Buyer ID.Buyer ID'
+	fromColumn: F_POS_W_SWL1_SPC.Custom_Warehouse_Measure_Text_22
+	toColumn: '95 Buyer ID'.'Buyer ID'
+
+relationship 'F_POS_W_SWL1_SPC.Custom_Warehouse_Measure_Text_23->95 DC Status Reason.DC Status Reason'
+	fromColumn: F_POS_W_SWL1_SPC.Custom_Warehouse_Measure_Text_23
+	toColumn: '95 DC Status Reason'.'DC Status Reason'
+
+relationship 'F_POS_W_SWL1_SPC.parent_data_provider_key->10 Data Provider.data_provider_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_W_SWL1_SPC.parent_data_provider_key
+	toColumn: '10 Data Provider'.data_provider_key
+
+relationship 'F_POS_W_SWL1_SPC.parent_dp_time_key->20 Time.dp_time_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_W_SWL1_SPC.parent_dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship 'F_POS_W_SWL1_SPC.parent_dp_time_key->20 Time.dp_time_key_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_W_SWL1_SPC.parent_dp_time_key
+	toColumn: '20 Time'.dp_time_key_364
+
+relationship 'F_POS_W_SWL1_SPC.parent_dp_time_key->20 Time.dp_time_key_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_W_SWL1_SPC.parent_dp_time_key
+	toColumn: '20 Time'.dp_time_key_365
+
+relationship 'F_POS_W_SWL1_SPC.pre_dur_post->64 Pre During Post.Pre During Post'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_W_SWL1_SPC.pre_dur_post
+	toColumn: '64 Pre During Post'.'Pre During Post'
+
+relationship 'F_POS_W_SWL1_SPC.prod_key->31 Product.prod_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_W_SWL1_SPC.prod_key
+	toColumn: '31 Product'.prod_key
+
+relationship 'F_POS_W_SWL1_SPC.store_key->61 Store.store_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_W_SWL1_SPC.store_key
+	toColumn: '61 Store'.store_key
+
+relationship 'F_POS_W_SWL1_SPC.wh_key->51 Warehouse.wh_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_W_SWL1_SPC.wh_key
+	toColumn: '51 Warehouse'.wh_key
+
+relationship 'F_POS_W_W0.parent_data_provider_key->10 Data Provider.data_provider_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_W_W0.parent_data_provider_key
+	toColumn: '10 Data Provider'.data_provider_key
+
+relationship 'F_POS_W_W0.parent_dp_time_key->20 Time.dp_time_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_W_W0.parent_dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship 'F_POS_W_W0.parent_dp_time_key->20 Time.dp_time_key_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_W_W0.parent_dp_time_key
+	toColumn: '20 Time'.dp_time_key_364
+
+relationship 'F_POS_W_W0.parent_dp_time_key->20 Time.dp_time_key_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_W_W0.parent_dp_time_key
+	toColumn: '20 Time'.dp_time_key_365
+
+relationship 'F_POS_W_W0.prod_key->31 Product.prod_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_POS_W_W0.prod_key
+	toColumn: '31 Product'.prod_key
+
+relationship 'F_Sales_Forecast.data_provider_key->10 Data Provider.data_provider_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast.data_provider_key
+	toColumn: '10 Data Provider'.data_provider_key
+
+relationship 'F_Sales_Forecast.dp_time_key->20 Time.dp_time_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast.dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship 'F_Sales_Forecast.dp_time_key->20 Time.dp_time_key_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast.dp_time_key
+	toColumn: '20 Time'.dp_time_key_364
+
+relationship 'F_Sales_Forecast.dp_time_key->20 Time.dp_time_key_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast.dp_time_key
+	toColumn: '20 Time'.dp_time_key_365
+
+relationship 'F_Sales_Forecast.forecast_key->23 Time Sales Forecast.forecast_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast.forecast_key
+	toColumn: '23 Time Sales Forecast'.forecast_key
+
+relationship 'F_Sales_Forecast.forecast_key->23_Time_Sales_Forecast_DAY.forecast_key'
+	isActive: false
+	toCardinality: many
+	fromColumn: F_Sales_Forecast.forecast_key
+	toColumn: 23_Time_Sales_Forecast_DAY.forecast_key
+
+relationship 'F_Sales_Forecast.store_prod_key->Bridge_Store_Prod_Whse.store_prod_key'
+	fromColumn: F_Sales_Forecast.store_prod_key
+	toColumn: Bridge_Store_Prod_Whse.store_prod_key
+
+relationship 'F_Sales_Forecast_DAY.data_provider_key->10 Data Provider.data_provider_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY.data_provider_key
+	toColumn: '10 Data Provider'.data_provider_key
+
+relationship 'F_Sales_Forecast_DAY.dp_time_key->20 Time.dp_time_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY.dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship 'F_Sales_Forecast_DAY.dp_time_key->20 Time.dp_time_key_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY.dp_time_key
+	toColumn: '20 Time'.dp_time_key_364
+
+relationship 'F_Sales_Forecast_DAY.dp_time_key->20 Time.dp_time_key_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY.dp_time_key
+	toColumn: '20 Time'.dp_time_key_365
+
+relationship 'F_Sales_Forecast_DAY.forecast_key->23 Time Sales Forecast.forecast_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY.forecast_key
+	toColumn: '23 Time Sales Forecast'.forecast_key
+
+relationship 'F_Sales_Forecast_DAY.prod_key->31 Product.prod_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY.prod_key
+	toColumn: '31 Product'.prod_key
+
+relationship 'F_Sales_Forecast_DAY.store_key->61 Store.store_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY.store_key
+	toColumn: '61 Store'.store_key
+
+relationship 'F_Sales_Forecast_DAY_Hist.data_provider_key->10 Data Provider.data_provider_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_Hist.data_provider_key
+	toColumn: '10 Data Provider'.data_provider_key
+
+relationship 'F_Sales_Forecast_DAY_Hist.dp_time_key->20 Time.dp_time_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_Hist.dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship 'F_Sales_Forecast_DAY_Hist.dp_time_key->20 Time.dp_time_key_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_Hist.dp_time_key
+	toColumn: '20 Time'.dp_time_key_364
+
+relationship 'F_Sales_Forecast_DAY_Hist.dp_time_key->20 Time.dp_time_key_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_Hist.dp_time_key
+	toColumn: '20 Time'.dp_time_key_365
+
+relationship 'F_Sales_Forecast_DAY_Hist.forecast_key->23 Time Sales Forecast.forecast_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_Hist.forecast_key
+	toColumn: '23 Time Sales Forecast'.forecast_key
+
+relationship 'F_Sales_Forecast_DAY_Hist.prod_key->31 Product.prod_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_Hist.prod_key
+	toColumn: '31 Product'.prod_key
+
+relationship 'F_Sales_Forecast_DAY_Hist.store_key->61 Store.store_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_Hist.store_key
+	toColumn: '61 Store'.store_key
+
+relationship 'F_Sales_Forecast_DAY_Hist_S0.data_provider_key->10 Data Provider.data_provider_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_Hist_S0.data_provider_key
+	toColumn: '10 Data Provider'.data_provider_key
+
+relationship 'F_Sales_Forecast_DAY_Hist_S0.dp_time_key->20 Time.dp_time_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_Hist_S0.dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship 'F_Sales_Forecast_DAY_Hist_S0.dp_time_key->20 Time.dp_time_key_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_Hist_S0.dp_time_key
+	toColumn: '20 Time'.dp_time_key_364
+
+relationship 'F_Sales_Forecast_DAY_Hist_S0.dp_time_key->20 Time.dp_time_key_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_Hist_S0.dp_time_key
+	toColumn: '20 Time'.dp_time_key_365
+
+relationship 'F_Sales_Forecast_DAY_Hist_S0.forecast_key->23 Time Sales Forecast.forecast_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_Hist_S0.forecast_key
+	toColumn: '23 Time Sales Forecast'.forecast_key
+
+relationship 'F_Sales_Forecast_DAY_Hist_S0.prod_key->31 Product.prod_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_Hist_S0.prod_key
+	toColumn: '31 Product'.prod_key
+
+relationship 'F_Sales_Forecast_DAY_Hist_SPC.data_provider_key->10 Data Provider.data_provider_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_Hist_SPC.data_provider_key
+	toColumn: '10 Data Provider'.data_provider_key
+
+relationship 'F_Sales_Forecast_DAY_Hist_SPC.dp_time_key->20 Time.dp_time_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_Hist_SPC.dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship 'F_Sales_Forecast_DAY_Hist_SPC.dp_time_key->20 Time.dp_time_key_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_Hist_SPC.dp_time_key
+	toColumn: '20 Time'.dp_time_key_364
+
+relationship 'F_Sales_Forecast_DAY_Hist_SPC.dp_time_key->20 Time.dp_time_key_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_Hist_SPC.dp_time_key
+	toColumn: '20 Time'.dp_time_key_365
+
+relationship 'F_Sales_Forecast_DAY_Hist_SPC.forecast_key->23 Time Sales Forecast.forecast_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_Hist_SPC.forecast_key
+	toColumn: '23 Time Sales Forecast'.forecast_key
+
+relationship 'F_Sales_Forecast_DAY_Hist_SPC.pre_dur_post->64 Pre During Post.Pre During Post'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_Hist_SPC.pre_dur_post
+	toColumn: '64 Pre During Post'.'Pre During Post'
+
+relationship 'F_Sales_Forecast_DAY_Hist_SPC.prod_key->31 Product.prod_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_Hist_SPC.prod_key
+	toColumn: '31 Product'.prod_key
+
+relationship 'F_Sales_Forecast_DAY_Hist_SPC.store_key->61 Store.store_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_Hist_SPC.store_key
+	toColumn: '61 Store'.store_key
+
+relationship 'F_Sales_Forecast_DAY_Hist_SPC.store_prod_group_seg_key->63 Store Product Group.group_seg_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_Hist_SPC.store_prod_group_seg_key
+	toColumn: '63 Store Product Group'.group_seg_key
+
+relationship 'F_Sales_Forecast_DAY_Hist_SWL1.data_provider_key->10 Data Provider.data_provider_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_Hist_SWL1.data_provider_key
+	toColumn: '10 Data Provider'.data_provider_key
+
+relationship 'F_Sales_Forecast_DAY_Hist_SWL1.dp_time_key->20 Time.dp_time_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_Hist_SWL1.dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship 'F_Sales_Forecast_DAY_Hist_SWL1.dp_time_key->20 Time.dp_time_key_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_Hist_SWL1.dp_time_key
+	toColumn: '20 Time'.dp_time_key_364
+
+relationship 'F_Sales_Forecast_DAY_Hist_SWL1.dp_time_key->20 Time.dp_time_key_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_Hist_SWL1.dp_time_key
+	toColumn: '20 Time'.dp_time_key_365
+
+relationship 'F_Sales_Forecast_DAY_Hist_SWL1.forecast_key->23 Time Sales Forecast.forecast_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_Hist_SWL1.forecast_key
+	toColumn: '23 Time Sales Forecast'.forecast_key
+
+relationship 'F_Sales_Forecast_DAY_Hist_SWL1.prod_key->31 Product.prod_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_Hist_SWL1.prod_key
+	toColumn: '31 Product'.prod_key
+
+relationship 'F_Sales_Forecast_DAY_Hist_SWL1.store_key->61 Store.store_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_Hist_SWL1.store_key
+	toColumn: '61 Store'.store_key
+
+relationship 'F_Sales_Forecast_DAY_Hist_SWL1.wh_key->51 Warehouse.wh_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_Hist_SWL1.wh_key
+	toColumn: '51 Warehouse'.wh_key
+
+relationship 'F_Sales_Forecast_DAY_Hist_SWL1_SPC.data_provider_key->10 Data Provider.data_provider_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_Hist_SWL1_SPC.data_provider_key
+	toColumn: '10 Data Provider'.data_provider_key
+
+relationship 'F_Sales_Forecast_DAY_Hist_SWL1_SPC.dp_time_key->20 Time.dp_time_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_Hist_SWL1_SPC.dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship 'F_Sales_Forecast_DAY_Hist_SWL1_SPC.dp_time_key->20 Time.dp_time_key_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_Hist_SWL1_SPC.dp_time_key
+	toColumn: '20 Time'.dp_time_key_364
+
+relationship 'F_Sales_Forecast_DAY_Hist_SWL1_SPC.dp_time_key->20 Time.dp_time_key_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_Hist_SWL1_SPC.dp_time_key
+	toColumn: '20 Time'.dp_time_key_365
+
+relationship 'F_Sales_Forecast_DAY_Hist_SWL1_SPC.forecast_key->23 Time Sales Forecast.forecast_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_Hist_SWL1_SPC.forecast_key
+	toColumn: '23 Time Sales Forecast'.forecast_key
+
+relationship 'F_Sales_Forecast_DAY_Hist_SWL1_SPC.pre_dur_post->64 Pre During Post.Pre During Post'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_Hist_SWL1_SPC.pre_dur_post
+	toColumn: '64 Pre During Post'.'Pre During Post'
+
+relationship 'F_Sales_Forecast_DAY_Hist_SWL1_SPC.prod_key->31 Product.prod_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_Hist_SWL1_SPC.prod_key
+	toColumn: '31 Product'.prod_key
+
+relationship 'F_Sales_Forecast_DAY_Hist_SWL1_SPC.store_key->61 Store.store_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_Hist_SWL1_SPC.store_key
+	toColumn: '61 Store'.store_key
+
+relationship 'F_Sales_Forecast_DAY_Hist_SWL1_SPC.store_prod_group_seg_key->63 Store Product Group.group_seg_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_Hist_SWL1_SPC.store_prod_group_seg_key
+	toColumn: '63 Store Product Group'.group_seg_key
+
+relationship 'F_Sales_Forecast_DAY_Hist_SWL1_SPC.wh_key->51 Warehouse.wh_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_Hist_SWL1_SPC.wh_key
+	toColumn: '51 Warehouse'.wh_key
+
+relationship 'F_Sales_Forecast_DAY_S0.data_provider_key->10 Data Provider.data_provider_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_S0.data_provider_key
+	toColumn: '10 Data Provider'.data_provider_key
+
+relationship 'F_Sales_Forecast_DAY_S0.dp_time_key->20 Time.dp_time_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_S0.dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship 'F_Sales_Forecast_DAY_S0.dp_time_key->20 Time.dp_time_key_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_S0.dp_time_key
+	toColumn: '20 Time'.dp_time_key_364
+
+relationship 'F_Sales_Forecast_DAY_S0.dp_time_key->20 Time.dp_time_key_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_S0.dp_time_key
+	toColumn: '20 Time'.dp_time_key_365
+
+relationship 'F_Sales_Forecast_DAY_S0.forecast_key->23 Time Sales Forecast.forecast_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_S0.forecast_key
+	toColumn: '23 Time Sales Forecast'.forecast_key
+
+relationship 'F_Sales_Forecast_DAY_S0.prod_key->31 Product.prod_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_S0.prod_key
+	toColumn: '31 Product'.prod_key
+
+relationship 'F_Sales_Forecast_DAY_SPC.data_provider_key->10 Data Provider.data_provider_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_SPC.data_provider_key
+	toColumn: '10 Data Provider'.data_provider_key
+
+relationship 'F_Sales_Forecast_DAY_SPC.dp_time_key->20 Time.dp_time_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_SPC.dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship 'F_Sales_Forecast_DAY_SPC.dp_time_key->20 Time.dp_time_key_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_SPC.dp_time_key
+	toColumn: '20 Time'.dp_time_key_364
+
+relationship 'F_Sales_Forecast_DAY_SPC.dp_time_key->20 Time.dp_time_key_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_SPC.dp_time_key
+	toColumn: '20 Time'.dp_time_key_365
+
+relationship 'F_Sales_Forecast_DAY_SPC.forecast_key->23 Time Sales Forecast.forecast_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_SPC.forecast_key
+	toColumn: '23 Time Sales Forecast'.forecast_key
+
+relationship 'F_Sales_Forecast_DAY_SPC.pre_dur_post->64 Pre During Post.Pre During Post'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_SPC.pre_dur_post
+	toColumn: '64 Pre During Post'.'Pre During Post'
+
+relationship 'F_Sales_Forecast_DAY_SPC.prod_key->31 Product.prod_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_SPC.prod_key
+	toColumn: '31 Product'.prod_key
+
+relationship 'F_Sales_Forecast_DAY_SPC.store_key->61 Store.store_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_SPC.store_key
+	toColumn: '61 Store'.store_key
+
+relationship 'F_Sales_Forecast_DAY_SPC.store_prod_group_seg_key->63 Store Product Group.group_seg_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_SPC.store_prod_group_seg_key
+	toColumn: '63 Store Product Group'.group_seg_key
+
+relationship 'F_Sales_Forecast_DAY_SWL1.data_provider_key->10 Data Provider.data_provider_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_SWL1.data_provider_key
+	toColumn: '10 Data Provider'.data_provider_key
+
+relationship 'F_Sales_Forecast_DAY_SWL1.dp_time_key->20 Time.dp_time_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_SWL1.dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship 'F_Sales_Forecast_DAY_SWL1.dp_time_key->20 Time.dp_time_key_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_SWL1.dp_time_key
+	toColumn: '20 Time'.dp_time_key_364
+
+relationship 'F_Sales_Forecast_DAY_SWL1.dp_time_key->20 Time.dp_time_key_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_SWL1.dp_time_key
+	toColumn: '20 Time'.dp_time_key_365
+
+relationship 'F_Sales_Forecast_DAY_SWL1.forecast_key->23 Time Sales Forecast.forecast_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_SWL1.forecast_key
+	toColumn: '23 Time Sales Forecast'.forecast_key
+
+relationship 'F_Sales_Forecast_DAY_SWL1.prod_key->31 Product.prod_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_SWL1.prod_key
+	toColumn: '31 Product'.prod_key
+
+relationship 'F_Sales_Forecast_DAY_SWL1.store_key->61 Store.store_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_SWL1.store_key
+	toColumn: '61 Store'.store_key
+
+relationship 'F_Sales_Forecast_DAY_SWL1.wh_key->51 Warehouse.wh_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_SWL1.wh_key
+	toColumn: '51 Warehouse'.wh_key
+
+relationship 'F_Sales_Forecast_DAY_SWL1_SPC.data_provider_key->10 Data Provider.data_provider_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_SWL1_SPC.data_provider_key
+	toColumn: '10 Data Provider'.data_provider_key
+
+relationship 'F_Sales_Forecast_DAY_SWL1_SPC.dp_time_key->20 Time.dp_time_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_SWL1_SPC.dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship 'F_Sales_Forecast_DAY_SWL1_SPC.dp_time_key->20 Time.dp_time_key_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_SWL1_SPC.dp_time_key
+	toColumn: '20 Time'.dp_time_key_364
+
+relationship 'F_Sales_Forecast_DAY_SWL1_SPC.dp_time_key->20 Time.dp_time_key_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_SWL1_SPC.dp_time_key
+	toColumn: '20 Time'.dp_time_key_365
+
+relationship 'F_Sales_Forecast_DAY_SWL1_SPC.forecast_key->23 Time Sales Forecast.forecast_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_SWL1_SPC.forecast_key
+	toColumn: '23 Time Sales Forecast'.forecast_key
+
+relationship 'F_Sales_Forecast_DAY_SWL1_SPC.pre_dur_post->64 Pre During Post.Pre During Post'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_SWL1_SPC.pre_dur_post
+	toColumn: '64 Pre During Post'.'Pre During Post'
+
+relationship 'F_Sales_Forecast_DAY_SWL1_SPC.prod_key->31 Product.prod_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_SWL1_SPC.prod_key
+	toColumn: '31 Product'.prod_key
+
+relationship 'F_Sales_Forecast_DAY_SWL1_SPC.store_key->61 Store.store_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_SWL1_SPC.store_key
+	toColumn: '61 Store'.store_key
+
+relationship 'F_Sales_Forecast_DAY_SWL1_SPC.store_prod_group_seg_key->63 Store Product Group.group_seg_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_SWL1_SPC.store_prod_group_seg_key
+	toColumn: '63 Store Product Group'.group_seg_key
+
+relationship 'F_Sales_Forecast_DAY_SWL1_SPC.wh_key->51 Warehouse.wh_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_SWL1_SPC.wh_key
+	toColumn: '51 Warehouse'.wh_key
+
+relationship 'F_Sales_Forecast_DAY_SWL2.data_provider_key->10 Data Provider.data_provider_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_SWL2.data_provider_key
+	toColumn: '10 Data Provider'.data_provider_key
+
+relationship 'F_Sales_Forecast_DAY_SWL2.dp_time_key->20 Time.dp_time_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_SWL2.dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship 'F_Sales_Forecast_DAY_SWL2.dp_time_key->20 Time.dp_time_key_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_SWL2.dp_time_key
+	toColumn: '20 Time'.dp_time_key_364
+
+relationship 'F_Sales_Forecast_DAY_SWL2.dp_time_key->20 Time.dp_time_key_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_SWL2.dp_time_key
+	toColumn: '20 Time'.dp_time_key_365
+
+relationship 'F_Sales_Forecast_DAY_SWL2.forecast_key->23 Time Sales Forecast.forecast_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_SWL2.forecast_key
+	toColumn: '23 Time Sales Forecast'.forecast_key
+
+relationship 'F_Sales_Forecast_DAY_SWL2.prod_key->31 Product.prod_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_SWL2.prod_key
+	toColumn: '31 Product'.prod_key
+
+relationship 'F_Sales_Forecast_DAY_SWL2.wh_key->51 Warehouse.wh_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_SWL2.wh_key
+	toColumn: '51 Warehouse'.wh_key
+
+relationship 'F_Sales_Forecast_DAY_SWL3.data_provider_key->10 Data Provider.data_provider_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_SWL3.data_provider_key
+	toColumn: '10 Data Provider'.data_provider_key
+
+relationship 'F_Sales_Forecast_DAY_SWL3.dp_time_key->20 Time.dp_time_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_SWL3.dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship 'F_Sales_Forecast_DAY_SWL3.dp_time_key->20 Time.dp_time_key_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_SWL3.dp_time_key
+	toColumn: '20 Time'.dp_time_key_364
+
+relationship 'F_Sales_Forecast_DAY_SWL3.dp_time_key->20 Time.dp_time_key_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_SWL3.dp_time_key
+	toColumn: '20 Time'.dp_time_key_365
+
+relationship 'F_Sales_Forecast_DAY_SWL3.forecast_key->23 Time Sales Forecast.forecast_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_SWL3.forecast_key
+	toColumn: '23 Time Sales Forecast'.forecast_key
+
+relationship 'F_Sales_Forecast_DAY_SWL3.prod_key->31 Product.prod_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_SWL3.prod_key
+	toColumn: '31 Product'.prod_key
+
+relationship 'F_Sales_Forecast_DAY_SWL3.store_key->61 Store.store_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_SWL3.store_key
+	toColumn: '61 Store'.store_key
+
+relationship 'F_Sales_Forecast_DAY_SWL3.wh_key->51 Warehouse.wh_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_SWL3.wh_key
+	toColumn: '51 Warehouse'.wh_key
+
+relationship 'F_Sales_Forecast_DAY_SWL3_SPC.data_provider_key->10 Data Provider.data_provider_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_SWL3_SPC.data_provider_key
+	toColumn: '10 Data Provider'.data_provider_key
+
+relationship 'F_Sales_Forecast_DAY_SWL3_SPC.dp_time_key->20 Time.dp_time_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_SWL3_SPC.dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship 'F_Sales_Forecast_DAY_SWL3_SPC.dp_time_key->20 Time.dp_time_key_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_SWL3_SPC.dp_time_key
+	toColumn: '20 Time'.dp_time_key_364
+
+relationship 'F_Sales_Forecast_DAY_SWL3_SPC.dp_time_key->20 Time.dp_time_key_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_SWL3_SPC.dp_time_key
+	toColumn: '20 Time'.dp_time_key_365
+
+relationship 'F_Sales_Forecast_DAY_SWL3_SPC.forecast_key->23 Time Sales Forecast.forecast_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_SWL3_SPC.forecast_key
+	toColumn: '23 Time Sales Forecast'.forecast_key
+
+relationship 'F_Sales_Forecast_DAY_SWL3_SPC.pre_dur_post->64 Pre During Post.Pre During Post'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_SWL3_SPC.pre_dur_post
+	toColumn: '64 Pre During Post'.'Pre During Post'
+
+relationship 'F_Sales_Forecast_DAY_SWL3_SPC.prod_key->31 Product.prod_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_SWL3_SPC.prod_key
+	toColumn: '31 Product'.prod_key
+
+relationship 'F_Sales_Forecast_DAY_SWL3_SPC.store_key->61 Store.store_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_SWL3_SPC.store_key
+	toColumn: '61 Store'.store_key
+
+relationship 'F_Sales_Forecast_DAY_SWL3_SPC.store_prod_group_seg_key->63 Store Product Group.group_seg_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_SWL3_SPC.store_prod_group_seg_key
+	toColumn: '63 Store Product Group'.group_seg_key
+
+relationship 'F_Sales_Forecast_DAY_SWL3_SPC.wh_key->51 Warehouse.wh_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_DAY_SWL3_SPC.wh_key
+	toColumn: '51 Warehouse'.wh_key
+
+relationship 'F_Sales_Forecast_Hist.data_provider_key->10 Data Provider.data_provider_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_Hist.data_provider_key
+	toColumn: '10 Data Provider'.data_provider_key
+
+relationship 'F_Sales_Forecast_Hist.dp_time_key->20 Time.dp_time_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_Hist.dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship 'F_Sales_Forecast_Hist.dp_time_key->20 Time.dp_time_key_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_Hist.dp_time_key
+	toColumn: '20 Time'.dp_time_key_364
+
+relationship 'F_Sales_Forecast_Hist.dp_time_key->20 Time.dp_time_key_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_Hist.dp_time_key
+	toColumn: '20 Time'.dp_time_key_365
+
+relationship 'F_Sales_Forecast_Hist.forecast_key->23 Time Sales Forecast.forecast_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_Hist.forecast_key
+	toColumn: '23 Time Sales Forecast'.forecast_key
+
+relationship 'F_Sales_Forecast_Hist.forecast_key->23_Time_Sales_Forecast_DAY.forecast_key'
+	isActive: false
+	toCardinality: many
+	fromColumn: F_Sales_Forecast_Hist.forecast_key
+	toColumn: 23_Time_Sales_Forecast_DAY.forecast_key
+
+relationship 'F_Sales_Forecast_Hist.store_prod_key->Bridge_Store_Prod_Whse.store_prod_key'
+	fromColumn: F_Sales_Forecast_Hist.store_prod_key
+	toColumn: Bridge_Store_Prod_Whse.store_prod_key
+
+relationship 'F_Sales_Forecast_Hist_S0.data_provider_key->10 Data Provider.data_provider_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_Hist_S0.data_provider_key
+	toColumn: '10 Data Provider'.data_provider_key
+
+relationship 'F_Sales_Forecast_Hist_S0.dp_time_key->20 Time.dp_time_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_Hist_S0.dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship 'F_Sales_Forecast_Hist_S0.dp_time_key->20 Time.dp_time_key_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_Hist_S0.dp_time_key
+	toColumn: '20 Time'.dp_time_key_364
+
+relationship 'F_Sales_Forecast_Hist_S0.dp_time_key->20 Time.dp_time_key_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_Hist_S0.dp_time_key
+	toColumn: '20 Time'.dp_time_key_365
+
+relationship 'F_Sales_Forecast_Hist_S0.forecast_key->23 Time Sales Forecast.forecast_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_Hist_S0.forecast_key
+	toColumn: '23 Time Sales Forecast'.forecast_key
+
+relationship 'F_Sales_Forecast_Hist_S0.forecast_key->23_Time_Sales_Forecast_DAY.forecast_key'
+	isActive: false
+	toCardinality: many
+	fromColumn: F_Sales_Forecast_Hist_S0.forecast_key
+	toColumn: 23_Time_Sales_Forecast_DAY.forecast_key
+
+relationship 'F_Sales_Forecast_Hist_S0.prod_key->31 Product.prod_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_Hist_S0.prod_key
+	toColumn: '31 Product'.prod_key
+
+relationship 'F_Sales_Forecast_Hist_SPC.data_provider_key->10 Data Provider.data_provider_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_Hist_SPC.data_provider_key
+	toColumn: '10 Data Provider'.data_provider_key
+
+relationship 'F_Sales_Forecast_Hist_SPC.dp_time_key->20 Time.dp_time_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_Hist_SPC.dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship 'F_Sales_Forecast_Hist_SPC.dp_time_key->20 Time.dp_time_key_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_Hist_SPC.dp_time_key
+	toColumn: '20 Time'.dp_time_key_364
+
+relationship 'F_Sales_Forecast_Hist_SPC.dp_time_key->20 Time.dp_time_key_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_Hist_SPC.dp_time_key
+	toColumn: '20 Time'.dp_time_key_365
+
+relationship 'F_Sales_Forecast_Hist_SPC.forecast_key->23 Time Sales Forecast.forecast_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_Hist_SPC.forecast_key
+	toColumn: '23 Time Sales Forecast'.forecast_key
+
+relationship 'F_Sales_Forecast_Hist_SPC.pre_dur_post->64 Pre During Post.Pre During Post'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_Hist_SPC.pre_dur_post
+	toColumn: '64 Pre During Post'.'Pre During Post'
+
+relationship 'F_Sales_Forecast_Hist_SPC.prod_key->31 Product.prod_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_Hist_SPC.prod_key
+	toColumn: '31 Product'.prod_key
+
+relationship 'F_Sales_Forecast_Hist_SPC.store_key->61 Store.store_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_Hist_SPC.store_key
+	toColumn: '61 Store'.store_key
+
+relationship 'F_Sales_Forecast_Hist_SPC.store_prod_group_seg_key->63 Store Product Group.group_seg_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_Hist_SPC.store_prod_group_seg_key
+	toColumn: '63 Store Product Group'.group_seg_key
+
+relationship 'F_Sales_Forecast_Hist_SWL1.data_provider_key->10 Data Provider.data_provider_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_Hist_SWL1.data_provider_key
+	toColumn: '10 Data Provider'.data_provider_key
+
+relationship 'F_Sales_Forecast_Hist_SWL1.dp_time_key->20 Time.dp_time_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_Hist_SWL1.dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship 'F_Sales_Forecast_Hist_SWL1.dp_time_key->20 Time.dp_time_key_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_Hist_SWL1.dp_time_key
+	toColumn: '20 Time'.dp_time_key_364
+
+relationship 'F_Sales_Forecast_Hist_SWL1.dp_time_key->20 Time.dp_time_key_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_Hist_SWL1.dp_time_key
+	toColumn: '20 Time'.dp_time_key_365
+
+relationship 'F_Sales_Forecast_Hist_SWL1.forecast_key->23 Time Sales Forecast.forecast_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_Hist_SWL1.forecast_key
+	toColumn: '23 Time Sales Forecast'.forecast_key
+
+relationship 'F_Sales_Forecast_Hist_SWL1.prod_key->31 Product.prod_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_Hist_SWL1.prod_key
+	toColumn: '31 Product'.prod_key
+
+relationship 'F_Sales_Forecast_Hist_SWL1.store_key->61 Store.store_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_Hist_SWL1.store_key
+	toColumn: '61 Store'.store_key
+
+relationship 'F_Sales_Forecast_Hist_SWL1.wh_key->51 Warehouse.wh_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_Hist_SWL1.wh_key
+	toColumn: '51 Warehouse'.wh_key
+
+relationship 'F_Sales_Forecast_Hist_SWL1_SPC.data_provider_key->10 Data Provider.data_provider_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_Hist_SWL1_SPC.data_provider_key
+	toColumn: '10 Data Provider'.data_provider_key
+
+relationship 'F_Sales_Forecast_Hist_SWL1_SPC.dp_time_key->20 Time.dp_time_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_Hist_SWL1_SPC.dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship 'F_Sales_Forecast_Hist_SWL1_SPC.dp_time_key->20 Time.dp_time_key_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_Hist_SWL1_SPC.dp_time_key
+	toColumn: '20 Time'.dp_time_key_364
+
+relationship 'F_Sales_Forecast_Hist_SWL1_SPC.dp_time_key->20 Time.dp_time_key_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_Hist_SWL1_SPC.dp_time_key
+	toColumn: '20 Time'.dp_time_key_365
+
+relationship 'F_Sales_Forecast_Hist_SWL1_SPC.forecast_key->23 Time Sales Forecast.forecast_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_Hist_SWL1_SPC.forecast_key
+	toColumn: '23 Time Sales Forecast'.forecast_key
+
+relationship 'F_Sales_Forecast_Hist_SWL1_SPC.pre_dur_post->64 Pre During Post.Pre During Post'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_Hist_SWL1_SPC.pre_dur_post
+	toColumn: '64 Pre During Post'.'Pre During Post'
+
+relationship 'F_Sales_Forecast_Hist_SWL1_SPC.prod_key->31 Product.prod_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_Hist_SWL1_SPC.prod_key
+	toColumn: '31 Product'.prod_key
+
+relationship 'F_Sales_Forecast_Hist_SWL1_SPC.store_key->61 Store.store_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_Hist_SWL1_SPC.store_key
+	toColumn: '61 Store'.store_key
+
+relationship 'F_Sales_Forecast_Hist_SWL1_SPC.store_prod_group_seg_key->63 Store Product Group.group_seg_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_Hist_SWL1_SPC.store_prod_group_seg_key
+	toColumn: '63 Store Product Group'.group_seg_key
+
+relationship 'F_Sales_Forecast_Hist_SWL1_SPC.wh_key->51 Warehouse.wh_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_Hist_SWL1_SPC.wh_key
+	toColumn: '51 Warehouse'.wh_key
+
+relationship 'F_Sales_Forecast_S0.data_provider_key->10 Data Provider.data_provider_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_S0.data_provider_key
+	toColumn: '10 Data Provider'.data_provider_key
+
+relationship 'F_Sales_Forecast_S0.dp_time_key->20 Time.dp_time_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_S0.dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship 'F_Sales_Forecast_S0.dp_time_key->20 Time.dp_time_key_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_S0.dp_time_key
+	toColumn: '20 Time'.dp_time_key_364
+
+relationship 'F_Sales_Forecast_S0.dp_time_key->20 Time.dp_time_key_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_S0.dp_time_key
+	toColumn: '20 Time'.dp_time_key_365
+
+relationship 'F_Sales_Forecast_S0.forecast_key->23 Time Sales Forecast.forecast_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_S0.forecast_key
+	toColumn: '23 Time Sales Forecast'.forecast_key
+
+relationship 'F_Sales_Forecast_S0.forecast_key->23_Time_Sales_Forecast_DAY.forecast_key'
+	isActive: false
+	toCardinality: many
+	fromColumn: F_Sales_Forecast_S0.forecast_key
+	toColumn: 23_Time_Sales_Forecast_DAY.forecast_key
+
+relationship 'F_Sales_Forecast_S0.prod_key->31 Product.prod_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_S0.prod_key
+	toColumn: '31 Product'.prod_key
+
+relationship 'F_Sales_Forecast_SPC.data_provider_key->10 Data Provider.data_provider_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_SPC.data_provider_key
+	toColumn: '10 Data Provider'.data_provider_key
+
+relationship 'F_Sales_Forecast_SPC.dp_time_key->20 Time.dp_time_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_SPC.dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship 'F_Sales_Forecast_SPC.dp_time_key->20 Time.dp_time_key_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_SPC.dp_time_key
+	toColumn: '20 Time'.dp_time_key_364
+
+relationship 'F_Sales_Forecast_SPC.dp_time_key->20 Time.dp_time_key_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_SPC.dp_time_key
+	toColumn: '20 Time'.dp_time_key_365
+
+relationship 'F_Sales_Forecast_SPC.forecast_key->23 Time Sales Forecast.forecast_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_SPC.forecast_key
+	toColumn: '23 Time Sales Forecast'.forecast_key
+
+relationship 'F_Sales_Forecast_SPC.pre_dur_post->64 Pre During Post.Pre During Post'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_SPC.pre_dur_post
+	toColumn: '64 Pre During Post'.'Pre During Post'
+
+relationship 'F_Sales_Forecast_SPC.prod_key->31 Product.prod_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_SPC.prod_key
+	toColumn: '31 Product'.prod_key
+
+relationship 'F_Sales_Forecast_SPC.store_key->61 Store.store_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_SPC.store_key
+	toColumn: '61 Store'.store_key
+
+relationship 'F_Sales_Forecast_SPC.store_prod_group_seg_key->63 Store Product Group.group_seg_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_SPC.store_prod_group_seg_key
+	toColumn: '63 Store Product Group'.group_seg_key
+
+relationship 'F_Sales_Forecast_SWL1.data_provider_key->10 Data Provider.data_provider_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_SWL1.data_provider_key
+	toColumn: '10 Data Provider'.data_provider_key
+
+relationship 'F_Sales_Forecast_SWL1.dp_time_key->20 Time.dp_time_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_SWL1.dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship 'F_Sales_Forecast_SWL1.dp_time_key->20 Time.dp_time_key_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_SWL1.dp_time_key
+	toColumn: '20 Time'.dp_time_key_364
+
+relationship 'F_Sales_Forecast_SWL1.dp_time_key->20 Time.dp_time_key_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_SWL1.dp_time_key
+	toColumn: '20 Time'.dp_time_key_365
+
+relationship 'F_Sales_Forecast_SWL1.forecast_key->23 Time Sales Forecast.forecast_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_SWL1.forecast_key
+	toColumn: '23 Time Sales Forecast'.forecast_key
+
+relationship 'F_Sales_Forecast_SWL1.prod_key->31 Product.prod_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_SWL1.prod_key
+	toColumn: '31 Product'.prod_key
+
+relationship 'F_Sales_Forecast_SWL1.store_key->61 Store.store_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_SWL1.store_key
+	toColumn: '61 Store'.store_key
+
+relationship 'F_Sales_Forecast_SWL1.wh_key->51 Warehouse.wh_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_SWL1.wh_key
+	toColumn: '51 Warehouse'.wh_key
+
+relationship 'F_Sales_Forecast_SWL1_SPC.data_provider_key->10 Data Provider.data_provider_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_SWL1_SPC.data_provider_key
+	toColumn: '10 Data Provider'.data_provider_key
+
+relationship 'F_Sales_Forecast_SWL1_SPC.dp_time_key->20 Time.dp_time_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_SWL1_SPC.dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship 'F_Sales_Forecast_SWL1_SPC.dp_time_key->20 Time.dp_time_key_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_SWL1_SPC.dp_time_key
+	toColumn: '20 Time'.dp_time_key_364
+
+relationship 'F_Sales_Forecast_SWL1_SPC.dp_time_key->20 Time.dp_time_key_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_SWL1_SPC.dp_time_key
+	toColumn: '20 Time'.dp_time_key_365
+
+relationship 'F_Sales_Forecast_SWL1_SPC.forecast_key->23 Time Sales Forecast.forecast_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_SWL1_SPC.forecast_key
+	toColumn: '23 Time Sales Forecast'.forecast_key
+
+relationship 'F_Sales_Forecast_SWL1_SPC.pre_dur_post->64 Pre During Post.Pre During Post'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_SWL1_SPC.pre_dur_post
+	toColumn: '64 Pre During Post'.'Pre During Post'
+
+relationship 'F_Sales_Forecast_SWL1_SPC.prod_key->31 Product.prod_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_SWL1_SPC.prod_key
+	toColumn: '31 Product'.prod_key
+
+relationship 'F_Sales_Forecast_SWL1_SPC.store_key->61 Store.store_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_SWL1_SPC.store_key
+	toColumn: '61 Store'.store_key
+
+relationship 'F_Sales_Forecast_SWL1_SPC.store_prod_group_seg_key->63 Store Product Group.group_seg_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_SWL1_SPC.store_prod_group_seg_key
+	toColumn: '63 Store Product Group'.group_seg_key
+
+relationship 'F_Sales_Forecast_SWL1_SPC.wh_key->51 Warehouse.wh_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_SWL1_SPC.wh_key
+	toColumn: '51 Warehouse'.wh_key
+
+relationship 'F_Sales_Forecast_SWL2.data_provider_key->10 Data Provider.data_provider_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_SWL2.data_provider_key
+	toColumn: '10 Data Provider'.data_provider_key
+
+relationship 'F_Sales_Forecast_SWL2.dp_time_key->20 Time.dp_time_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_SWL2.dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship 'F_Sales_Forecast_SWL2.dp_time_key->20 Time.dp_time_key_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_SWL2.dp_time_key
+	toColumn: '20 Time'.dp_time_key_364
+
+relationship 'F_Sales_Forecast_SWL2.dp_time_key->20 Time.dp_time_key_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_SWL2.dp_time_key
+	toColumn: '20 Time'.dp_time_key_365
+
+relationship 'F_Sales_Forecast_SWL2.forecast_key->23 Time Sales Forecast.forecast_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_SWL2.forecast_key
+	toColumn: '23 Time Sales Forecast'.forecast_key
+
+relationship 'F_Sales_Forecast_SWL2.prod_key->31 Product.prod_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_SWL2.prod_key
+	toColumn: '31 Product'.prod_key
+
+relationship 'F_Sales_Forecast_SWL2.wh_key->51 Warehouse.wh_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_SWL2.wh_key
+	toColumn: '51 Warehouse'.wh_key
+
+relationship 'F_Sales_Forecast_SWL3.data_provider_key->10 Data Provider.data_provider_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_SWL3.data_provider_key
+	toColumn: '10 Data Provider'.data_provider_key
+
+relationship 'F_Sales_Forecast_SWL3.dp_time_key->20 Time.dp_time_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_SWL3.dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship 'F_Sales_Forecast_SWL3.dp_time_key->20 Time.dp_time_key_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_SWL3.dp_time_key
+	toColumn: '20 Time'.dp_time_key_364
+
+relationship 'F_Sales_Forecast_SWL3.dp_time_key->20 Time.dp_time_key_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_SWL3.dp_time_key
+	toColumn: '20 Time'.dp_time_key_365
+
+relationship 'F_Sales_Forecast_SWL3.forecast_key->23 Time Sales Forecast.forecast_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_SWL3.forecast_key
+	toColumn: '23 Time Sales Forecast'.forecast_key
+
+relationship 'F_Sales_Forecast_SWL3.prod_key->31 Product.prod_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_SWL3.prod_key
+	toColumn: '31 Product'.prod_key
+
+relationship 'F_Sales_Forecast_SWL3.store_key->61 Store.store_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_SWL3.store_key
+	toColumn: '61 Store'.store_key
+
+relationship 'F_Sales_Forecast_SWL3.wh_key->51 Warehouse.wh_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_SWL3.wh_key
+	toColumn: '51 Warehouse'.wh_key
+
+relationship 'F_Sales_Forecast_SWL3_SPC.data_provider_key->10 Data Provider.data_provider_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_SWL3_SPC.data_provider_key
+	toColumn: '10 Data Provider'.data_provider_key
+
+relationship 'F_Sales_Forecast_SWL3_SPC.dp_time_key->20 Time.dp_time_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_SWL3_SPC.dp_time_key
+	toColumn: '20 Time'.dp_time_key
+
+relationship 'F_Sales_Forecast_SWL3_SPC.dp_time_key->20 Time.dp_time_key_364'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_SWL3_SPC.dp_time_key
+	toColumn: '20 Time'.dp_time_key_364
+
+relationship 'F_Sales_Forecast_SWL3_SPC.dp_time_key->20 Time.dp_time_key_365'
+	isActive: false
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_SWL3_SPC.dp_time_key
+	toColumn: '20 Time'.dp_time_key_365
+
+relationship 'F_Sales_Forecast_SWL3_SPC.forecast_key->23 Time Sales Forecast.forecast_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_SWL3_SPC.forecast_key
+	toColumn: '23 Time Sales Forecast'.forecast_key
+
+relationship 'F_Sales_Forecast_SWL3_SPC.pre_dur_post->64 Pre During Post.Pre During Post'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_SWL3_SPC.pre_dur_post
+	toColumn: '64 Pre During Post'.'Pre During Post'
+
+relationship 'F_Sales_Forecast_SWL3_SPC.prod_key->31 Product.prod_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_SWL3_SPC.prod_key
+	toColumn: '31 Product'.prod_key
+
+relationship 'F_Sales_Forecast_SWL3_SPC.store_key->61 Store.store_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_SWL3_SPC.store_key
+	toColumn: '61 Store'.store_key
+
+relationship 'F_Sales_Forecast_SWL3_SPC.store_prod_group_seg_key->63 Store Product Group.group_seg_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_SWL3_SPC.store_prod_group_seg_key
+	toColumn: '63 Store Product Group'.group_seg_key
+
+relationship 'F_Sales_Forecast_SWL3_SPC.wh_key->51 Warehouse.wh_key'
+	relyOnReferentialIntegrity
+	fromColumn: F_Sales_Forecast_SWL3_SPC.wh_key
+	toColumn: '51 Warehouse'.wh_key
+

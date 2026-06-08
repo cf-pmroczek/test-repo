@@ -1,0 +1,34 @@
+﻿table '91 Variant Value 1'
+	isHidden
+
+	column attr_key
+		dataType: string
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = attr_key
+
+	column 'Source System ID (Variant Value 1)'
+		dataType: string
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = Source_System_ID_Variant_Value_1
+
+	column 'Variant Value 1'
+		dataType: string
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = Variant_Value_1
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V91_Variant_Value_1
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = wmuspgdaily
+

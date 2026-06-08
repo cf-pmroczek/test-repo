@@ -1,0 +1,116 @@
+﻿table F_POS_S_SWL3
+	isHidden
+
+	column business_event_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		displayFolder: 000 Dim Keys
+		summarizeBy: none
+
+		annotation sourceColumn = business_event_key
+
+	column data_provider_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		displayFolder: 000 Dim Keys
+		summarizeBy: none
+
+		annotation sourceColumn = data_provider_key
+
+	column day_date
+		dataType: dateTime
+		isHidden
+		displayFolder: 000 Dim Keys
+		summarizeBy: none
+
+		annotation sourceColumn = day_date
+
+	column dp_time_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		displayFolder: 000 Dim Keys
+		summarizeBy: none
+
+		annotation sourceColumn = dp_time_key
+
+	column POS_Cost_Sales
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = POS Cost Sales
+
+		annotation sourceColumn = POS_Cost_Sales
+
+	column pos_flags
+		dataType: int64
+		isHidden
+		displayFolder: 000 Dim Keys
+		summarizeBy: none
+
+		annotation sourceColumn = pos_flags
+
+	column POS_Unit_Sales
+		dataType: decimal
+		isHidden
+		formatString: #,##0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = POS Unit Sales
+
+		annotation sourceColumn = POS_Unit_Sales
+
+	column POS_Value_Sales
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = POS Value Sales
+
+		annotation sourceColumn = POS_Value_Sales
+
+	column prod_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		displayFolder: 000 Dim Keys
+		summarizeBy: none
+
+		annotation sourceColumn = prod_key
+
+	column store_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		displayFolder: 000 Dim Keys
+		summarizeBy: none
+
+		annotation sourceColumn = store_key
+
+	column wh_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		displayFolder: 000 Dim Keys
+		summarizeBy: none
+
+		annotation sourceColumn = wh_key
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = VF_POS_S_Daily_SWL3
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = wmca
+

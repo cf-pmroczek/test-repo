@@ -1,0 +1,6 @@
+CSV,key,row_num,model_name,D,W,comments,table_name,dataCategory,isHidden,part_count,mode,alternateSourcePrecedence,connection,aas,schema_name,fast_table (partition),RLS_filter_statement,fromClause,extraDummyRowValues,dataStudioEditable,lineageTag,PBI_ResultType,PBI_NavigationStepName
+--,nn_11 Time Nielsen Calendar,1,nn,n,n,,11 Time Nielsen Calendar,,,,,,,Nielsen Consumption CA,,,,,,,08b4ad3b-70bb-4c06-ae59-68a8e7a58452,,
+--,nn_10 Time Nielsen Rolling Periods,2,nn,n,n,,10 Time Nielsen Rolling Periods,,,,,,,Nielsen Consumption CA,,,,,,,b802e3df-f608-41f3-90ba-ead67eb0beea,Table,
+--,nn_30 Customer,3,nn,n,n,,30 Customer,,,,,,,Nielsen Consumption CA,,,,,,,308978f0-3bd4-43ba-ac49-93ee12a11284,Table,
+--,nn_20 Product,4,nn,n,n,,20 Product,,,,,,,Nielsen Consumption CA,,,,,,,dcb63b2c-20a6-4fef-8dca-0d77cdc6ae03,Table,
+--,nn_00 Measures,5,nn,n,n,,00 Measures,,,,,,,Nielsen Consumption CA,,,,,,,52ab3957-416a-4818-98db-d821c1f98773,Table,Navigation

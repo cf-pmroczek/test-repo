@@ -1,0 +1,18 @@
+﻿table '90 Banner Auth Flag'
+
+	column 'Banner Auth Flag'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumn = Banner_Auth_Flag
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V90_Banner_Auth_Flag
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = fmnaweekly
+

@@ -1,0 +1,34 @@
+﻿table '91 Part of Bundle (Y/N)'
+	isHidden
+
+	column attr_key
+		dataType: string
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = attr_key
+
+	column 'Part of Bundle (Y/N)'
+		dataType: string
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = Part_of_Bundle_Y/N
+
+	column 'Source System ID (Part of Bundle (Y/N))'
+		dataType: string
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = Source_System_ID_Part_of_Bundle_Y/N
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V91_Part_of_Bundle_YN
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = wmuspgdaily
+

@@ -1,0 +1,438 @@
+﻿perspective 'Amazon GEO'
+
+	perspectiveTable '00 Measures'
+
+		perspectiveMeasure averageSalesDiscountAmount
+
+		perspectiveMeasure averageSellingPriceAmount
+
+		perspectiveMeasure contraCogsAmount
+
+		perspectiveMeasure contraCogsPerUnitAmount
+
+		perspectiveMeasure netPPM
+
+		perspectiveMeasure salesDiscountAmount
+
+		perspectiveMeasure shippedCogsAmount
+
+		perspectiveMeasure shippedUnitsWithRevenueAmount
+
+		perspectiveMeasure shippedUnitsWithRevenueUnits
+
+	perspectiveTable '10 Data Provider'
+
+		perspectiveColumn 'Anti Trust Flag'
+
+		perspectiveColumn 'Customer Abbreviation'
+
+		perspectiveColumn 'Customer Icon URL'
+
+		perspectiveColumn 'Customer Last Complete Month'
+
+		perspectiveColumn 'Customer Last Complete Month End Date'
+
+		perspectiveColumn 'Customer Last Complete Week'
+
+		perspectiveColumn 'Customer Last Complete Week End Date'
+
+		perspectiveColumn 'Customer Last Partial Month'
+
+		perspectiveColumn 'Customer Last Partial Month End Date'
+
+		perspectiveColumn 'Customer Last Partial Week'
+
+		perspectiveColumn 'Customer Last Partial Week End Date'
+
+		perspectiveColumn 'Customer Logo URL'
+
+		perspectiveColumn 'Customer Name'
+
+		perspectiveColumn 'Customer Retailer Name'
+
+		perspectiveColumn data_provider_key
+
+		perspectiveColumn 'Date of most recent Data'
+
+		perspectiveColumn 'Date of most recent Store Inv Data'
+
+		perspectiveColumn 'Day Name of most recent Data'
+
+		perspectiveColumn 'Day Name of most recent Store Inv Data'
+
+		perspectiveColumn 'ISO Country Code'
+
+		perspectiveColumn 'ISO Country Number'
+
+		perspectiveColumn 'PG Std Area'
+
+		perspectiveColumn 'PG Std Country Group'
+
+		perspectiveColumn 'PG Std Country Name'
+
+		perspectiveColumn 'PG Std Region'
+
+		perspectiveColumn 'PG Std Reporting Group'
+
+		perspectiveColumn 'Real Month Last Complete Month'
+
+		perspectiveColumn 'Real Month Last Complete Month End Date'
+
+		perspectiveColumn 'Real Month Last Partial Month'
+
+		perspectiveColumn 'Real Month Last Partial Month End Date'
+
+		perspectiveColumn 'Source System ID'
+
+		perspectiveColumn 'Standard Last Complete Month'
+
+		perspectiveColumn 'Standard Last Complete Month End Date'
+
+		perspectiveColumn 'Standard Last Complete Week'
+
+		perspectiveColumn 'Standard Last Complete Week End Date'
+
+		perspectiveColumn 'Standard Last Partial Month'
+
+		perspectiveColumn 'Standard Last Partial Month End Date'
+
+		perspectiveColumn 'Standard Last Partial Week'
+
+		perspectiveColumn 'Standard Last Partial Week End Date'
+
+		perspectiveColumn 'Store Inventory Available Flag'
+
+		perspectiveColumn 'Values Include Sales Tax Flag'
+
+		perspectiveColumn 'Warehouse Inventory Available Flag'
+
+	perspectiveTable '20 Time'
+
+		perspectiveColumn '# of days in Month (445)'
+
+		perspectiveColumn '# of days in Month (Cust)'
+
+		perspectiveColumn '# of days in Month (Real)'
+
+		perspectiveColumn '# of days in Quarter (445)'
+
+		perspectiveColumn '# of days in Quarter (Cust)'
+
+		perspectiveColumn '# of days in Quarter (Real)'
+
+		perspectiveColumn '# of days in Week (445)'
+
+		perspectiveColumn '# of days in Week (Cust)'
+
+		perspectiveColumn '# of days in Year (445)'
+
+		perspectiveColumn '# of days in Year (Cust)'
+
+		perspectiveColumn '# of days in Year (Real)'
+
+		perspectiveColumn 'Cal Month (Cust)'
+
+		perspectiveColumn 'Cal Quarter (Cust)'
+
+		perspectiveColumn 'Cal Week (Cust)'
+
+		perspectiveColumn 'Cal Year (Cust)'
+
+		perspectiveColumn 'Cal Year Order Name (Cust)'
+
+		perspectiveColumn 'Customer Name (Time)'
+
+		perspectiveColumn data_provider_key
+
+		perspectiveColumn 'Day (445)'
+
+		perspectiveColumn 'Day (Cust)'
+
+		perspectiveColumn 'Day (Real)'
+
+		perspectiveColumn 'Day Date (445)'
+
+		perspectiveColumn 'Day Date (Cust)'
+
+		perspectiveColumn 'Day Date (Real)'
+
+		perspectiveColumn 'Day of Month (445)'
+
+		perspectiveColumn 'Day of Month (Cust)'
+
+		perspectiveColumn 'Day of Month (Real)'
+
+		perspectiveColumn 'Day of Quarter (445)'
+
+		perspectiveColumn 'Day of Quarter (Cust)'
+
+		perspectiveColumn 'Day of Quarter (Real)'
+
+		perspectiveColumn 'Day of Week (445)'
+
+		perspectiveColumn 'Day of Week (Cust)'
+
+		perspectiveColumn 'Day of Year (445)'
+
+		perspectiveColumn 'Day of Year (Cust)'
+
+		perspectiveColumn 'Day of Year (Real)'
+
+		perspectiveColumn 'Day Order (445)'
+
+		perspectiveColumn 'Day Order (Cust)'
+
+		perspectiveColumn 'Day Order (Real)'
+
+		perspectiveColumn dp_time_key
+
+		perspectiveColumn 'Month (445)'
+
+		perspectiveColumn 'Month (Cust)'
+
+		perspectiveColumn 'Month (Real)'
+
+		perspectiveColumn 'Month Abbr (445)'
+
+		perspectiveColumn 'Month Abbr (Cust)'
+
+		perspectiveColumn 'Month Abbr (Real)'
+
+		perspectiveColumn 'Month End Date (445)'
+
+		perspectiveColumn 'Month End Date (Cust)'
+
+		perspectiveColumn 'Month End Date (Real)'
+
+		perspectiveColumn 'Month Name (445)'
+
+		perspectiveColumn 'Month Name (Cust)'
+
+		perspectiveColumn 'Month Name (Real)'
+
+		perspectiveColumn 'Month of Quarter (445)'
+
+		perspectiveColumn 'Month of Quarter (Cust)'
+
+		perspectiveColumn 'Month of Quarter (Real)'
+
+		perspectiveColumn 'Month of Year (445)'
+
+		perspectiveColumn 'Month of Year (Cust)'
+
+		perspectiveColumn 'Month of Year (Real)'
+
+		perspectiveColumn 'Month Order (445)'
+
+		perspectiveColumn 'Month Order (Cust)'
+
+		perspectiveColumn 'Month Order (Real)'
+
+		perspectiveColumn 'Month Start Date (445)'
+
+		perspectiveColumn 'Month Start Date (Cust)'
+
+		perspectiveColumn 'Month Start Date (Real)'
+
+		perspectiveColumn 'PG Month (445)'
+
+		perspectiveColumn 'PG Month (Cust)'
+
+		perspectiveColumn 'PG Month (Real)'
+
+		perspectiveColumn 'PG Quarter (445)'
+
+		perspectiveColumn 'PG Quarter (Cust)'
+
+		perspectiveColumn 'PG Quarter (Real)'
+
+		perspectiveColumn 'PG Week (445)'
+
+		perspectiveColumn 'PG Week (Cust)'
+
+		perspectiveColumn 'PG Year (445)'
+
+		perspectiveColumn 'PG Year (Cust)'
+
+		perspectiveColumn 'PG Year (Real)'
+
+		perspectiveColumn 'PG Year Order Name (445)'
+
+		perspectiveColumn 'PG Year Order Name (Cust)'
+
+		perspectiveColumn 'PG Year Order Name (Real)'
+
+		perspectiveColumn 'Quarter (445)'
+
+		perspectiveColumn 'Quarter (Cust)'
+
+		perspectiveColumn 'Quarter (Real)'
+
+		perspectiveColumn 'Quarter Abbr (445)'
+
+		perspectiveColumn 'Quarter Abbr (Cust)'
+
+		perspectiveColumn 'Quarter Abbr (Real)'
+
+		perspectiveColumn 'Quarter End Date (445)'
+
+		perspectiveColumn 'Quarter End Date (Cust)'
+
+		perspectiveColumn 'Quarter End Date (Real)'
+
+		perspectiveColumn 'Quarter Start Date (445)'
+
+		perspectiveColumn 'Quarter Start Date (Cust)'
+
+		perspectiveColumn 'Quarter Start Date (Real)'
+
+		perspectiveColumn 'Source System ID (Time)'
+
+		perspectiveColumn 'Store Inv Day Order (445)'
+
+		perspectiveColumn 'Store Inv Day Order (Cust)'
+
+		perspectiveColumn 'Store Inv Day Order (Real)'
+
+		perspectiveColumn 'Store Inv Week Order (445)'
+
+		perspectiveColumn 'Store Inv Week Order (Cust)'
+
+		perspectiveColumn 'Week (445)'
+
+		perspectiveColumn 'Week (Cust)'
+
+		perspectiveColumn 'Week Abbr (445)'
+
+		perspectiveColumn 'Week Abbr (Cust)'
+
+		perspectiveColumn 'Week End Date (445)'
+
+		perspectiveColumn 'Week End Date (Cust)'
+
+		perspectiveColumn 'Week ending Fri (445)'
+
+		perspectiveColumn 'Week ending Mon (445)'
+
+		perspectiveColumn 'Week ending Sat (445)'
+
+		perspectiveColumn 'Week ending Sun (445)'
+
+		perspectiveColumn 'Week ending Thu (445)'
+
+		perspectiveColumn 'Week ending Tue (445)'
+
+		perspectiveColumn 'Week ending Wed (445)'
+
+		perspectiveColumn 'Week of Month (445)'
+
+		perspectiveColumn 'Week of Month (Cust)'
+
+		perspectiveColumn 'Week of Quarter (445)'
+
+		perspectiveColumn 'Week of Quarter (Cust)'
+
+		perspectiveColumn 'Week of Year (445)'
+
+		perspectiveColumn 'Week of Year (Cust)'
+
+		perspectiveColumn 'Week Order (445)'
+
+		perspectiveColumn 'Week Order (Cust)'
+
+		perspectiveColumn 'Week Start Date (445)'
+
+		perspectiveColumn 'Week Start Date (Cust)'
+
+		perspectiveColumn 'Weekday Long Name (445)'
+
+		perspectiveColumn 'Weekday Long Name (Cust)'
+
+		perspectiveColumn 'Weekday Long Name (Real)'
+
+		perspectiveColumn 'Weekday Name (445)'
+
+		perspectiveColumn 'Weekday Name (Cust)'
+
+		perspectiveColumn 'Weekday Name (Real)'
+
+		perspectiveColumn 'Year (445)'
+
+		perspectiveColumn 'Year (Cust)'
+
+		perspectiveColumn 'Year (Real)'
+
+		perspectiveColumn 'Year Abbr (445)'
+
+		perspectiveColumn 'Year Abbr (Cust)'
+
+		perspectiveColumn 'Year Abbr (Real)'
+
+		perspectiveColumn 'Year End Date (445)'
+
+		perspectiveColumn 'Year End Date (Cust)'
+
+		perspectiveColumn 'Year End Date (Real)'
+
+		perspectiveColumn 'Year Order Name (445)'
+
+		perspectiveColumn 'Year Order Name (Cust)'
+
+		perspectiveColumn 'Year Order Name (Real)'
+
+		perspectiveColumn 'Year Start Date (445)'
+
+		perspectiveColumn 'Year Start Date (Cust)'
+
+		perspectiveColumn 'Year Start Date (Real)'
+
+	perspectiveTable '31 Product'
+
+		perspectiveColumn ASIN
+
+		perspectiveColumn Brand
+
+		perspectiveColumn 'Manufacturer Code'
+
+		perspectiveColumn 'Marketplace ID'
+
+		perspectiveColumn 'Parent ASIN'
+
+		perspectiveColumn 'Prep Instructions'
+
+		perspectiveColumn 'Prep Instructions Performed By'
+
+		perspectiveColumn 'Product Group Description'
+
+		perspectiveColumn 'Product Title'
+
+		perspectiveColumn 'Release Date'
+
+		perspectiveColumn 'Replenishment Category'
+
+		perspectiveColumn UPC
+
+	perspectiveTable '61 Store'
+
+		perspectiveColumn 'AMZ OB Region'
+
+		perspectiveColumn 'Country Zip Code'
+
+		perspectiveColumn 'Ship To City'
+
+		perspectiveColumn 'Ship To Country Code'
+
+		perspectiveColumn 'Ship To State Or Province'
+
+		perspectiveColumn 'Ship To Store ID'
+
+		perspectiveColumn 'Ship To Store Name'
+
+		perspectiveColumn 'Ship To Store Number'
+
+		perspectiveColumn 'Ship To Zip Code'
+
+		perspectiveColumn 'Zip Code 2 Digits'
+
+	annotation code = P25
+

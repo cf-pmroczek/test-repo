@@ -1,0 +1,18 @@
+﻿table '95 DC Status Effective Date'
+
+	column 'DC Status Effective Date'
+		dataType: dateTime
+		summarizeBy: none
+
+		annotation sourceColumn = DC_Status_Effective_Date
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V95_DC_Status_Effective_Date
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = fmnadaily
+

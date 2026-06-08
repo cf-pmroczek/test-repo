@@ -1,0 +1,18 @@
+﻿table '90 Display Item Indicator'
+
+	column 'Display Item Indicator'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumn = Display_Item_Indicator
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V90_Display_Item_Indicator
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = fmnaweekly
+

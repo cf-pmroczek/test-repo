@@ -1,0 +1,151 @@
+﻿table '00 Measures Custom'
+
+	measure '# of Weeks' =
+			SWITCH (
+			    SELECTEDVALUE ( '21 Time Rolling (Cust)'[Period Name (Cust)] ),
+			    "L52W", 52,
+			    "L26W", 26,
+			    "L13W", 13,
+			    "L4W", 4,
+			    "LW", 1
+			)
+		formatString: #,0
+
+		annotation comments = Count of Weeks used in PSW calcs
+
+		annotation created_by = valdivieso.j@pg.com
+
+		annotation last_updated_by = valdivieso.j@pg.com
+
+	measure '$ PSW' = [$ Sales] / DISTINCTCOUNT ( '61 Store'[Store Number] ) / [# of Weeks]
+		formatString: $#,0
+		displayFolder: 010 Sales
+
+		annotation comments = Sales Per Store Per Week
+
+		annotation created_by = valdivieso.j@pg.com
+
+		annotation last_updated_by = valdivieso.j@pg.com
+
+	measure AUR = [$ Sales] / [Unit Sales]
+		formatString: $,0.00
+		displayFolder: 010 Sales
+
+		annotation comments = Average Unit Retail
+
+		annotation created_by = valdivieso.j@pg.com
+
+		annotation last_updated_by = valdivieso.j@pg.com
+
+	measure 'Clearance % of $' = [Clearance $ Sales] / [$ Sales]
+		formatString: #,0.00%;-#,0.00%;#,0.00%
+		displayFolder: 010 Sales
+
+		annotation comments = Clearance as a % of sales, helps to pinpoint underperforming items that need price reduction to get off the shelf or poor performing stores
+
+		annotation created_by = valdivieso.j@pg.com
+
+		annotation last_updated_by = valdivieso.j@pg.com
+
+	measure 'Clearance % of Units' = [Clearance Unit Sales] / [Unit Sales]
+		formatString: #,0.00%;-#,0.00%;#,0.00%
+		displayFolder: 010 Sales
+
+		annotation comments = clearance units as a % of total units
+
+		annotation created_by = valdivieso.j@pg.com
+
+		annotation last_updated_by = valdivieso.j@pg.com
+
+	measure 'L13W Run Rate' =
+			CALCULATE (
+			    [POS Unit Sales],
+			    '21 Time Rolling (445)'[Period Name (445)] = "L13W"
+			) / 13
+		formatString: #,0.00
+		displayFolder: 010 Sales
+
+		annotation comments = L13W Unit Run Rate to aid in inventory analysis
+
+		annotation created_by = thota.dc@pg.com
+
+		annotation last_updated_by = thota.dc@pg.com
+
+	measure 'Promo % of $' = [Promo $ Sales] / [$ Sales]
+		formatString: #,0.00%;-#,0.00%;#,0.00%
+		displayFolder: 010 Sales
+
+		annotation comments = Promo sales as a % of total sales, used to see if promos are causing a boost in overall sales
+
+		annotation created_by = valdivieso.j@pg.com
+
+		annotation last_updated_by = valdivieso.j@pg.com
+
+	measure 'Promo % of Units' = [Promo $ Sales] / [Unit Sales]
+		formatString: #,0.00%;-#,0.00%;#,0.00%
+		displayFolder: 010 Sales
+
+		annotation comments = promo units as a % of total units
+
+		annotation created_by = valdivieso.j@pg.com
+
+		annotation last_updated_by = valdivieso.j@pg.com
+
+	measure 'Store $ Avg' = [$ Sales] / DISTINCTCOUNT ( '61 Store'[Store Number] )
+		formatString: $#,0
+		displayFolder: 010 Sales
+
+		annotation comments = Averages sales per store, similar to PSW but for more custom time periods
+
+		annotation created_by = valdivieso.j@pg.com
+
+		annotation last_updated_by = valdivieso.j@pg.com
+
+	measure 'Store Shorts WH_PK' = [Whse Store Order WH_PK Sum] - [Store WH_PK Received]
+		formatString: #,0.00
+
+		annotation comments = The amount of WH_PK the store(s) were shorted.  Shorted meaning that they received less than they ordered.
+
+		annotation created_by = witko.js@pg.com
+
+		annotation last_updated_by = witko.js@pg.com
+
+	measure 'Store Unit Avg' = [Unit Sales] / DISTINCTCOUNT ( '61 Store'[Store Number] )
+		formatString: #,0
+		displayFolder: 010 Sales
+
+		annotation comments = Unit Average per store, similar as PSW but for more custom time periods
+
+		annotation created_by = valdivieso.j@pg.com
+
+		annotation last_updated_by = valdivieso.j@pg.com
+
+	measure 'Units PSW' = [Unit Sales] / DISTINCTCOUNT ( '61 Store'[Store Number] ) / [# of Weeks]
+		formatString: #,0
+		displayFolder: 010 Sales
+
+		annotation comments = Units per store per week
+
+		annotation created_by = valdivieso.j@pg.com
+
+		annotation last_updated_by = valdivieso.j@pg.com
+
+	column '00 Measures Custom'
+		dataType: string
+		isHidden
+		summarizeBy: none
+
+		annotation 'Business Description' = Dummy
+
+		annotation sourceColumn = 00_Measures_Custom
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V00_Measures
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = fmnaweekly
+

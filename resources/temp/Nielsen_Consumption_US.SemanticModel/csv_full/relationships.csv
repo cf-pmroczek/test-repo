@@ -1,0 +1,10 @@
+CSV,key,row_num,name,model_name,D,W,BLANK_7,fromTable,fromColumn,toTable,toColumn,crossFilteringBehavior,fromCardinality,securityFilteringBehavior,toCardinality,relyOnReferentialIntegrity,isActive
+--,nn_02d725fd-ea8f-4399-92c4-059066c08484,1,02d725fd-ea8f-4399-92c4-059066c08484,nn,n,n,,00 Measures,mkt_skid,30 Customer,mkt_skid,,,none,,,
+--,nn_842401fd-104d-46af-9364-e364ea0ad7a7,2,842401fd-104d-46af-9364-e364ea0ad7a7,nn,n,n,,00 Measures,prod_skid,20 Product,prod_skid,,,none,,,
+--,nn_d1fdec70-30a3-4df9-a64b-38c65325480f,3,d1fdec70-30a3-4df9-a64b-38c65325480f,nn,n,n,,00 Measures,time_perd_id,11 Time Nielsen Calendar,time_perd_id,,,,,,
+--,nn_f7a31856-8fc6-4331-9185-eb6024b64854,4,f7a31856-8fc6-4331-9185-eb6024b64854,nn,n,n,,00 Measures,time_perd_id,11 Time Nielsen Calendar,time_perd_id_ya,,,,,,FALSE
+--,nn_7b8958e0-ed90-405c-ac55-abd669b1ab11,5,7b8958e0-ed90-405c-ac55-abd669b1ab11,nn,n,n,,10 Time Nielsen Rolling Periods,time_perd_id,11 Time Nielsen Calendar,time_perd_id,bothDirections,,,,,
+--,nn_51f475e9-5aba-4ee6-87fc-f7a578fd62b7,6,51f475e9-5aba-4ee6-87fc-f7a578fd62b7,nn,n,n,,00 Measures,prod_skid,Product Agg Bridge,prod_skid,,,,,,
+--,nn_46f103b7-e8a9-4dc4-9883-547681a774ea,7,46f103b7-e8a9-4dc4-9883-547681a774ea,nn,n,n,,00 Measures,mkt_skid,Custom Agg Bridge,mkt_skid,,,,,,
+--,nn_335c3180-8cac-4219-861f-7b301c13c9bf,8,335c3180-8cac-4219-861f-7b301c13c9bf,nn,n,n,,31 Customer Custom Agg,mkt_skid,Custom Agg Bridge,mkt_skid,bothDirections,,,,,
+--,nn_ed8b5e5f-64b7-4f27-8430-e89a784d3079,9,ed8b5e5f-64b7-4f27-8430-e89a784d3079,nn,n,n,,21 Product Custom Agg,prod_skid,Product Agg Bridge,prod_skid,bothDirections,,,,,

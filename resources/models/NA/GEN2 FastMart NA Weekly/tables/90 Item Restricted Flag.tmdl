@@ -1,0 +1,18 @@
+﻿table '90 Item Restricted Flag'
+
+	column 'Item Restricted Flag'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumn = Item_Restricted_Flag
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V90_Item_Restricted_Flag
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = fmnaweekly
+

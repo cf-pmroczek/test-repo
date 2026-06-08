@@ -1,0 +1,19 @@
+﻿table '64 Pre During Post'
+
+	column 'Pre During Post'
+		dataType: string
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = Pre_During_Post
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = v64_pre_during_post
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = lumdaily
+

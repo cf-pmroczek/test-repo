@@ -1,0 +1,18 @@
+﻿table '80 PO Date'
+
+	column 'PO Date'
+		dataType: dateTime
+		summarizeBy: none
+
+		annotation sourceColumn = PO_Date
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V80_PO_Date
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = fmnaweekly
+

@@ -1,0 +1,22 @@
+﻿table '80 PO Direct to Store Flag'
+
+	column 'Direct to Store Flag'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = 1 if the PO is to be delivered directly to the store, else 0 (warehouse)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Direct_to_Store_Flag
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V80_PO_Direct_to_Store_Flag
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = fmnaweekly
+

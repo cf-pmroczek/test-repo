@@ -1,0 +1,22 @@
+﻿table '81 Store Calls Event ID'
+
+	column 'Event ID'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = Not yet implemented.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Event_ID
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V81_Store_Calls_Event_ID
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = wmcadaily
+

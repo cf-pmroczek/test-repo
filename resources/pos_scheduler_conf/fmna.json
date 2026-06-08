@@ -1,0 +1,1238 @@
+{
+  "cds_1434": {
+    "POS_STORE_DAY_FCT_V1": {
+      "VF_POS_S_Daily": {
+        "start_CY_bias": 557,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_STORE_WEEK_FCT_V1": {
+      "VF_POS_S_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    }
+  },
+  "cds_2715": {
+    "POS_STORE_DAY_FCT_V1": {
+      "VF_POS_S_Daily": {
+        "start_CY_bias": 557,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_STORE_WEEK_FCT_V1": {
+      "VF_POS_S_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_WHSE_WEEK_FCT_V1": {
+      "VF_POS_W_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    }
+  },
+  "cds_3141": {
+    "POS_SALES_FORECAST_FCT_V1": {
+      "VF_Sales_Forecast_HIST": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": 17,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_STORE_DAY_FCT_V2": {
+      "VF_POS_S_Daily": {
+        "start_CY_bias": 557,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      },
+      "VF_POS_S_Daily_ALL": {
+        "start_CY_bias": 557,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_STORE_WEEK_FCT_V2": {
+      "VF_POS_S_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      },
+      "VF_POS_S_Weekly_ALL": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    }
+  },
+  "cds_3220": {
+    "POS_STORE_DAY_FCT_V1": {
+      "VF_POS_S_Daily": {
+        "start_CY_bias": 557,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_STORE_WEEK_FCT_V1": {
+      "VF_POS_S_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    }
+  },
+  "cds_3221": {
+    "POS_STORE_WEEK_FCT_V1": {
+      "VF_POS_S_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    }
+  },
+  "cds_3484": {
+    "POS_ORDER_FCT_V1": {
+      "VF_PO": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_SALES_FORECAST_FCT_V1": {
+      "VF_Sales_Forecast_HIST": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": 17,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_STORE_DAY_FCT_V1": {
+      "VF_POS_S_Daily": {
+        "start_CY_bias": 557,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_STORE_WEEK_FCT_V1": {
+      "VF_POS_S_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_WHSE_DAY_FCT_V1": {
+      "VF_POS_W_Daily": {
+        "start_CY_bias": 567,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_WHSE_WEEK_FCT_V1": {
+      "VF_POS_W_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    }
+  },
+  "cds_3585": {
+    "POS_STORE_WEEK_FCT_V2": {
+      "VF_POS_S_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    }
+  },
+  "cds_3640": {
+    "POS_STORE_WEEK_FCT_V1": {
+      "VF_POS_S_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    }
+  },
+  "cds_3642": {
+    "POS_STORE_DAY_FCT_V1": {
+      "VF_POS_S_Daily": {
+        "start_CY_bias": 557,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_STORE_WEEK_FCT_V1": {
+      "VF_POS_S_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_WHSE_DAY_FCT_V1": {
+      "VF_POS_W_Daily": {
+        "start_CY_bias": 567,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_WHSE_WEEK_FCT_V1": {
+      "VF_POS_W_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    }
+  },
+  "cds_3650": {
+    "POS_STORE_WEEK_FCT_V1": {
+      "VF_POS_S_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    }
+  },
+  "cds_3667": {
+    "POS_STORE_WEEK_FCT_V1": {
+      "VF_POS_S_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    }
+  },
+  "cds_3702": {
+    "POS_STORE_DAY_FCT_V2": {
+      "VF_POS_S_Daily": {
+        "start_CY_bias": 557,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_STORE_WEEK_FCT_V2": {
+      "VF_POS_S_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_WHSE_WEEK_FCT_V1": {
+      "VF_POS_W_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    }
+  },
+  "cds_3726": {
+    "POS_STORE_WEEK_FCT_V1": {
+      "VF_POS_S_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    }
+  },
+  "cds_3738": {
+    "POS_ORDER_FCT_V1": {
+      "VF_PO": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_ORDER_FORECAST_FCT_V1": {
+      "VF_Order_Forecast": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_SALES_FORECAST_FCT_V1": {
+      "VF_Sales_Forecast_HIST": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": 17,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_STORE_DAY_FCT_V2": {
+      "VF_POS_S_Daily": {
+        "start_CY_bias": 557,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_STORE_WEEK_FCT_V2": {
+      "VF_POS_S_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_WHSE_DAY_FCT_V1": {
+      "VF_POS_W_Daily": {
+        "start_CY_bias": 567,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_WHSE_WEEK_FCT_V1": {
+      "VF_POS_W_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    }
+  },
+  "cds_3740": {
+    "POS_STORE_DAY_FCT_V1": {
+      "VF_POS_S_Daily": {
+        "start_CY_bias": 557,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_STORE_WEEK_FCT_V1": {
+      "VF_POS_S_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_WHSE_DAY_FCT_V1": {
+      "VF_POS_W_Daily": {
+        "start_CY_bias": 567,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_WHSE_WEEK_FCT_V1": {
+      "VF_POS_W_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    }
+  },
+  "cds_3742": {
+    "POS_STORE_WEEK_FCT_V1": {
+      "VF_POS_S_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    }
+  },
+  "cds_3750": {
+    "POS_STORE_WEEK_FCT_V1": {
+      "VF_POS_S_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    }
+  },
+  "cds_3751": {
+    "POS_STORE_WEEK_FCT_V1": {
+      "VF_POS_S_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    }
+  },
+  "cds_3752": {
+    "POS_STORE_WEEK_FCT_V1": {
+      "VF_POS_S_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    }
+  },
+  "cds_3754": {
+    "POS_STORE_WEEK_FCT_V1": {
+      "VF_POS_S_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    }
+  },
+  "cds_3755": {
+    "POS_STORE_WEEK_FCT_V1": {
+      "VF_POS_S_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    }
+  },
+  "cds_3756": {
+    "POS_STORE_WEEK_FCT_V1": {
+      "VF_POS_S_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_WHSE_WEEK_FCT_V1": {
+      "VF_POS_W_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    }
+  },
+  "cds_3757": {
+    "POS_STORE_DAY_FCT_V2": {
+      "VF_POS_S_Daily": {
+        "start_CY_bias": 557,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      },
+      "VF_POS_S_Daily_ALL": {
+        "start_CY_bias": 557,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_STORE_WEEK_FCT_V2": {
+      "VF_POS_S_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      },
+      "VF_POS_S_Weekly_ALL": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    }
+  },
+  "cds_3764": {
+    "POS_STORE_WEEK_FCT_V2": {
+      "VF_POS_S_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    }
+  },
+  "cds_3765": {
+    "POS_ORDER_FORECAST_FCT_V1": {
+      "VF_Order_Forecast": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_STORE_DAY_FCT_V1": {
+      "VF_POS_S_Daily": {
+        "start_CY_bias": 557,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_STORE_WEEK_FCT_V1": {
+      "VF_POS_S_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_WHSE_DAY_FCT_V1": {
+      "VF_POS_W_Daily": {
+        "start_CY_bias": 567,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_WHSE_WEEK_FCT_V1": {
+      "VF_POS_W_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    }
+  },
+  "cds_3776": {
+    "POS_STORE_DAY_FCT_V1": {
+      "VF_POS_S_Daily": {
+        "start_CY_bias": 557,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_STORE_WEEK_FCT_V1": {
+      "VF_POS_S_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    }
+  },
+  "cds_3777": {
+    "POS_STORE_WEEK_FCT_V1": {
+      "VF_POS_S_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    }
+  },
+  "cds_3785": {
+    "POS_STORE_DAY_FCT_V1": {
+      "VF_POS_S_Daily": {
+        "start_CY_bias": 557,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_STORE_WEEK_FCT_V1": {
+      "VF_POS_S_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    }
+  },
+  "cds_3830": {
+    "POS_STORE_WEEK_FCT_V1": {
+      "VF_POS_S_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    }
+  },
+  "cds_3831": {
+    "POS_STORE_WEEK_FCT_V1": {
+      "VF_POS_S_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    }
+  },
+  "cds_3843": {
+    "POS_STORE_WEEK_FCT_V1": {
+      "VF_POS_S_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      },
+      "VF_POS_S_Weekly_ALL": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    }
+  },
+  "cds_3844": {
+    "POS_STORE_DAY_FCT_V2": {
+      "VF_POS_S_Daily": {
+        "start_CY_bias": 557,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      },
+      "VF_POS_S_Daily_ALL": {
+        "start_CY_bias": 557,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    }
+  },
+  "cds_3846": {
+    "POS_STORE_WEEK_FCT_V1": {
+      "VF_POS_S_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      },
+      "VF_POS_S_Weekly_ALL": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    }
+  },
+  "cds_3883": {
+    "POS_STORE_DAY_FCT_V1": {
+      "VF_POS_S_Daily": {
+        "start_CY_bias": 557,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      },
+      "VF_POS_S_Daily_ALL": {
+        "start_CY_bias": 557,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_STORE_WEEK_FCT_V1": {
+      "VF_POS_S_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      },
+      "VF_POS_S_Weekly_ALL": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    }
+  },
+  "cds_3884": {
+    "POS_STORE_DAY_FCT_V1": {
+      "VF_POS_S_Daily": {
+        "start_CY_bias": 557,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      },
+      "VF_POS_S_Daily_ALL": {
+        "start_CY_bias": 557,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_STORE_WEEK_FCT_V1": {
+      "VF_POS_S_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      },
+      "VF_POS_S_Weekly_ALL": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    }
+  },
+  "cds_3988": {
+    "POS_STORE_WEEK_FCT_V1": {
+      "VF_POS_S_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    }
+  },
+  "cds_4000": {
+    "POS_STORE_WEEK_FCT_V1": {
+      "VF_POS_S_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_WHSE_WEEK_FCT_V1": {
+      "VF_POS_W_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    }
+  },
+  "cds_4038": {
+    "POS_STORE_DAY_FCT_V1": {
+      "VF_POS_S_Daily": {
+        "start_CY_bias": 557,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_STORE_WEEK_FCT_V1": {
+      "VF_POS_S_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    }
+  },
+  "cds_4039": {
+    "POS_STORE_DAY_FCT_V1": {
+      "VF_POS_S_Daily": {
+        "start_CY_bias": 557,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_STORE_WEEK_FCT_V1": {
+      "VF_POS_S_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    }
+  },
+  "cds_4046": {
+    "POS_ORDER_FCT_V1": {
+      "VF_PO": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_STORE_DAY_FCT_V1": {
+      "VF_POS_S_Daily": {
+        "start_CY_bias": 557,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_STORE_WEEK_FCT_V1": {
+      "VF_POS_S_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_WHSE_DAY_FCT_V1": {
+      "VF_POS_W_Daily": {
+        "start_CY_bias": 567,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_WHSE_WEEK_FCT_V1": {
+      "VF_POS_W_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    }
+  },
+  "cds_4078": {
+    "POS_STORE_DAY_FCT_V1": {
+      "VF_POS_S_Daily": {
+        "start_CY_bias": 557,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      },
+      "VF_POS_S_Daily_ALL": {
+        "start_CY_bias": 557,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_STORE_WEEK_FCT_V1": {
+      "VF_POS_S_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      },
+      "VF_POS_S_Weekly_ALL": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    }
+  },
+  "cds_4089": {
+    "POS_ORDER_FCT_V1": {
+      "VF_PO": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_ORDER_FORECAST_FCT_V1": {
+      "VF_Order_Forecast": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_STORE_DAY_FCT_V1": {
+      "VF_POS_S_Daily": {
+        "start_CY_bias": 557,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_STORE_WEEK_FCT_V1": {
+      "VF_POS_S_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_WHSE_DAY_FCT_V1": {
+      "VF_POS_W_Daily": {
+        "start_CY_bias": 567,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_WHSE_WEEK_FCT_V1": {
+      "VF_POS_W_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    }
+  },
+  "cds_4104": {
+    "POS_STORE_WEEK_FCT_V1": {
+      "VF_POS_S_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": true
+      }
+    }
+  },
+  "cds_4148": {
+    "POS_STORE_DAY_FCT_V1": {
+      "VF_POS_S_Daily": {
+        "start_CY_bias": 557,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_STORE_WEEK_FCT_V1": {
+      "VF_POS_S_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    }
+  },
+  "cds_4149": {
+    "POS_STORE_WEEK_FCT_V2": {
+      "VF_POS_S_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      },
+      "VF_POS_S_Weekly_ALL": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    }
+  },
+  "cds_4164": {
+    "POS_STORE_WEEK_FCT_V2": {
+      "VF_POS_S_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    }
+  },
+  "cds_4174": {
+    "POS_STORE_DAY_FCT_V1": {
+      "VF_POS_S_Daily": {
+        "start_CY_bias": 557,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_STORE_WEEK_FCT_V1": {
+      "VF_POS_S_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    }
+  },
+  "cds_4175": {
+    "POS_STORE_DAY_FCT_V1": {
+      "VF_POS_S_Daily": {
+        "start_CY_bias": 557,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      },
+      "VF_POS_S_Daily_ALL": {
+        "start_CY_bias": 557,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_STORE_WEEK_FCT_V1": {
+      "VF_POS_S_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      },
+      "VF_POS_S_Weekly_ALL": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    }
+  },
+  "cds_4204": {
+    "POS_STORE_DAY_FCT_V1": {
+      "VF_POS_S_Daily": {
+        "start_CY_bias": 557,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_STORE_WEEK_FCT_V1": {
+      "VF_POS_S_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    }
+  }
+}

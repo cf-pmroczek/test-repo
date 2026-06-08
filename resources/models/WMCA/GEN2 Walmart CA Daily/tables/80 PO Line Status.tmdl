@@ -1,0 +1,22 @@
+﻿table '80 PO Line Status'
+
+	column 'PO Line Status'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = Status of line on Purchase Order - Does change if deadline is moved. E.g. WalMart uses - 'C' - Cancelled,  'A' - Active
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = PO_Line_Status
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V80_PO_Line_Status
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = wmcadaily
+

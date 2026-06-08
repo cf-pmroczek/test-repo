@@ -1,0 +1,19 @@
+﻿table '90 Last Order Date'
+
+	column 'Last Order Date'
+		dataType: dateTime
+		formatString: Short Date
+		summarizeBy: none
+
+		annotation sourceColumn = Last_Order_Date
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V90_Store_Last_Order_Date
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = fmnaweekly
+

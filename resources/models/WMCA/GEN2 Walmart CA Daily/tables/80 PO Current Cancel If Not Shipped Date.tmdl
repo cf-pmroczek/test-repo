@@ -1,0 +1,32 @@
+﻿table '80 PO Current Cancel If Not Shipped Date'
+
+	column 'Cancel Date'
+		dataType: dateTime
+		summarizeBy: none
+
+		annotation 'Business Description' = Date the Purchase Order is to be cancelled if not yet shipped - Fixed for the life of a PO
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = PO_Current_Cancel_If_Not_Shipped_Date
+
+	column 'PO Current Cancel If Not Shipped Date'
+		dataType: dateTime
+		summarizeBy: none
+
+		annotation 'Business Description' = Date the Purchase Order is to be cancelled if not yet shipped - Fixed for the life of a PO
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = PO_Current_Cancel_If_Not_Shipped_Date
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V80_PO_Current_Cancel_If_Not_Shipped_Date
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = wmcadaily
+

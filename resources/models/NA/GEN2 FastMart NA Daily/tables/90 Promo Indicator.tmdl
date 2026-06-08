@@ -1,0 +1,26 @@
+﻿table '90 Promo Indicator'
+
+	column 'Promo Indicator'
+		dataType: string
+		isAvailableInMdx: false
+		summarizeBy: none
+
+		annotation sourceColumn = Promo_Indicator
+
+	column 'Promo Indicator Desc'
+		dataType: string
+		isAvailableInMdx: false
+		summarizeBy: none
+
+		annotation sourceColumn = Promo_Indicator_Desc
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V90_Promo_Indicator
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = fmnadaily
+

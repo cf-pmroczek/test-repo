@@ -1,0 +1,18 @@
+﻿table '95 CGO Orderable'
+
+	column 'CGO Orderable'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumn = CGO_Orderable
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V95_CGO_Orderable
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = fmnaweekly
+

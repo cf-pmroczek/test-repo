@@ -1,0 +1,19 @@
+﻿table '90 Presentation Stock Last Update'
+
+	column 'Presentation Stock Last Update'
+		dataType: dateTime
+		formatString: Short Date
+		summarizeBy: none
+
+		annotation sourceColumn = Presentation_Stock_Last_Update
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V90_Presentation_Stock_Last_Update
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = fmnaweekly
+

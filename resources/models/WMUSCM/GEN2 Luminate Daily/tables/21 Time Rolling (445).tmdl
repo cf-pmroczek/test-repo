@@ -1,0 +1,155 @@
+﻿table '21 Time Rolling (445)'
+
+	column '# of days in period (445)'
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+
+		annotation 'Business Description' = # of days in selected period (Period Name)
+
+		annotation sourceColumnDbr = NUM_DAYS
+
+	column 'Customer Name (Time Rolling (445))'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = cust_name
+
+	column day_date
+		dataType: dateTime
+		isHidden
+		summarizeBy: none
+
+		annotation sourceColumnDbr = day_date
+
+	column dp_time_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumnDbr = cast(datediff(day,To_date('20000101','yyyymmdd'),day_date) as bigint) * 1000000000 + data_provider_key-10000000000000
+
+	column dp_time_key_ya
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumnDbr = cast(datediff(day,To_date('20000101','yyyymmdd'),day_date_ya) as bigint) * 1000000000 + data_provider_key-10000000000000
+
+	column 'End Date (445)'
+		dataType: dateTime
+		summarizeBy: none
+
+		annotation 'Business Description' = End date of the selected period (Period Name)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = end_date
+
+	column 'Order (445)'
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+
+		annotation 'Business Description' = Order. An integer number used to show "Periods Ago". Also used to "time shift" measures. A positive number eg 7 shows 7 periods ago counting back from 1 the last complete week. 0= this week. Negative numbers eg -1 shows next week, -2 week after next etc.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = ordr
+
+	column 'Period Name (445)'
+		dataType: string
+		summarizeBy: none
+		sortByColumn: 'Sort (445)'
+
+		annotation 'Business Description' = Period Name e.g. L4W, L3M, FYTD (P&G's year, CYTD (starts week containing Jan 4)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = perd_name
+
+	column 'Period Name for YA (445)'
+		dataType: string
+		summarizeBy: none
+		sortByColumn: 'Sort Period Name for YA (445)'
+
+		annotation 'Business Description' = Period Name for YA eg if you selected L4W This would return L4W YA
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = perd_name_YA
+
+	column 'Period Type (445)'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = Period Type e.g. LxW or LxM enables you to short list the Period names or  help group them
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = perd_type
+
+	column 'Sort (445)'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = Order. An integer number used to show "Periods Ago". Also used to "time shift" measures. A positive number eg 7 shows 7 periods ago counting back from 1 the last complete week. 0= this week. Negative numbers eg -1 shows next week, -2 week after next etc.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = case when `perd_type` in ('1.LxW','2.LxM','3.LxD','8.NxW') then `sort_char` else concat(`perd_type`,'a4_',`perd_name`) end
+
+	column 'Sort Period Name for YA (445)'
+		dataType: string
+		isHidden
+		summarizeBy: none
+
+		annotation 'Business Description' = Period Name for YA eg if you selected L4W This would return L4W YA
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = case when `perd_type` in ('1.LxW','2.LxM','3.LxD','8.NxW') then `sort_char_ya` else concat(`perd_type`,'a4_',`perd_name`) end
+
+	column 'Source System ID (Time Rolling (445))'
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumnDbr = srce_sys_id
+
+	column 'Start Date (445)'
+		dataType: dateTime
+		summarizeBy: none
+
+		annotation 'Business Description' = Start Date of the selected period (Period Name)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = start_date
+
+	column 'Year Indicator (445)'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = Year Indicator
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = year_IND
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V21_Time_Rolling_445
+
+	annotation fromClause = lumdaily.fm_time_roll_dim_vw where granularity='D' and year_ind in ('TY','YA') and calendar_name='Weekly 445'
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation RLS_filter_statement = '21 Time Rolling (445)'[Source System ID (Time Rolling (445))] in {SSID}
+
+	annotation schema = lumdaily
+

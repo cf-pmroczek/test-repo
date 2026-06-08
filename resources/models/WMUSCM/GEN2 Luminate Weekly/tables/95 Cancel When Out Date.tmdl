@@ -1,0 +1,18 @@
+﻿table '95 Cancel When Out Date'
+
+	column 'Cancel When Out Date'
+		dataType: dateTime
+		summarizeBy: none
+
+		annotation sourceColumn = Cancel_When_Out_Date
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = v95_cancel_when_out_date
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = lumweekly
+

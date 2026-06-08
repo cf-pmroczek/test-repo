@@ -1,0 +1,488 @@
+﻿table '51 Warehouse'
+
+	column Channel
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = This is used differrently by markets to group stores together according to how the retailers or P&G divide up the market in the country. For "multi customers in one SSID" this may be the Customer Name or a combination of the Channel and customer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = channel_name
+
+	column City
+		dataType: string
+		displayFolder: 10 Warehouse Address
+		summarizeBy: none
+
+		annotation 'Business Description' = Address - The customers Town name, although can replace this with a P&G market structure if desired by the whole market. If skipped populate this with the sub-Region name
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = site_city_name
+
+	column Country
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = Country - Use short version of country name. Use acronyms only where internationaly recognized e.g. USA, UK, UAE but not FR for France, or ES for Spain
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = geo_id
+
+	column 'Custom Warehouse Attribute Real 31'
+		dataType: decimal
+		formatString: #,##0.00
+		displayFolder: 30 Custom Warehouse Attributes
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Warehouse Attribute Real 31
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = customer_site_attribute_31_value
+
+	column 'Custom Warehouse Attribute Real 32'
+		dataType: decimal
+		formatString: #,##0.00
+		displayFolder: 30 Custom Warehouse Attributes
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Warehouse Attribute Real 32
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = customer_site_attribute_32_value
+
+	column 'Custom Warehouse Attribute Real 33'
+		dataType: decimal
+		formatString: #,##0.00
+		displayFolder: 30 Custom Warehouse Attributes
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Warehouse Attribute Real 33
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = customer_site_attribute_33_value
+
+	column 'Custom Warehouse Attribute Real 34'
+		dataType: decimal
+		formatString: #,##0.00
+		displayFolder: 30 Custom Warehouse Attributes
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Warehouse Attribute Real 34
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = customer_site_attribute_34_value
+
+	column 'Custom Warehouse Attribute Real 35'
+		dataType: decimal
+		formatString: #,##0.00
+		displayFolder: 30 Custom Warehouse Attributes
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Warehouse Attribute Real 35
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = customer_site_attribute_35_value
+
+	column 'Custom Warehouse Attribute Real 36'
+		dataType: decimal
+		formatString: #,##0.00
+		displayFolder: 30 Custom Warehouse Attributes
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Warehouse Attribute Real 36
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = customer_site_attribute_36_value
+
+	column 'Custom Warehouse Attribute Real 37'
+		dataType: decimal
+		formatString: #,##0.00
+		displayFolder: 30 Custom Warehouse Attributes
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Warehouse Attribute Real 37
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = customer_site_attribute_37_value
+
+	column 'Custom Warehouse Attribute Real 38'
+		dataType: decimal
+		formatString: #,##0.00
+		displayFolder: 30 Custom Warehouse Attributes
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Warehouse Attribute Real 38
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = customer_site_attribute_38_value
+
+	column 'Custom Warehouse Attribute Real 40'
+		dataType: decimal
+		formatString: #,##0.00
+		displayFolder: 30 Custom Warehouse Attributes
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Warehouse Attribute Real 40
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = customer_site_attribute_40_value
+
+	column 'Custom Warehouse Attribute Text 01'
+		dataType: string
+		displayFolder: 30 Custom Warehouse Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = customer_site_attribute_01_text
+
+	column 'Custom Warehouse Attribute Text 02'
+		dataType: string
+		displayFolder: 30 Custom Warehouse Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = customer_site_attribute_02_text
+
+	column 'Custom Warehouse Attribute Text 03'
+		dataType: string
+		displayFolder: 30 Custom Warehouse Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = customer_site_attribute_03_text
+
+	column 'Custom Warehouse Attribute Text 04'
+		dataType: string
+		displayFolder: 30 Custom Warehouse Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = customer_site_attribute_04_text
+
+	column 'Custom Warehouse Attribute Text 05'
+		dataType: string
+		displayFolder: 30 Custom Warehouse Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = customer_site_attribute_05_text
+
+	column 'Customer Banner Name'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = The Name on the Store. This may differ from the Customer Name in the Customer Section where a Customer has multiple Banners in the same market. Customers not using this may use Channel to differentiate.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = site_banner_name
+
+	column 'Customer Name (Warehouse)'
+		dataType: string
+		displayFolder: 10 Warehouse Address
+		summarizeBy: none
+
+		annotation 'Business Description' = Customer Names should always start with the Retailer Group Name and end with the ISO 2 digit country letters, with the middle made up of qualifiers e.g. a local name, CatMan e.g WalMart ASDA UK, Abbat CatMan RU . NOTE THAT THE CUSTOMER NAME WAS PREVIOUSLY MISSED OUT OF THE DATA MODEL AS THE ASSUMPTION WAS THAT THE USER HAD ALREADY SELECTED IT TO GET TO THIER CUSTOMER CUBE. IT IS ALSO MISLABELLED AS "SOURCE SYSTEM" IN ESSBASE
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = cust_name
+
+	column 'eCom Node'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = customer_site_attribute_03_text
+
+	column 'ISO USD Exchange Rate'
+		dataType: double
+		formatString: #,##0.000000
+		displayFolder: 20 Warehouse Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = ISO Country Exchange Rate from RDS (GEDB) in the form of Dollars per local currency to 6 decimal places.  e.g. UK (GBP) is 1.223456 US (USD) . This changes once a year at Firm time and the new value is used across all history.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = exchange_rate
+
+	column Latitude
+		dataType: string
+		displayFolder: 10 Warehouse Address
+		summarizeBy: none
+
+		annotation 'Business Description' = Warehouse Latitude
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = site_latitude
+
+	column Longitude
+		dataType: string
+		displayFolder: 10 Warehouse Address
+		summarizeBy: none
+
+		annotation 'Business Description' = Warehouse Longitude
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = site_longitude
+
+	column 'Manager Name'
+		dataType: string
+		displayFolder: 10 Warehouse Address
+		summarizeBy: none
+
+		annotation 'Business Description' = Address - Warehouse Manager Name, although this is typically not well maintained in Retailers or by P&G
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = site_manager_name
+
+	column 'Market ID'
+		dataType: string
+		isHidden
+		summarizeBy: none
+
+		annotation sourceColumnDbr = cust_site_level_4_name
+
+	column 'MasterMinder Create Date'
+		dataType: dateTime
+		displayFolder: 20 Warehouse Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = Date Warehouse created in ADW
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = create_date
+
+	column 'MasterMinder Last Updated Date'
+		dataType: dateTime
+		displayFolder: 20 Warehouse Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = Date Warehouse last updated in ADW
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = site_updated_date
+
+	column 'MasterMinder Warehouse ID'
+		dataType: string
+		displayFolder: 20 Warehouse Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = Warehouse ID used in ADW, often sent by the Retailer.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = site_id
+
+	column 'MasterMinder Warehouse ID CSV'
+		dataType: string
+		displayFolder: 20 Warehouse Status and Stats
+		summarizeBy: none
+
+		annotation sourceColumnDbr = concat('"',site_id,'"')
+
+	column MDSEMajorZone
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = merchandise_major_zone
+
+	column MDSESubZone
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = merchandise_sub_zone
+
+	column Phone
+		dataType: string
+		displayFolder: 10 Warehouse Address
+		summarizeBy: none
+
+		annotation 'Business Description' = Address - Phone Number of the Warehouse
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = site_phone_num
+
+	column 'Source System ID (Warehouse)'
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumnDbr = srce_sys_id
+
+	column State
+		dataType: string
+		displayFolder: 10 Warehouse Address
+		summarizeBy: none
+
+		annotation 'Business Description' = Address - State or County or Department of the Warehouse as it appears in the Warehouse's address
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = site_state_name
+
+	column Street
+		dataType: string
+		displayFolder: 10 Warehouse Address
+		summarizeBy: none
+
+		annotation 'Business Description' = Address - Street Nameof the Warehouse as it appears in the Warehouse's address
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = site_street_address
+
+	column 'Warehouse Close Date'
+		dataType: dateTime
+		displayFolder: 20 Warehouse Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = Warehouse close Date. In the absense of a "Warehouse Active Status" this together with Warehouse Open date can show store status.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = close_date
+
+	column 'Warehouse Name'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = INTERNAL & EXTERNAL STANDARD Warehouse NAME - the convention is to use the Retailers name for the Warehouse always. Any concatenation with the Warehouse No, Banner, Customer name is to be avoided unless this is a legacy "multi cube setup" in SER. No new customers should be set up this way. One SSID per customer country combination is the expectation.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = site_name
+
+	column 'Warehouse Number'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = The retailers own ID for the Warehouse left padded with zeros to the retailers data type length e.g. 0213, 3457
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = site_num
+
+	column 'Warehouse Open Date'
+		dataType: dateTime
+		displayFolder: 20 Warehouse Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = Warehouse Open Date. In the absense of a "Warehouse Active Status" this together with Warehouse Close date can show Warehouse status.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = open_date
+
+	column 'Warehouse Size Area Meters'
+		dataType: decimal
+		formatString: #,##0.0
+		displayFolder: 20 Warehouse Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = The area of the Warehouse in square meters . Preferably the total selling floor space including foyer and cash registers, but in some retailers this may exclude non-selling space e.g. retaurant, toilets or even cash registers. It sometimes also includes carparking space which can be misleading. This should ideally be a number only to allow maths i.e. work out sales per square meter, but including a unit of measure is permitted if the retailer delivers the data in that format
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = size_area_in_square_meter
+
+	column 'Warehouse Size Area Sq ft'
+		dataType: decimal
+		formatString: #,##0.0
+		displayFolder: 20 Warehouse Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = The area of the Warehouse in square feet . Preferably the total selling floor space including foyer and cash registers, but in some retailers this may exclude non-selling space e.g. retaurant, toilets or even cash registers. It sometimes also includes carparking space which can be misleading. This should ideally be a number only to allow maths i.e. work out sales per square meter, but including a unit of measure is permitted if the retailer delivers the data in that format
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = size_area_in_square_feet
+
+	column 'Warehouse Type'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = site_type_name
+
+	column wh_key
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumnDbr = site_key
+
+	column 'WM Business Unit'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = cust_site_level_1_name
+
+	column 'WM Market ID'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = cust_site_level_4_name
+
+	column 'WM Region ID'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = cust_site_level_1_id
+
+	column 'WM Region Name'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = cust_site_level_3_name
+
+	column 'WM Subdivision ID'
+		dataType: string
+		isHidden
+		summarizeBy: none
+
+		annotation sourceColumnDbr = cust_site_level_2_id
+
+	column 'WM Subdivision Name'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = cust_site_level_1_name
+
+	column 'Zip Code'
+		dataType: string
+		displayFolder: 10 Warehouse Address
+		summarizeBy: none
+
+		annotation 'Business Description' = Address - Zip Code or Post Code of the Warehouse as it appears in the Warehouse's address. This should be the Public address rather than the delivery address if that is different.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = site_post_code
+
+	annotation connection = OLE_IMP
+
+	annotation dataStudioEditable = y
+
+	annotation fastTable = V51_Warehouse
+
+	annotation fromClause = wmuspgdaily.D_warehouse_dim_vw warehouse_dim_vw
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = wmuspgdaily
+

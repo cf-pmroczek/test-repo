@@ -1,0 +1,45 @@
+﻿table Bridge_Whse_Prod_Store
+	isHidden
+
+	column data_provider_key
+		dataType: int64
+		isHidden
+		isAvailableInMdx: false
+		summarizeBy: none
+
+		annotation sourceColumn = data_provider_key
+
+	column store_key
+		dataType: int64
+		isHidden
+		isAvailableInMdx: false
+		summarizeBy: none
+
+		annotation sourceColumn = store_key
+
+	column wh_key
+		dataType: int64
+		isHidden
+		isAvailableInMdx: false
+		summarizeBy: none
+
+		annotation sourceColumn = wh_key
+
+	column wh_prod_key
+		dataType: string
+		isHidden
+		isAvailableInMdx: false
+		summarizeBy: none
+
+		annotation sourceColumn = wh_prod_key
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = Bridge_Whse_Prod_Store
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = fmnaweekly
+

@@ -1,0 +1,4421 @@
+﻿table '31 Product'
+
+	column '1 - MEGA GBU'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then customer_product_attribute_05_text else null end
+
+	column '2 - CATEGORY'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then customer_product_attribute_13_text else null end
+
+	column '3 - SEGMENT'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then customer_product_attribute_01_text else null end
+
+	column '3 - SUB-SEGMENT'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then customer_product_attribute_02_text else null end
+
+	column '7 - COUNT'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then customer_product_attribute_14_text else null end
+
+	column Absorbency
+		dataType: string
+		displayFolder: 50 Product Attributes\10 Category Specific
+		summarizeBy: none
+
+		annotation sourceColumnDbr = absorb_val
+
+	column 'ACN Brand High'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then customer_product_attribute_40_text else null end
+
+	column 'ACN Brand Owner High'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then customer_product_attribute_41_text else null end
+
+	column 'ACN Segment'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then customer_product_attribute_38_text else null end
+
+	column 'ACN Sub Category'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then customer_product_attribute_37_text else null end
+
+	column 'ACN Sub Segment'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then customer_product_attribute_39_text else null end
+
+	column ACTIVE/DELETES
+		dataType: string
+		displayFolder: 60 Supply Chain Info
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then cast(null as string) else null end
+
+	column 'Ad Block'
+		dataType: string
+		displayFolder: 50 Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3765') then customer_product_attribute_11_text else null end
+
+	column Additive
+		dataType: string
+		displayFolder: 50 Product Attributes\10 Category Specific
+		summarizeBy: none
+
+		annotation sourceColumnDbr = additive
+
+	column 'Age Segment'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3650') then customer_product_attribute_06_text else null end
+
+	column 'AMZ-ASIN Classification'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3141','cds_3757','cds_3789','cds_4164','cds_3844','cds_3846') then customer_product_attribute_50_text else null end
+
+	column AMZ-Audience
+		dataType: string
+		displayFolder: 50 Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3141','cds_3757','cds_3789','cds_4164','cds_3844','cds_3846') then audience else null end
+
+	column AMZ-Brand
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation comments = 271570
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3141','cds_3789','cds_4164','cds_3844','cds_3846') then brand_name else null end
+
+	column AMZ-Category
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation comments = 271570
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3141','cds_3789','cds_4164','cds_3844','cds_3846') then category_name else null end
+
+	column AMZ-Count
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3141','cds_3789','cds_4164','cds_3844','cds_3846') then size_description else null end
+
+	column 'AMZ-Customer Report Group'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3141','cds_3757','cds_3789','cds_4164','cds_3844','cds_3846') then customer_product_attribute_40_text else null end
+
+	column 'AMZ-Diaper Size'
+		dataType: string
+		displayFolder: 50 Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3141','cds_3757','cds_3789','cds_4164','cds_3844','cds_3846') then size_group_2 else null end
+
+	column 'AMZ-Group Diaper Size'
+		dataType: string
+		displayFolder: 50 Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3757') then customer_product_attribute_25_text when data_provider_code_part in ('cds_3141','cds_3789','cds_4164','cds_3844','cds_3846') then size_group_1 else null end
+
+	column 'AMZ-Item Title'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation comments = 271570
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3141','cds_3757','cds_3789','cds_4164','cds_3844','cds_3846') then prod_name else null end
+
+	column AMZ-Manufacturer
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3141','cds_3757','cds_3789','cds_4164','cds_3844','cds_3846') then company_name else null end
+
+	column AMZ-Natural
+		dataType: string
+		displayFolder: 50 Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3141','cds_3757','cds_3789','cds_4164','cds_3844','cds_3846') then natural else null end
+
+	column AMZ-Platform
+		dataType: string
+		displayFolder: 50 Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3141','cds_3757','cds_3789','cds_4164','cds_3844','cds_3846') then customer_product_attribute_49_text else null end
+
+	column 'AMZ-PPG Description in CAS'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation comments = 271570
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3141','cds_3757','cds_3789','cds_4164','cds_3844','cds_3846') then promoted_product_group else null end
+
+	column 'AMZ-PPG Num in CAS'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3141','cds_3757','cds_3789','cds_4164','cds_3844','cds_3846') then customer_product_attribute_42_text else null end
+
+	column 'AMZ-Reporting Flag'
+		dataType: string
+		displayFolder: 80 Product Status and Stats
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3141','cds_3789','cds_4164','cds_3844','cds_3846') then product_exclude_code else null end
+
+	column AMZ-Sector
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation comments = 271570
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3141','cds_3757','cds_3789','cds_4164','cds_3844','cds_3846') then sector_name else null end
+
+	column AMZ-Segment
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation comments = 271570
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3141','cds_3789','cds_4164','cds_3844','cds_3846') then segment_name else null end
+
+	column AMZ-Size
+		dataType: string
+		displayFolder: 50 Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3141','cds_3757','cds_3789','cds_4164','cds_3844','cds_3846') then size_group_3 else null end
+
+	column 'AMZ-Sub Brand'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3141','cds_3789','cds_4164','cds_3844','cds_3846') then sub_brand_name else null end
+
+	column 'AMZ-Sub Sector'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation comments = 271570
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3141','cds_3757','cds_3789','cds_4164','cds_3844','cds_3846') then sub_sector_name else null end
+
+	column AMZ-Tail
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3141','cds_3757','cds_3789','cds_4164','cds_3844','cds_3846') then customer_product_attribute_39_text else null end
+
+	column 'Antitrust Authorised'
+		dataType: string
+		displayFolder: 80 Product Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = Has the AntiTrust Manuafcturer and Private Label Flag been Authorised in MasterMinder - LEGAL REQUIREMENT FOR USER TO CONFIRM
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = antitrust_authorized_ind
+
+	column 'Antitrust Manufacturer Type'
+		dataType: string
+		displayFolder: 80 Product Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = Manufacturer Type (P&G or Competitor) used for AntiTrust Filtering - LEGAL REQUIREMENT THAT THIS IS 100% POPULATED outside USA
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = antitrust_mfgr_type_code
+
+	column 'Antitrust Private Label'
+		dataType: string
+		displayFolder: 80 Product Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = The Private Label Flag (or Sacrificial Private Label Flag) - LEGAL REQUIREMENT THAT THIS IS 100% POPULATED outside USA
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = antitrust_private_label_code
+
+	column AOS-Absorbency
+		dataType: string
+		displayFolder: 93 AOS Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3702','cds_3726','cds_3789','cds_4164') then customer_product_attribute_302_text else null end
+
+	column AOS-Audience
+		dataType: string
+		displayFolder: 93 AOS Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3141','cds_3757','cds_3789','cds_4164','cds_3844','cds_3846') then customer_product_attribute_21_text else null end
+
+	column 'AOS-Base Pack Count'
+		dataType: string
+		displayFolder: 93 AOS Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3141','cds_3757','cds_3789','cds_4164','cds_3844','cds_3846') then customer_product_attribute_24_text else null end
+
+	column 'AOS-Behavioural Segment'
+		dataType: string
+		displayFolder: 93 AOS Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3726') then customer_product_attribute_27_text else null end
+
+	column AOS-Benefit
+		dataType: string
+		displayFolder: 93 AOS Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3141','cds_3757','cds_3789','cds_4164','cds_3844','cds_3846') then consumer_benefit else null end
+
+	column AOS-Brand
+		dataType: string
+		displayFolder: 92 AOS Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3141','cds_3757','cds_3789','cds_4164','cds_3844') then market_brand else null end
+
+	column AOS-Category
+		dataType: string
+		displayFolder: 92 AOS Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3141','cds_3757','cds_3789','cds_4164','cds_3844') then market_category else null end
+
+	column 'AOS-Code Start Date'
+		dataType: string
+		displayFolder: 93 AOS Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3141','cds_3757','cds_3789','cds_4164','cds_3844') then customer_product_attribute_61_date else null end
+
+	column 'AOS-Coding Status'
+		dataType: string
+		displayFolder: 93 AOS Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3141','cds_3757','cds_3789','cds_4164','cds_3844') then customer_product_attribute_05_text else null end
+
+	column AOS-Collection
+		dataType: string
+		displayFolder: 93 AOS Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3141','cds_3757','cds_3789','cds_4164','cds_3844','cds_3846') then customer_product_attribute_11_text else null end
+
+	column AOS-Color
+		dataType: string
+		displayFolder: 93 AOS Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3702','cds_3726','cds_3789','cds_4164') then customer_product_attribute_301_text else null end
+
+	column AOS-Comments
+		dataType: string
+		displayFolder: 93 AOS Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3789','cds_4164') then customer_product_attribute_30_text else null end
+
+	column AOS-Concentration
+		dataType: string
+		displayFolder: 93 AOS Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3141','cds_3757','cds_3789','cds_4164','cds_3844') then concentration else null end
+
+	column AOS-Coverage
+		dataType: string
+		displayFolder: 93 AOS Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3726') then customer_product_attribute_23_text else null end
+
+	column AOS-Daypart
+		dataType: string
+		displayFolder: 93 AOS Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3726') then customer_product_attribute_20_text else null end
+
+	column 'AOS-Diaper Size'
+		dataType: string
+		displayFolder: 93 AOS Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3141','cds_3757','cds_3789','cds_4164','cds_3844','cds_3846') then customer_product_attribute_26_text else null end
+
+	column AOS-Form
+		dataType: string
+		displayFolder: 92 AOS Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3141','cds_3757','cds_3789','cds_4164','cds_3844') then market_form else null end
+
+	column AOS-Gender
+		dataType: string
+		displayFolder: 93 AOS Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3141','cds_3757','cds_3789','cds_4164','cds_3844','cds_3846') then customer_product_attribute_17_text else null end
+
+	column 'AOS-Global Gender'
+		dataType: string
+		displayFolder: 93 AOS Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3141','cds_3757','cds_3789','cds_4164','cds_3844') then gender_name else null end
+
+	column 'AOS-Global Target App'
+		dataType: string
+		displayFolder: 93 AOS Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3141','cds_3757','cds_3789','cds_4164','cds_3844') then customer_product_attribute_32_text else null end
+
+	column 'AOS-Group Brand'
+		dataType: string
+		displayFolder: 93 AOS Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3141','cds_3757','cds_3789','cds_4164','cds_3844','cds_3846') then customer_product_attribute_29_text else null end
+
+	column 'AOS-Group Diaper Size'
+		dataType: string
+		displayFolder: 93 AOS Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3789','cds_4164') then customer_product_attribute_25_text else null end
+
+	column 'AOS-Group Scent'
+		dataType: string
+		displayFolder: 93 AOS Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3141','cds_3757','cds_3789','cds_4164','cds_3844') then scent else null end
+
+	column 'AOS-Group Sub-Brand'
+		dataType: string
+		displayFolder: 93 AOS Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3141','cds_3757','cds_3789','cds_4164','cds_3844','cds_3846') then customer_product_attribute_13_text else null end
+
+	column 'AOS-Handle Type'
+		dataType: string
+		displayFolder: 93 AOS Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3141','cds_3757','cds_3789','cds_4164','cds_3844','cds_3846') then customer_product_attribute_14_text else null end
+
+	column 'AOS-head size'
+		dataType: string
+		displayFolder: 93 AOS Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3141','cds_3757','cds_3789','cds_4164','cds_3844','cds_3846') then blade_head_size else null end
+
+	column AOS-Ingredient
+		dataType: string
+		displayFolder: 93 AOS Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3141','cds_3757','cds_3789','cds_4164','cds_3844','cds_3846') then ingredient else null end
+
+	column 'AOS-Local Price Tier'
+		dataType: string
+		displayFolder: 93 AOS Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3141','cds_3757','cds_3789','cds_4164','cds_3844','cds_3846') then customer_product_attribute_28_text else null end
+
+	column AOS-Manufacturer
+		dataType: string
+		displayFolder: 92 AOS Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3141','cds_3757','cds_3789','cds_4164','cds_3844') then market_manufacturer else null end
+
+	column AOS-Megacategory
+		dataType: string
+		displayFolder: 92 AOS Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_1868','cds_3141','cds_3757','cds_3789','cds_4164','cds_3844','cds_3846') then customer_product_attribute_08_text else null end
+
+	column AOS-Megaproperty
+		dataType: string
+		displayFolder: 92 AOS Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3141','cds_3757','cds_3789','cds_4164','cds_3844','cds_3846') then customer_product_attribute_07_text else null end
+
+	column AOS-Multipack
+		dataType: string
+		displayFolder: 93 AOS Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3141','cds_3757','cds_3789','cds_4164','cds_3844','cds_3846') then customer_product_attribute_19_text else null end
+
+	column AOS-Naturals
+		dataType: string
+		displayFolder: 93 AOS Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3726') then customer_product_attribute_22_text else null end
+
+	column AOS-OneNum
+		dataType: string
+		displayFolder: 93 AOS Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3141','cds_3789','cds_4164','cds_3844','cds_3846') then customer_product_attribute_04_text else null end
+
+	column 'AOS-Package Type'
+		dataType: string
+		displayFolder: 93 AOS Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3726') then customer_product_attribute_44_text else null end
+
+	column 'AOS-PG Use'
+		dataType: string
+		displayFolder: 93 AOS Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3141','cds_3757','cds_3789','cds_4164','cds_3844') then `use` else null end
+
+	column AOS-PG_CATEGORY_GIFT_SET
+		dataType: string
+		displayFolder: 93 AOS Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3141','cds_3757','cds_3789','cds_4164','cds_3844','cds_3846') then customer_product_attribute_10_text else null end
+
+	column AOS-PG_SKU_BASE_SIZE
+		dataType: string
+		displayFolder: 93 AOS Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3141','cds_3757','cds_3789','cds_4164','cds_3844','cds_3846') then customer_product_attribute_27_text else null end
+
+	column AOS-Pillar
+		dataType: string
+		displayFolder: 93 AOS Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3141','cds_3757','cds_3789','cds_4164','cds_3844','cds_3846') then customer_product_attribute_18_text else null end
+
+	column 'AOS-Price Segment'
+		dataType: string
+		displayFolder: 93 AOS Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3141','cds_3757','cds_3789','cds_4164','cds_3844','cds_3846') then customer_product_attribute_16_text else null end
+
+	column 'AOS-Product Size'
+		dataType: string
+		displayFolder: 93 AOS Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3726') then customer_product_attribute_34_text else null end
+
+	column 'AOS-PROMO ROTATION'
+		dataType: string
+		displayFolder: 93 AOS Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3141','cds_3757','cds_3789','cds_4164','cds_3844') then customer_product_attribute_31_text else null end
+
+	column AOS-Refill
+		dataType: string
+		displayFolder: 93 AOS Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3141','cds_3757','cds_3789','cds_4164','cds_3844','cds_3846') then customer_product_attribute_15_text else null end
+
+	column 'AOS-Refill type'
+		dataType: string
+		displayFolder: 93 AOS Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3141','cds_3757','cds_3789','cds_4164','cds_3844','cds_3846') then refill_type else null end
+
+	column AOS-ROLL_EQVNC_VAL
+		dataType: string
+		displayFolder: 93 AOS Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3141','cds_3757','cds_3789','cds_4164','cds_3844','cds_3846') then customer_product_attribute_22_text else null end
+
+	column AOS-ROLL_LIFE_VAL
+		dataType: string
+		displayFolder: 93 AOS Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3141','cds_3757','cds_3789','cds_4164','cds_3844','cds_3846') then customer_product_attribute_23_text else null end
+
+	column AOS-Sector
+		dataType: string
+		displayFolder: 92 AOS Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3141','cds_3757','cds_3789','cds_4164','cds_3844') then market_sector else null end
+
+	column AOS-Segment
+		dataType: string
+		displayFolder: 92 AOS Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3141','cds_3757','cds_3789','cds_4164','cds_3844') then market_sub_category else null end
+
+	column 'AOS-Sheet Size'
+		dataType: string
+		displayFolder: 93 AOS Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3141','cds_3757','cds_3789','cds_4164','cds_3844') then sheet_type else null end
+
+	column 'AOS-Stat Factor'
+		dataType: decimal
+		formatString: #,##0.00
+		displayFolder: 93 AOS Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3141','cds_3757','cds_3789','cds_4164','cds_3844') then stat_unit_factor else null end
+
+	column AOS-Strength
+		dataType: string
+		displayFolder: 93 AOS Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3141','cds_3757','cds_3789','cds_4164','cds_3844','cds_3846') then strength else null end
+
+	column 'AOS-Sub Collection'
+		dataType: string
+		displayFolder: 93 AOS Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3141','cds_3757','cds_3789','cds_4164','cds_3844','cds_3846') then customer_product_attribute_12_text else null end
+
+	column 'AOS-Sub Sector'
+		dataType: string
+		displayFolder: 92 AOS Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3141','cds_3757','cds_3789','cds_4164','cds_3844') then market_sub_sector else null end
+
+	column AOS-Sub-Brand
+		dataType: string
+		displayFolder: 92 AOS Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3141','cds_3757','cds_3789','cds_4164','cds_3844') then market_sub_brand else null end
+
+	column 'AOS-Super Category'
+		dataType: string
+		displayFolder: 92 AOS Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3141','cds_3757','cds_3789','cds_4164','cds_3844','cds_3846') then customer_product_attribute_09_text else null end
+
+	column AOS-System
+		dataType: string
+		displayFolder: 93 AOS Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3141','cds_3757','cds_3789','cds_4164','cds_3844') then `system` else null end
+
+	column AOS-Thickness
+		dataType: string
+		displayFolder: 93 AOS Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3141','cds_3757','cds_3789','cds_3844') then thickness else null end
+
+	column 'AOS-Trimmed UPC'
+		dataType: string
+		displayFolder: 93 AOS Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3141','cds_3757','cds_3789','cds_4164','cds_3844','cds_3846') then customer_product_attribute_20_text else null end
+
+	column AOS-Type
+		dataType: string
+		displayFolder: 93 AOS Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3141','cds_3757','cds_3789','cds_4164','cds_3844') then `type` else null end
+
+	column 'AOS-US Official'
+		dataType: string
+		displayFolder: 93 AOS Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3726') then customer_product_attribute_04_text else null end
+
+	column AOS-Variety
+		dataType: string
+		displayFolder: 93 AOS Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_2715','cds_3141','cds_3757','cds_3789','cds_4164','cds_3844') then variety else null end
+
+	column 'AP vs Deo'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3642') then customer_product_attribute_07_text else null end
+
+	column 'Article #'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3650') then cust_item_num else null end
+
+	column 'Article Description'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3650') then cust_prod_name else null end
+
+	column ASIN
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3141','cds_3757','cds_3789','cds_4164','cds_3846','cds_4164','cds_4149') then cust_item_num when data_provider_code_part in ('cds_3844') then prod_id else null end
+
+	column 'Assortment Description'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3702') then cust_prod_level_2_name else null end
+
+	column 'Assortment ID'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3702') then cust_prod_level_2_id else null end
+
+	column Audience
+		dataType: string
+		displayFolder: 50 Product Attributes\10 Category Specific
+		summarizeBy: none
+
+		annotation sourceColumnDbr = audience
+
+	column 'Avg Unit Price'
+		dataType: decimal
+		formatString: #,##0.00
+		displayFolder: 50 Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_1434','cds_3667') then retail_price else null end
+
+	column 'Base Size'
+		dataType: string
+		displayFolder: 50 Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_1127','cds_1434','cds_1868','cds_3666','cds_3667','cds_3668') then size_group_1 else null end
+
+	column Benefit
+		dataType: string
+		displayFolder: 50 Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3650') then consumer_benefit when data_provider_code_part in ('cds_3141','cds_3789','cds_4164','cds_3844') then customer_product_attribute_02_text else null end
+
+	column Benefits
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3640','cds_3642','cds_3650','cds_3777','cds_3830','cds_3831') then customer_product_attribute_18_text else null end
+
+	column 'Blade Head Size'
+		dataType: string
+		displayFolder: 50 Product Attributes\10 Category Specific
+		summarizeBy: none
+
+		annotation sourceColumnDbr = blade_head_size
+
+	column BOTIQUE
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3141','cds_3789','cds_4164','cds_3844','cds_3846') then cust_prod_level_5_name when data_provider_code_part in ('cds_4104' ) then cust_prod_level_3_name else brand_name end
+
+	column Brand
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3141','cds_3789','cds_4164','cds_3844','cds_3846') then cust_prod_level_5_name when data_provider_code_part in ('cds_4104') then cust_prod_level_3_name when data_provider_code_part in ('cds_4174') then customer_product_attribute_01_text else brand_name end
+
+	column 'BRAND + CNTxROLLNAME = ROLL EQ'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then customer_product_attribute_28_text else null end
+
+	column 'BRAND + ROLL NAME'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then customer_product_attribute_29_text else null end
+
+	column 'BRAND + SIZE GROUP'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then customer_product_attribute_30_text else null end
+
+	column 'Brand-Sales Team'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3757') then brand_name else null end
+
+	column 'Business Area Description'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3702') then cust_prod_level_6_name else null end
+
+	column 'Business Area ID'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3702') then cust_prod_level_6_id else null end
+
+	column Buyer
+		dataType: string
+		displayFolder: 50 Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = buyer_name
+
+	column 'Cancel When Out Flag'
+		dataType: string
+		displayFolder: 60 Supply Chain Info
+		summarizeBy: none
+
+		annotation 'Business Description' = Let this product run out. Stop replenishment e.g. At the end of a promotion or this item is superseded
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = cancel_when_out_indicator
+
+	column Category
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3141','cds_3789','cds_4164','cds_3844','cds_3846') then cust_prod_level_2_name when data_provider_code_part in ('cds_3740','cds_4174') then cust_prod_level_4_name else category_name end
+
+	column 'CATEGORY + BRAND'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then customer_product_attribute_15_text else null end
+
+	column 'CATEGORY + ROLL EQUIVALENT'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then customer_product_attribute_16_text else null end
+
+	column 'CATEGORY + ROLL NAME'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then customer_product_attribute_17_text else null end
+
+	column 'CATEGORY + SIZE GROUP'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then customer_product_attribute_18_text else null end
+
+	column 'Category Desc'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_4089','cds_3995') then cust_prod_level_2_name else null end
+
+	column 'Category ID'
+		dataType: string
+		displayFolder: 20 Customer Product View
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_1127','cds_1868','cds_3668') then customer_product_attribute_50_text when data_provider_code_part in ('cds_3740','cds_4174') then  cust_prod_level_4_id else null end
+
+	column 'Category Number Cust'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_1434','cds_3667') then cust_prod_level_1_id else null end
+
+	column 'Category-Sales Team'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3757') then category_name else null end
+
+	column CIC
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_4089','cds_3995') then cust_item_num else null end
+
+	column CICUPC
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_4089') then concat(cust_item_num, cust_barcode_id) else null end
+
+	column Class
+		dataType: string
+		displayFolder: 20 Customer Product View
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3740','cds_4174') then cust_prod_level_5_name else null end
+
+	column 'Class ID'
+		dataType: string
+		displayFolder: 20 Customer Product View
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3740','cds_4174') then cust_prod_level_5_id else null end
+
+	column 'Client Product Group'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3141','cds_3757','cds_3789','cds_4164','cds_3844','cds_3846') then cust_prod_level_1_name else null end
+
+	column 'Comm Desc'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_4046') then cust_prod_level_3_name else null end
+
+	column 'Comm Num'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_4046') then cust_prod_level_3_id else null end
+
+	column COMMENTS/NOTES
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then customer_product_attribute_36_text else null end
+
+	column 'Commodity - Category'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then customer_product_attribute_13_text else null end
+
+	column Concentration
+		dataType: string
+		displayFolder: 50 Product Attributes\10 Category Specific
+		summarizeBy: none
+
+		annotation sourceColumnDbr = concentration
+
+	column 'Consumer Benefit'
+		dataType: string
+		displayFolder: 50 Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = consumer_benefit
+
+	column 'Consumer ID'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = consumer_id
+
+	column 'COS-Costco Share Category'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3883','cds_4078') then customer_product_attribute_06_text else null end
+
+	column 'COS-Costco Share Subcategory'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3883','cds_4078') then customer_product_attribute_07_text else null end
+
+	column 'COS-Customer Reporting Group'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3883','cds_3884','cds_4078') then customer_product_attribute_05_text else null end
+
+	column 'COS-Item Type'
+		dataType: string
+		displayFolder: 80 Product Status and Stats
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3883','cds_4078') then item_type else null end
+
+	column 'COS-LDI Category'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3883','cds_4078') then customer_product_attribute_08_text else null end
+
+	column COS-Natural
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3883','cds_3884','cds_4078') then natural else null end
+
+	column 'COS-PPG ID'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3883','cds_3884','cds_4078') then customer_product_attribute_03_text else null end
+
+	column COS-Redline
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3883','cds_3884','cds_4078') then customer_product_attribute_04_text else null end
+
+	column COS-SKU
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3884') then customer_product_attribute_32_text else null end
+
+	column 'Cost Price'
+		dataType: decimal
+		formatString: $ #,##0.00
+		displayFolder: 50 Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = cost_price
+
+	column Coverage
+		dataType: string
+		displayFolder: 50 Product Attributes\10 Category Specific
+		summarizeBy: none
+
+		annotation sourceColumnDbr = coverage
+
+	column 'Create Date'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = cust_prod_create_date
+
+	column CSC
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_4089') then customer_product_attribute_13_text else null end
+
+	column 'CSC Description'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_4089') then customer_product_attribute_02_text else null end
+
+	column 'Cubic Order Sizing Factor'
+		dataType: string
+		displayFolder: 60 Supply Chain Info
+		summarizeBy: none
+
+		annotation 'Business Description' = A Code or Description used to describe the Type of Warehouse used for this Product that allows Warehouses and Stores to be grouped.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = cubic_order_sizing_factor
+
+	column 'Cust Barcode'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = cust_barcode_id
+
+	column 'Cust Brand'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation comments = RITM2917941
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3830','cds_3650','cds_3642','cds_4204') then cust_prod_level_6_name else cust_prod_level_5_name end
+
+	column 'Cust Brand #'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = cust_prod_level_5_id
+
+	column 'Cust Category'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation comments = RITM2755256
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_1434','cds_3667') then cust_prod_level_1_name when data_provider_code_part IN ('cds_2715') then cust_prod_level_3_name when data_provider_code_part in ('cds_4148') then cust_prod_level_4_name when data_provider_code_part in ('cds_3650','cds_3830','cds_3642') then cust_prod_level_5_name else cust_prod_level_2_name end
+
+	column 'Cust Category #'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3650') then cust_prod_level_5_id when data_provider_code_part in ('cds_4148') then cust_prod_level_4_id when data_provider_code_part IN ('cds_2715') then cust_prod_level_3_id else cust_prod_level_2_id end
+
+	column 'Cust Category ID'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_4089') then cust_prod_level_2_id else null end
+
+	column 'Cust Class'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_4089','cds_4039') then cust_prod_level_3_name when data_provider_code_part IN ('cds_2715') then cust_prod_level_4_name else null end
+
+	column 'Cust Class ID'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_4089') then cust_prod_level_3_id when data_provider_code_part IN ('cds_2715') then cust_prod_level_4_id else null end
+
+	column 'Cust Commodity #'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then cust_prod_level_3_id else null end
+
+	column 'Cust Commodity Name'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then cust_prod_level_3_name else null end
+
+	column 'Cust Creation Date'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = cust_prod_create_date
+
+	column 'Cust Department'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation comments = RITM2755256
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3650','cds_3830','cds_3642') then cust_prod_level_2_name when data_provider_code_part in ('cds_4148') then cust_prod_level_3_name when data_provider_code_part IN ('cds_2715') then cust_prod_level_5_name else cust_prod_level_1_name end
+
+	column 'Cust Department #'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3650') then cust_prod_level_2_id when data_provider_code_part in ('cds_4148') then cust_prod_level_3_id when data_provider_code_part IN ('cds_2715') then cust_prod_level_5_id else cust_prod_level_1_id end
+
+	column 'Cust Department Category'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation comments = RITM2755256
+
+		annotation sourceColumnDbr = cust_prod_level_3_name
+
+	column 'Cust Department Category #'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = cust_prod_level_3_id
+
+	column 'Cust Effective Date'
+		dataType: dateTime
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = cust_prod_eff_date
+
+	column 'Cust Form'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3221') then cust_prod_level_4_name else null end
+
+	column 'Cust GTIN'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3740','cds_4174') then cust_barcode_id else item_gtin end
+
+	column 'Cust Item Description'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr =
+				case when data_provider_code_part in ('cds_3221') then cust_prod_level_6_name when data_provider_code_part in ('cds_3883','cds_3884','cds_4078') then cust_prod_name when data_provider_code_part in ('cds_1434','cds_1868','cds_3666','cds_3667') then customer_product_alternate_language_name when data_provider_code_part in
+				('cds_3585','cds_3738','cds_3764','cds_3776') then prod_name else cust_prod_name end
+
+	column 'Cust Item Number'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation comments = RITM2755256
+
+		annotation sourceColumnDbr = cust_item_num
+
+	column 'Cust Manufacturer'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3141','cds_3757','cds_3789','cds_4164','cds_3844','cds_3988') then cust_supply_name when data_provider_code_part in ('cds_4174') then company_name else null end
+
+	column 'Cust Merch Group'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3765') then cust_prod_level_1_name else null end
+
+	column 'Cust Minimum Order Qty'
+		dataType: decimal
+		formatString: #,##0.00
+		displayFolder: 60 Supply Chain Info
+		summarizeBy: none
+
+		annotation comments = 182097
+
+		annotation sourceColumnDbr = minimum_order_quantity
+
+	column 'Cust Model / Style #'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = cust_prod_level_6_id
+
+	column 'Cust Parent Item Number'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = cust_parent_id
+
+	column 'Cust Product Group'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_4089','cds_4039') then cust_prod_level_1_name else null end
+
+	column 'Cust Product Group #'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3141','cds_3757','cds_3789','cds_4164','cds_3844') then cust_prod_level_1_id else null end
+
+	column 'Cust Product Group ID'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_4089') then cust_prod_level_1_id else null end
+
+	column 'Cust Product Level 1'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation 'Business Description' = The Customer's Product Hierarchy.  Do not populate if you don�t have a level (if only 4 levels, just populate 6, 5, 4, 3)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3742','cds_3756') then cust_prod_level_6_name when data_provider_code_part in ('cds_4019','cds_4020','cds_4046') then cust_prod_level_1_name else cust_prod_level_6_name end
+
+	column 'Cust Product Level 2'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation 'Business Description' = The Customer's Product Hierarchy.  Do not populate if you don�t have a level (if only 4 levels, just populate 6, 5, 4, 3)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3742','cds_3751') then cust_prod_level_5_name when data_provider_code_part in ('cds_4019','cds_4020','cds_4046') then cust_prod_level_2_name else  cust_prod_level_5_name end
+
+	column 'Cust Product Level 3'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation 'Business Description' = The Customer's Product Hierarchy.  Do not populate if you don�t have a level (if only 4 levels, just populate 6, 5, 4, 3)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3751','cds_3752') then cust_prod_level_4_name when data_provider_code_part in ('cds_4019','cds_4020', 'cds_4046') then cust_prod_level_3_name else  cust_prod_level_4_name end
+
+	column 'Cust Product Level 4'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation 'Business Description' = The Customer's Product Hierarchy.  Do not populate if you don�t have a level (if only 4 levels, just populate 6, 5, 4, 3)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_4019','cds_4020', 'cds_4039','cds_4046') then cust_prod_level_4_name else  cust_prod_level_3_name end
+
+	column 'Cust Product Level 5'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation 'Business Description' = The Customer's Product Hierarchy.  Do not populate if you don�t have a level (if only 4 levels, just populate 6, 5, 4, 3)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3220','cds_3742','cds_3756','cds_3702') then cust_prod_level_2_name when data_provider_code_part in ('cds_4019','cds_4020', 'cds_4039','cds_4046') then cust_prod_level_5_name else  cust_prod_level_2_name end
+
+	column 'Cust Product Level 5 ID'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3220') then cust_prod_level_2_id else null end
+
+	column 'Cust Product Level 6 Top'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation 'Business Description' = The Customer's Product Hierarchy. e.g. Walmart ("Health & Beauty"), Kroger (TBD), Target (TBD
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = cust_prod_level_1_name
+
+	column 'Cust Product Level ID 2'
+		dataType: string
+		displayFolder: 20 Customer Product View
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3702') then cust_prod_level_5_id else  null end
+
+	column 'Cust Product Level ID 3'
+		dataType: string
+		displayFolder: 20 Customer Product View
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3702') then cust_prod_level_4_id else  null end
+
+	column 'Cust Product Level ID 4'
+		dataType: string
+		displayFolder: 20 Customer Product View
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3702') then cust_prod_level_3_id else  null end
+
+	column 'Cust Product Level ID 5'
+		dataType: string
+		displayFolder: 20 Customer Product View
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3702') then cust_prod_level_2_id else  null end
+
+	column 'Cust Product Level ID 6 Top'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3702') then cust_prod_level_1_id else  null end
+
+	column 'Cust Product Name'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3765') then cust_prod_level_6_name else cust_prod_name end
+
+	column 'Cust Product Title'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3141','cds_3789','cds_4164','cds_3844','cds_4175') then cust_prod_name else null end
+
+	column 'Cust Segment'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3883','cds_3884','cds_4078','cds_3765','cds_4175') then cust_prod_level_4_name else null end
+
+	column 'Cust Sub Brand'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = cust_prod_level_6_name
+
+	column 'Cust Sub Category'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation comments = RITM2755256
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_1434','cds_3667') then cust_prod_level_2_name when data_provider_code_part in ('cds_3765','cds_3883','cds_3884','cds_4078','cds_4175') then cust_prod_level_3_name when data_provider_code_part in ('cds_3642','cds_3650','cds_3830') then customer_product_attribute_11_text else cust_prod_level_4_name end
+
+	column 'Cust Sub Category #'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = cust_prod_level_4_id
+
+	column 'Cust Sub Class'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_4089') then cust_prod_level_4_name when data_provider_code_part IN ('cds_2715') then cust_prod_level_2_name else null end
+
+	column 'Cust Sub Class ID'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_4089') then cust_prod_level_4_id when data_provider_code_part in ('cds_2715') then cust_prod_level_2_id else null end
+
+	column 'Cust Sub Commodity #'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then cust_prod_level_4_id else null end
+
+	column 'Cust Sub Commodity Name'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then cust_prod_level_4_name else null end
+
+	column 'Cust Sub Department'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then cust_prod_level_2_name when data_provider_code_part in ('cds_3642','cds_3650','cds_3782','cds_3830') then cust_prod_level_3_name else null end
+
+	column 'Cust Sub Department #'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then cust_prod_level_2_id when data_provider_code_part in ('cds_3642','cds_3650','cds_3782','cds_3830') then cust_prod_level_3_id else null end
+
+	column 'Cust Sub Sub Class'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_4089') then cust_prod_level_5_name when data_provider_code_part in ('cds_2715') then cust_prod_level_1_name else null end
+
+	column 'Cust Sub Sub Class ID'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_4089') then cust_prod_level_5_id when data_provider_code_part in ('cds_2715') then cust_prod_level_1_id else null end
+
+	column 'Cust Super Category'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3642','cds_3650','cds_3782','cds_3830') then cust_prod_level_4_name else null end
+
+	column 'Cust Super Category #'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3642','cds_3650','cds_3782','cds_3830') then cust_prod_level_4_id else null end
+
+	column 'Cust Super Department'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3642','cds_3650','cds_3830') then cust_prod_level_1_name when data_provider_code_part in ('cds_2715') then cust_prod_level_6_name else null end
+
+	column 'Cust Super Department #'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3642','cds_3650','cds_3830') then cust_prod_level_1_id when data_provider_code_part in ('cds_2715') then cust_prod_level_6_id else null end
+
+	column 'Cust Supplier Name'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3702') then cust_supply_name else null end
+
+	column 'Cust Supplier Nbr'
+		dataType: string
+		displayFolder: 60 Supply Chain Info
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_4106') then customer_product_attribute_02_text else cust_supply_id end
+
+	column 'Cust Supplier Number'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_1127','cds_3668','cds_3702','cds_3740') then cust_supply_id else null end
+
+	column 'Cust UPC Barcode'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = cust_barcode_id
+
+	column 'Cust Vendor Department Number'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = cust_supply_dept_id
+
+	column 'Cust Vendor Dept Nbr'
+		dataType: string
+		displayFolder: 60 Supply Chain Info
+		summarizeBy: none
+
+		annotation sourceColumnDbr = cust_supply_dept_id
+
+	column 'Cust Vendor Name'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = cust_supply_name
+
+	column 'Cust Vendor Nbr Long'
+		dataType: string
+		displayFolder: 60 Supply Chain Info
+		summarizeBy: none
+
+		annotation 'Calculation Explanation' = Product."Cust Supplier Nbr" || Product."Cust Supplier Dept Nbr" || Product."Cust Supplier Dept Nbr"
+
+		annotation sourceColumnDbr = CAST(cust_supply_id AS STRING) || CAST(cust_supply_dept_id AS STRING) || CAST(customer_supplier_sequence_number AS STRING)
+
+	column 'Cust Vendor Number'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = cust_supply_id
+
+	column 'Cust Vendor Sequence Nbr'
+		dataType: string
+		displayFolder: 60 Supply Chain Info
+		summarizeBy: none
+
+		annotation 'Business Description' = Indication of the routing process of the product once in the Retailers internal supply chain
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = customer_supplier_sequence_number
+
+	column 'Cust Vendor Stock Nbr'
+		dataType: string
+		displayFolder: 60 Supply Chain Info
+		summarizeBy: none
+
+		annotation 'Business Description' = No Definition - Can case code be used instead? Or Customer Item Number... This is an alternative eg for eCommerce
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = customer_supplier_stock_number
+
+	column CUSTM_PROD_ATTR_11_TXT
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then customer_product_attribute_11_text else null end
+
+	column CUSTM_PROD_ATTR_12_TXT
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then customer_product_attribute_12_text else null end
+
+	column 'Custom Product Attribute Real 51'
+		dataType: decimal
+		formatString: #,##0.00
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation 'Business Description' = Number: Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_1868','cds_3666') then customer_product_attribute_51_value else null end
+
+	column 'Custom Product Attribute Real 53'
+		dataType: decimal
+		formatString: #,##0.00
+		displayFolder: 90 Product Custom Attributes
+		summarizeBy: none
+
+		annotation 'Business Description' = Number: Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = customer_product_attribute_53_value
+
+	column 'Custom Product Attribute Real 54'
+		dataType: decimal
+		formatString: #,##0.00
+		displayFolder: 90 Product Custom Attributes
+		summarizeBy: none
+
+		annotation 'Business Description' = Number: Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = customer_product_attribute_54_value
+
+	column 'Custom Product Attribute Real 59'
+		dataType: decimal
+		formatString: #,##0.00
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation 'Business Description' = Number: Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_1868','cds_3666') then customer_product_attribute_59_value else null end
+
+	column 'Custom Product Attribute Real 60'
+		dataType: decimal
+		formatString: #,##0.00
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation 'Business Description' = Number: Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_1868','cds_3666') then customer_product_attribute_60_value else null end
+
+	column 'Custom Product Attribute Text 01'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_1868','cds_3666','cds_3702','cds_4039') then customer_product_attribute_01_text else null end
+
+	column 'Custom Product Attribute Text 02'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_1868','cds_3666','cds_3846') then customer_product_attribute_02_text else null end
+
+	column 'Custom Product Attribute Text 03'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_1868','cds_3666','cds_3668','cds_3846') then customer_product_attribute_03_text else null end
+
+	column 'Custom Product Attribute Text 04'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_1868','cds_3666','cds_3668') then customer_product_attribute_04_text else null end
+
+	column 'Custom Product Attribute Text 05'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_1868','cds_3666','cds_3668','cds_3726') then customer_product_attribute_05_text else null end
+
+	column 'Custom Product Attribute Text 06'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_1868','cds_3666','cds_3668','cds_3726') then customer_product_attribute_06_text else null end
+
+	column 'Custom Product Attribute Text 07'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_1868','cds_3666','cds_3668') then customer_product_attribute_07_text else null end
+
+	column 'Custom Product Attribute Text 08'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_1868','cds_3650','cds_3666','cds_3765') then customer_product_attribute_08_text else null end
+
+	column 'Custom Product Attribute Text 09'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_1868','cds_3666','cds_3765') then customer_product_attribute_09_text else null end
+
+	column 'Custom Product Attribute Text 10'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_1868','cds_3666','cds_3765') then customer_product_attribute_10_text else null end
+
+	column 'Custom Product Attribute Text 11'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_1868','cds_3666') then customer_product_attribute_11_text else null end
+
+	column 'Custom Product Attribute Text 12'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_1868','cds_3666') then customer_product_attribute_12_text else null end
+
+	column 'Custom Product Attribute Text 13'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_1868','cds_3666') then customer_product_attribute_13_text else null end
+
+	column 'Custom Product Attribute Text 14'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_1868','cds_3666') then customer_product_attribute_14_text else null end
+
+	column 'Custom Product Attribute Text 15'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_1868','cds_3666') then customer_product_attribute_15_text else null end
+
+	column 'Custom Product Attribute Text 16'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_1868','cds_3666') then customer_product_attribute_16_text else null end
+
+	column 'Custom Product Attribute Text 17'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_1868','cds_3666') then customer_product_attribute_17_text else null end
+
+	column 'Custom Product Attribute Text 18'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_1868','cds_3666') then customer_product_attribute_18_text else null end
+
+	column 'Custom Product Attribute Text 19'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_1868','cds_3666') then customer_product_attribute_19_text else customer_product_attribute_19_text end
+
+	column 'Custom Product Attribute Text 20'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_1868','cds_3666') then customer_product_attribute_20_text else null end
+
+	column 'Custom Product Attribute Text 21'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_1868','cds_3666','cds_3777') then customer_product_attribute_21_text else null end
+
+	column 'Custom Product Attribute Text 22'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_1868','cds_3666','cds_3777') then customer_product_attribute_22_text else null end
+
+	column 'Custom Product Attribute Text 23'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation comments = RITM3089026
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_1868','cds_3585','cds_3666','cds_3738','cds_3764','cds_3776') then customer_product_attribute_23_text else null end
+
+	column 'Custom Product Attribute Text 24'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation comments = RITM3089026
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_1868','cds_3585','cds_3666','cds_3738','cds_3764','cds_3776') then customer_product_attribute_24_text else null end
+
+	column 'Custom Product Attribute Text 25'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation comments = RITM3089026
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_1868','cds_3585','cds_3666','cds_3738','cds_3764','cds_3776') then customer_product_attribute_25_text else null end
+
+	column 'Custom Product Attribute Text 26'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation comments = RITM3089026
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then customer_product_attribute_26_text else null end
+
+	column 'Custom Product Attribute Text 27'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then customer_product_attribute_27_text else null end
+
+	column 'Custom Product Attribute Text 31'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3726') then customer_product_attribute_31_text else null end
+
+	column 'Custom Product Attribute Text 33'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_1868','cds_3666') then customer_product_attribute_33_text else null end
+
+	column 'Custom Product Attribute Text 37'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3726') then customer_product_attribute_37_text else null end
+
+	column 'Custom Product Attribute Text 40'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_1868','cds_3666') then customer_product_attribute_40_text else null end
+
+	column 'Custom Product Attribute Text 41'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_1868','cds_3666') then customer_product_attribute_41_text else null end
+
+	column 'Custom Product Attribute Text 42'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_1868','cds_3666') then customer_product_attribute_42_text else null end
+
+	column 'Custom Product Attribute Text 43'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_1868','cds_3666') then customer_product_attribute_43_text else null end
+
+	column 'Custom Product Attribute Text 44'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_1868','cds_3666') then customer_product_attribute_44_text else null end
+
+	column 'Custom Product Attribute Text 45'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = cast(null as string)
+
+	column 'Customer Name (Product)'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = cust_name
+
+	column 'Customer Price Tier'
+		dataType: string
+		displayFolder: 50 Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = customer_price_tier
+
+	column data_provider_code_part
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = data_provider_code_part
+
+	column data_provider_key
+		dataType: int64
+		summarizeBy: none
+
+		annotation sourceColumnDbr = data_provider_key
+
+	column 'Default Product Filter'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = This is a parameter for a Total Roll-Up calculated on the Application side
+
+		annotation sourceColumnDbr = case when product_exclude_code in ('EXCLUDE','NORPT') then 'Exclude' else 'Include' end
+
+	column Department
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_4089') then sector_name else null end
+
+	column 'Department Nbr'
+		dataType: string
+		displayFolder: 20 Customer Product View
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3740') then cust_prod_level_1_id else null end
+
+	column 'Dept Name'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_4046') then cust_prod_level_2_name else null end
+
+	column 'Dept Num'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_4046') then cust_prod_level_2_id else null end
+
+	column 'DH - UPC'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then cust_barcode_id else null end
+
+	column Dispenser
+		dataType: string
+		displayFolder: 50 Product Attributes\10 Category Specific
+		summarizeBy: none
+
+		annotation sourceColumnDbr = dispenser_type
+
+	column 'Div Name'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_4046') then cust_prod_level_1_name else null end
+
+	column 'Div Num'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_4046') then cust_prod_level_1_id else null end
+
+	column 'Divested Flag'
+		dataType: string
+		displayFolder: 80 Product Status and Stats
+		summarizeBy: none
+
+		annotation sourceColumnDbr = product_divest_indicator
+
+	column Division
+		dataType: string
+		displayFolder: 20 Customer Product View
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3740','cds_4174') then cust_prod_level_3_name else null end
+
+	column 'Division ID'
+		dataType: string
+		displayFolder: 20 Customer Product View
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3740','cds_4174') then cust_prod_level_3_id else null end
+
+	column Duration
+		dataType: string
+		displayFolder: 50 Product Attributes\10 Category Specific
+		summarizeBy: none
+
+		annotation sourceColumnDbr = duration
+
+	column ERL
+		dataType: string
+		displayFolder: 50 Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3650') then roll_life else null end
+
+	column EXCLUDE
+		dataType: string
+		displayFolder: 80 Product Status and Stats
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3141','cds_3757','cds_3789','cds_3844') then customer_product_attribute_41_text else null end
+
+	column 'FAMILY SIZE Y/N'
+		dataType: string
+		displayFolder: 50 Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then customer_product_attribute_03_text else null end
+
+	column Flavor
+		dataType: string
+		displayFolder: 50 Product Attributes\10 Category Specific
+		summarizeBy: none
+
+		annotation sourceColumnDbr = flavor
+
+	column Form
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3141','cds_3757','cds_3789','cds_4164','cds_3844') then customer_product_attribute_03_text else prod_form_name end
+
+	column FPC
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3640','cds_3642','cds_3650','cds_3777','cds_3830','cds_3831') then customer_product_attribute_16_text else null end
+
+	column Gender
+		dataType: string
+		displayFolder: 50 Product Attributes\10 Category Specific
+		summarizeBy: none
+
+		annotation sourceColumnDbr = gender_name
+
+	column GIV/UNIT
+		dataType: string
+		displayFolder: 60 Supply Chain Info
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then customer_product_attribute_32_text else null end
+
+	column 'GROCERY - HBC'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then customer_product_attribute_10_text else null end
+
+	column 'Group Category'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_4089') then concat(format_number(cast(cust_prod_level_1_id as decimal) , '00'), format_number(cast(cust_prod_level_2_id as decimal), '00'))  else null end
+
+	column 'Group Desc'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_4089','cds_3995') then cust_prod_level_1_name else null end
+
+	column GTIN
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = item_gtin
+
+	column 'Holiday Pack'
+		dataType: string
+		displayFolder: 50 Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3640') then customer_product_attribute_07_text else null end
+
+	column 'Home Office VBU Description'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3702') then cust_supply_name else null end
+
+	column 'Home Office VBU ID'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3702') then cust_supply_id else null end
+
+	column 'HT Category'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then customer_product_attribute_46_text else null end
+
+	column 'HT Segment'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then customer_product_attribute_48_text else null end
+
+	column 'HT Sub-Category'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then customer_product_attribute_47_text else null end
+
+	column 'HT Sub-Segment'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then customer_product_attribute_49_text else null end
+
+	column 'HT Tm Category'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation comments = RITM3089026
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then customer_product_attribute_23_text else null end
+
+	column 'HT Tm Segment 1'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation comments = RITM3089026
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then customer_product_attribute_24_text else null end
+
+	column 'HT Tm Segment 2'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation comments = RITM3089026
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then customer_product_attribute_25_text else null end
+
+	column 'HT Tm Segment 3'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation comments = RITM3089026
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then customer_product_attribute_26_text else null end
+
+	column Ingredient
+		dataType: string
+		displayFolder: 50 Product Attributes\10 Category Specific
+		summarizeBy: none
+
+		annotation sourceColumnDbr = ingredient
+
+	column 'Inner Case Qty'
+		dataType: decimal
+		formatString: #,##0
+		displayFolder: 60 Supply Chain Info
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3740') then whs_to_store_inner_case_quantity else null end
+
+	column 'IRI Master Vendor Name'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_4175') then cust_supply_name else null end
+
+	column 'IRI PARENT COMPANY'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3883','cds_3884','cds_4078') then customer_product_attribute_02_text else null end
+
+	column 'Item Depth'
+		dataType: decimal
+		formatString: #,##0.0
+		displayFolder: 70 Package Dimensions
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3740') then item_depth else null end
+
+	column 'Item Desc'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_4046','cds_4149') then cust_prod_name else null end
+
+	column 'Item Height'
+		dataType: decimal
+		formatString: #,##0.0
+		displayFolder: 70 Package Dimensions
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3740') then item_height else null end
+
+	column 'Item is in POG'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3650') then customer_product_attribute_07_text else null end
+
+	column 'Item Number Description'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3702') then cust_prod_name else null end
+
+	column 'Item Number ID'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3702') then cust_item_num else null end
+
+	column 'Item Number ID (Same as Fact Key)'
+		dataType: string
+		displayFolder: 80 Product Status and Stats
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3702') then prod_id else null end
+
+	column 'Item Online'
+		dataType: string
+		displayFolder: 80 Product Status and Stats
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3884') then item_type else null end
+
+	column 'Item Pack Qty'
+		dataType: decimal
+		formatString: #,##0
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = supplier_to_whs_outer_case_quantity
+
+	column 'Item Size'
+		dataType: string
+		displayFolder: 50 Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3650') then size_description else null end
+
+	column 'Item Size Description'
+		dataType: string
+		displayFolder: 50 Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = size_description
+
+	column 'Item Status Cust'
+		dataType: string
+		displayFolder: 80 Product Status and Stats
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3702', 'cds_4046') then item_status_customer_team else customer_product_life_cycle_stage  end
+
+	column 'Item Status Date'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = CASE when data_provider_code_part in ('cds_3702') then DATE_FORMAT(cust_prod_eff_date, 'yyyy-MM-dd') else null end
+
+	column 'Item Status Description'
+		dataType: string
+		displayFolder: 80 Product Status and Stats
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3702') then item_status_customer_team else null end
+
+	column 'Item Status ID'
+		dataType: string
+		displayFolder: 80 Product Status and Stats
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_4046') then customer_product_attribute_02_text else null end
+
+	column 'Item Status PG'
+		dataType: string
+		displayFolder: 80 Product Status and Stats
+		summarizeBy: none
+
+		annotation comments = 387756
+
+		annotation sourceColumnDbr = item_status_customer_team
+
+	column 'Item Title'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3883','cds_3884','cds_4078') then prod_name else null end
+
+	column 'Item Type'
+		dataType: string
+		displayFolder: 80 Product Status and Stats
+		summarizeBy: none
+
+		annotation sourceColumnDbr = item_type
+
+	column 'Item Type Description'
+		dataType: string
+		displayFolder: 80 Product Status and Stats
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3702') then item_type else null end
+
+	column 'Item Type ID'
+		dataType: string
+		displayFolder: 80 Product Status and Stats
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_4046') then customer_product_attribute_01_text else null end
+
+	column 'Item UOM'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_4046') then size else null end
+
+	column 'Item UPC'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_4089','cds_3995', 'cds_4046') then cust_barcode_id else null end
+
+	column 'Item Width'
+		dataType: decimal
+		formatString: #,##0.0
+		displayFolder: 70 Package Dimensions
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3740') then item_width else null end
+
+	column 'L2 � Product Class'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation comments = RITM2917941
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3484') then cust_prod_level_5_name else null end
+
+	column 'L3- Product Sub-Category'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation comments = RITM2755256
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3484') then cust_prod_level_4_name else null end
+
+	column 'L4 - Meijer Product Category'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation comments = RITM2755256
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3484') then cust_prod_level_3_name else null end
+
+	column 'L5 - Business Segment'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation comments = RITM2755256
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3484') then cust_prod_level_2_name else null end
+
+	column 'L6 - Merchandise Area'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation comments = RITM2755256
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3484') then cust_prod_level_1_name else null end
+
+	column 'LCP GROUP'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_1868','cds_3585','cds_3738','cds_3764','cds_3776') then customer_product_attribute_07_text else null end
+
+	column 'Life Stage'
+		dataType: string
+		displayFolder: 50 Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3650') then customer_product_attribute_04_text else null end
+
+	column 'Line of Business'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3740','cds_4174') then cust_prod_level_2_name else null end
+
+	column 'Line of Business ID'
+		dataType: string
+		displayFolder: 20 Customer Product View
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3740','cds_4174') then cust_prod_level_2_id else null end
+
+	column 'List Price'
+		dataType: decimal
+		formatString: #,##0.00
+		displayFolder: 50 Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3883','cds_4078') then retail_price else null end
+
+	column 'Location Count'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3702') then customer_product_attribute_01_text else null end
+
+	column Lotion
+		dataType: string
+		displayFolder: 50 Product Attributes\10 Category Specific
+		summarizeBy: none
+
+		annotation 'Business Description' = Beauty Care
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = lotion
+
+	column 'm6 Active Code Status'
+		dataType: string
+		displayFolder: 60 Supply Chain Info
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then customer_product_life_cycle_stage else null end
+
+	column 'm6 Case Barcode'
+		dataType: string
+		displayFolder: 70 Package Dimensions
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then supplier_to_whs_outer_case_barcode else null end
+
+	column 'm6 Cons UPC Size'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then customer_product_attribute_43_text else null end
+
+	column 'm6 Item Description'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then cust_prod_name else null end
+
+	column 'm6 UPC'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then customer_product_attribute_42_text else null end
+
+	column Manufacturer
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_4174') then cust_supply_name else company_name end
+
+	column 'Manufacturer Code'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = cust_supply_id
+
+	column 'Market Brand'
+		dataType: string
+		displayFolder: 10 Market Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = market_brand
+
+	column 'Market Brand Detail'
+		dataType: string
+		displayFolder: 10 Market Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = market_brand_detail
+
+	column 'Market Category'
+		dataType: string
+		displayFolder: 10 Market Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = market_category
+
+	column 'Market Form'
+		dataType: string
+		displayFolder: 10 Market Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = market_form
+
+	column 'Market GTIN'
+		dataType: string
+		displayFolder: 10 Market Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = item_gtin
+
+	column 'Market Manufacturer'
+		dataType: string
+		displayFolder: 10 Market Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = market_manufacturer
+
+	column 'Market Product Name'
+		dataType: string
+		displayFolder: 10 Market Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = market_product_name
+
+	column 'Market Sector'
+		dataType: string
+		displayFolder: 10 Market Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = market_sector
+
+	column 'Market Stat Unit Factor'
+		dataType: decimal
+		formatString: #,##0.00
+		displayFolder: 10 Market Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = market_stat_unit_factor
+
+	column 'Market Sub Brand'
+		dataType: string
+		displayFolder: 10 Market Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = market_sub_brand
+
+	column 'Market Sub Category'
+		dataType: string
+		displayFolder: 10 Market Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = market_sub_category
+
+	column 'Market Sub Sector'
+		dataType: string
+		displayFolder: 10 Market Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = market_sub_sector
+
+	column 'Marketplace ID'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3844') then customer_product_attribute_33_text else null end
+
+	column 'MasterMinder Create Date'
+		dataType: string
+		displayFolder: 80 Product Status and Stats
+		summarizeBy: none
+
+		annotation comments = RITM2980738
+
+		annotation sourceColumnDbr = create_date
+
+	column 'MasterMinder Last Updated Date'
+		dataType: string
+		displayFolder: 80 Product Status and Stats
+		summarizeBy: none
+
+		annotation sourceColumnDbr = update_date
+
+	column 'MasterMinder Obsolete Date'
+		dataType: string
+		displayFolder: 80 Product Status and Stats
+		summarizeBy: none
+
+		annotation sourceColumnDbr = mdm_obsolete_date
+
+	column 'MasterMinder Product ID'
+		dataType: string
+		displayFolder: 80 Product Status and Stats
+		summarizeBy: none
+
+		annotation sourceColumnDbr = prod_id
+
+	column 'Mega Property'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3650') then customer_product_attribute_03_text when data_provider_code_part in ('cds_3883','cds_3884','cds_4078') then sales_team_sub_brand_detail else null end
+
+	column 'Meijer PID'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation comments = RITM2755256
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3484') then cust_item_num else null end
+
+	column 'Merch Groups'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776','cds_3883','cds_3884','cds_4078') then promoted_product_group else null end
+
+	column 'Merchandise Division Description'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3702') then cust_prod_level_5_name else null end
+
+	column 'Merchandise Division ID'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3702') then cust_prod_level_5_id else null end
+
+	column 'Merchandise Sub Division Description'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3702') then cust_prod_level_4_name else null end
+
+	column 'Merchandise Sub Division ID'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3702') then cust_prod_level_4_id else null end
+
+	column 'MJR Buyer ID'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3484') then customer_product_attribute_02_text else null end
+
+	column 'MJR Current Rank'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3484') then customer_product_attribute_03_text else null end
+
+	column 'MJR Gas Scan UPC'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3484') then customer_product_attribute_04_text else null end
+
+	column 'MJR Shipper'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3484') then customer_product_attribute_01_text else null end
+
+	column 'Multi Pack'
+		dataType: string
+		displayFolder: 50 Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3650') then customer_product_attribute_05_text else null end
+
+	column 'Multi Unit Cost'
+		dataType: decimal
+		formatString: #,##0.00
+		displayFolder: 60 Supply Chain Info
+		summarizeBy: none
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = multi_unit_cost
+
+	column 'Multi Unit Qty'
+		dataType: decimal
+		formatString: #,##0
+		displayFolder: 60 Supply Chain Info
+		summarizeBy: none
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = multi_unit_quantity
+
+	column Natural
+		dataType: string
+		displayFolder: 50 Product Attributes\10 Category Specific
+		summarizeBy: none
+
+		annotation sourceColumnDbr = natural
+
+	column 'Net Price'
+		dataType: decimal
+		formatString: #,##0.00
+		displayFolder: 50 Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3883','cds_4078') then (retail_price - TRY_CAST(REPLACE(customer_price_tier, ',', '') AS decimal(22, 8)) ) else retail_price end
+
+	column 'Never Out Flag'
+		dataType: string
+		displayFolder: 60 Supply Chain Info
+		summarizeBy: none
+
+		annotation 'Business Description' = Dont let this product run out ie it is a consumer staple and business driver and must be given priority
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = never_out_indicator
+
+	column 'New Item Flag'
+		dataType: string
+		displayFolder: 80 Product Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = This item is new - required maintaining in MastMinder
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = new_item
+
+	column 'Number of uses'
+		dataType: string
+		displayFolder: 50 Product Attributes\10 Category Specific
+		summarizeBy: none
+
+		annotation 'Business Description' = Multiple categories
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = number_of_use
+
+	column OCR-GTIN
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3789','cds_4164') then customer_product_attribute_01_text else null end
+
+	column 'Order Book Flag'
+		dataType: string
+		displayFolder: 60 Supply Chain Info
+		summarizeBy: none
+
+		annotation 'Business Description' = This product can be ordered
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = order_book_indicator
+
+	column 'Outer Case Qty'
+		dataType: decimal
+		formatString: #,##0
+		displayFolder: 60 Supply Chain Info
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3740') then supplier_to_whs_outer_case_quantity else null end
+
+	column 'P&G Compete Flag'
+		dataType: string
+		displayFolder: 80 Product Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = No Definition: used differently by each retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = pg_compete
+
+	column 'Pack Size'
+		dataType: string
+		displayFolder: 50 Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3650') then size_group_2 else null end
+
+	column 'Package Type Value'
+		dataType: string
+		displayFolder: 50 Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = package_type
+
+	column 'Pallet Qty'
+		dataType: decimal
+		formatString: #,##0.00
+		displayFolder: 70 Package Dimensions
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_1434','cds_3667') then whs_to_store_inner_case_quantity else null end
+
+	column 'Pallet Size'
+		dataType: string
+		displayFolder: 60 Supply Chain Info
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3740') then customer_product_attribute_12_text else null end
+
+	column 'Parent ASIN'
+		dataType: string
+		displayFolder: 80 Product Status and Stats
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3141','cds_3757','cds_3789','cds_4164','cds_3844') then customer_product_attribute_05_text else null end
+
+	column 'Parent Barcode'
+		dataType: string
+		displayFolder: 80 Product Status and Stats
+		summarizeBy: none
+
+		annotation sourceColumnDbr = parent_bar_code
+
+	column 'Parent Item Flag'
+		dataType: string
+		displayFolder: 80 Product Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = Y if item is the parent item on a planogram
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = parent_item_indicator
+
+	column 'Parent Item Number'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = parent_item_number
+
+	column 'Parent UPC'
+		dataType: string
+		displayFolder: 20 Customer Product View
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3740','cds_4174') then parent_bar_code else null end
+
+	column 'Parent UPC Barcode'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = parent_bar_code
+
+	column Parent_Child
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_4078') then customer_product_attribute_50_text else null end
+
+	column 'PG Indicator'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = item_status_customer_team
+
+	column 'PG PPG'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3765') then promoted_product_group else null end
+
+	column 'PG Std Brand'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = corp_brand_name
+
+	column 'PG Std Brand (Hier)'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View\10 P&G Std Hierarchy
+		summarizeBy: none
+
+		annotation sourceColumnDbr = corporate_brand_in_hierarchy
+
+	column 'PG Std Brand Detail (Hier)'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View\10 P&G Std Hierarchy
+		summarizeBy: none
+
+		annotation sourceColumnDbr = corporate_brand_detail_in_hierarchy
+
+	column 'PG Std Brand Element (Hier)'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View\10 P&G Std Hierarchy
+		summarizeBy: none
+
+		annotation sourceColumnDbr = corporate_brand_element_in_hierarchy
+
+	column 'PG Std Case GTIN Code'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = corp_case_gtin
+
+	column 'PG Std Category'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = corp_category_name
+
+	column 'PG Std Category (Hier)'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View\10 P&G Std Hierarchy
+		summarizeBy: none
+
+		annotation sourceColumnDbr = corporate_category_in_hierarchy
+
+	column 'PG Std Form'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = corp_form_name
+
+	column 'PG Std Form (Hier)'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View\10 P&G Std Hierarchy
+		summarizeBy: none
+
+		annotation sourceColumnDbr = corporate_global_form_in_hierarchy
+
+	column 'PG Std FPC'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = corp_fpc
+
+	column 'PG Std Freq of Use'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = corp_freq_of_use_val
+
+	column 'PG Std Gender'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = corp_gender_name
+
+	column 'PG Std GTIN'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = item_gtin
+
+	column 'PG Std Life Cycle Stage'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = corp_prod_lifecycle_stage_name
+
+	column 'PG Std Manufacturer'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = corp_company_name
+
+	column 'PG Std Price Tier'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = corp_price_tier_positioning_name
+
+	column 'PG Std Product Form Detail'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = corp_form_detail_name
+
+	column 'PG Std Product Form Group'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = corp_form_group_name
+
+	column 'PG Std Product Name'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = corp_prod_name
+
+	column 'PG Std Product Size'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = corp_prod_size_val
+
+	column 'PG Std Product Tier'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = corp_tier_name
+
+	column 'PG Std Product Usage'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = corp_usage_name
+
+	column 'PG Std Scent Detail'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = corp_flavor_scent_detail_name
+
+	column 'PG Std Scent Group'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = corp_flavor_scent_group_name
+
+	column 'PG Std Sector'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = corp_sector_name
+
+	column 'PG Std Sector (Hier)'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View\10 P&G Std Hierarchy
+		summarizeBy: none
+
+		annotation sourceColumnDbr = corporate_sector_in_hierarchy
+
+	column 'PG Std Segment'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = corp_segment_name
+
+	column 'PG Std Segment (Hier)'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View\10 P&G Std Hierarchy
+		summarizeBy: none
+
+		annotation sourceColumnDbr = corporate_segment_in_hierarchy
+
+	column 'PG Std Stat Factor'
+		dataType: decimal
+		formatString: #,##0.00
+		displayFolder: 40 P&G Standard Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = corp_stat_unit_qty
+
+	column 'PG Std Sub Brand'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = corp_sub_brand_name
+
+	column 'PG Std Sub Sector'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = corp_sub_sector_name
+
+	column 'PG Std Sub Sector (Hier)'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View\10 P&G Std Hierarchy
+		summarizeBy: none
+
+		annotation sourceColumnDbr = corporate_sub_sector_in_hierarchy
+
+	column 'PG Std Total Products (Hier)'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View\10 P&G Std Hierarchy
+		summarizeBy: none
+
+		annotation sourceColumnDbr = corporate_product_name_in_hierarchy
+
+	column 'PGSDM Promo Sub Bundle'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3640','cds_3777') then customer_product_attribute_01_text else null end
+
+	column 'PGSDM Segment 2'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3640','cds_3777') then customer_product_attribute_02_text else null end
+
+	column 'PGSDM Segment 3'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3640','cds_3777') then customer_product_attribute_03_text else null end
+
+	column 'PGSDM Segment 4'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3640','cds_3777') then customer_product_attribute_04_text else null end
+
+	column 'PGSDM Segment 5'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3640','cds_3777') then customer_product_attribute_05_text else null end
+
+	column 'PGSDM Segment 6'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3640','cds_3777') then customer_product_attribute_06_text else null end
+
+	column 'Pk type_New'
+		dataType: string
+		displayFolder: 50 Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3650') then package_type else null end
+
+	column PkGrp
+		dataType: string
+		displayFolder: 50 Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3650') then size_group_1 else null end
+
+	column 'Planogram Date'
+		dataType: dateTime
+		displayFolder: 80 Product Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = Date that this product was last added to the planogram
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = planogram_date
+
+	column 'Planogram Item Flag'
+		dataType: string
+		displayFolder: 80 Product Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = Is this item on the Planogram. This is for a Product as a whole, not differentiated by store.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = planogram_item_indicator
+
+	column Platform
+		dataType: string
+		displayFolder: 50 Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3141','cds_3757','cds_3789','cds_4164','cds_3844') then item_type else null end
+
+	column Power/Manual
+		dataType: string
+		displayFolder: 50 Product Attributes\10 Category Specific
+		summarizeBy: none
+
+		annotation 'Business Description' = Grooming
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = power_manual_val
+
+	column 'PPG - CAS'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then customer_product_attribute_33_text else null end
+
+	column 'PPG Sets'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3640','cds_3642','cds_3650','cds_3777','cds_3830','cds_3831') then customer_product_attribute_17_text else null end
+
+	column 'Prep Instructions'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3844') then customer_product_attribute_34_text else null end
+
+	column 'Prep Instructions Performed By'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3844') then customer_product_attribute_35_text else null end
+
+	column 'Price Rotation'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_1868','cds_3484') then customer_product_attribute_05_text else null end
+
+	column 'Price Segment'
+		dataType: string
+		displayFolder: 50 Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then price_tier else null end
+
+	column 'Price Tier'
+		dataType: string
+		displayFolder: 50 Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = price_tier
+
+	column Print
+		dataType: string
+		displayFolder: 50 Product Attributes\10 Category Specific
+		summarizeBy: none
+
+		annotation sourceColumnDbr = print
+
+	column prod_key
+		dataType: int64
+		summarizeBy: none
+
+		annotation sourceColumnDbr = prod_key
+
+	column 'Product Fact Data Flag'
+		dataType: string
+		displayFolder: 80 Product Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = Likely FastMart needs to implement for Wave 1, ADW longer term
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = fact_data_indicator
+
+	column 'Product Group Description'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3702') then cust_prod_level_3_name when data_provider_code_part in ('cds_3844') then cust_prod_level_1_name else null end
+
+	column 'Product Group ID'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3702') then cust_prod_level_3_id else null end
+
+	column 'Product Name'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = prod_name
+
+	column 'Product REA Alert Flag'
+		dataType: string
+		displayFolder: 80 Product Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = Flag that signals that this product is incuded in REA (Intelligent Business Alerts) processing. This is used to include and exclude what REA uses to find Alerts.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = product_rea_indicator
+
+	column 'Product Title'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3757','cds_3844') then cust_prod_name else null end
+
+	column 'Product Warehouse Alignment'
+		dataType: string
+		displayFolder: 60 Supply Chain Info
+		summarizeBy: none
+
+		annotation 'Business Description' = A Code or Description used to describe the Type of Warehouse used for this Product that allows Warehouses and Stores to be grouped.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = product_warehouse_alignment_code
+
+	column 'Promo Bundle'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3640','cds_3777') then promoted_product_group else null end
+
+	column 'Promo Only Flag'
+		dataType: string
+		displayFolder: 80 Product Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = Only used as a promotion
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = promotion_indicator
+
+	column 'Promo Only Flag Text'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3642') then promotion_indicator else null end
+
+	column 'Promoted Product Group (PPG)'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = promoted_product_group
+
+	column 'Promoted Product Group ID'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3765') then customer_product_attribute_12_text else null end
+
+	column 'Promotion Rotation'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3484') then customer_product_attribute_07_text else null end
+
+	column 'PS Category'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3640','cds_3642','cds_3650','cds_3777','cds_3830','cds_3831') then customer_product_attribute_15_text else null end
+
+	column 'PS Mapping Number'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_4078') then customer_product_attribute_10_text else null end
+
+	column 'PS Segment'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3640','cds_3642','cds_3650','cds_3777','cds_3830','cds_3831') then customer_product_attribute_14_text else null end
+
+	column 'PS Subsector'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3640','cds_3642','cds_3650','cds_3777','cds_3830','cds_3831') then customer_product_attribute_13_text else null end
+
+	column 'RBP Group'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then customer_product_attribute_34_text else null end
+
+	column Rebate
+		dataType: decimal
+		formatString: #,##0.00
+		displayFolder: 50 Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3883','cds_4078') then TRY_CAST(REPLACE(customer_price_tier, ',', '') AS decimal(22, 8)) else null end
+
+	column 'Refill Type'
+		dataType: string
+		displayFolder: 50 Product Attributes\10 Category Specific
+		summarizeBy: none
+
+		annotation sourceColumnDbr = refill_type
+
+	column 'Release Date'
+		dataType: dateTime
+		summarizeBy: none
+
+		annotation sourceColumnDbr = cust_prod_create_date
+
+	column 'Replenishment Category'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3844') then customer_product_attribute_36_text else null end
+
+	column 'Replenishment Code'
+		dataType: string
+		displayFolder: 80 Product Status and Stats
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3141','cds_3757','cds_3789','cds_4164','cds_3844') then customer_product_attribute_06_text else null end
+
+	column 'Report Exclude Flag'
+		dataType: string
+		displayFolder: 80 Product Status and Stats
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3141','cds_3757','cds_3789','cds_4164','cds_3844') then product_exclude_code else product_exclude_code end
+
+	column 'Report No Report'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3765') then customer_product_attribute_13_text else null end
+
+	column 'Retail Price'
+		dataType: decimal
+		formatString: #,##0.00
+		displayFolder: 50 Product Attributes
+		summarizeBy: none
+
+		annotation 'Business Description' = This is NOT always updated so avoid using unless it is the only source.  We only have current snapshot.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = retail_price
+
+	column 'Roll Equivalency'
+		dataType: string
+		displayFolder: 50 Product Attributes\10 Category Specific
+		summarizeBy: none
+
+		annotation sourceColumnDbr = roll_equivalency
+
+	column 'Roll Life'
+		dataType: string
+		displayFolder: 50 Product Attributes\10 Category Specific
+		summarizeBy: none
+
+		annotation sourceColumnDbr = roll_life
+
+	column 'SAE DESK'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_1868','cds_3585','cds_3738','cds_3764','cds_3776') then customer_product_attribute_06_text else null end
+
+	column 'Scan Code_UPC'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3650') then cust_barcode_id else null end
+
+	column Scent
+		dataType: string
+		displayFolder: 50 Product Attributes\10 Category Specific
+		summarizeBy: none
+
+		annotation sourceColumnDbr = scent
+
+	column Sector
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = sector_name
+
+	column 'SEG + BRAND'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then customer_product_attribute_19_text else null end
+
+	column 'SEG + BRAND + SUBBRND + FORM'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then customer_product_attribute_20_text else null end
+
+	column 'SEG + FORM'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then customer_product_attribute_22_text else null end
+
+	column 'SEG + SUB-BRAND'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then customer_product_attribute_21_text else null end
+
+	column Segment
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = segment_name
+
+	column 'Segment 1-Sales Team'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3757') then segment_name else null end
+
+	column 'Segment 2-Sales Team'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3757') then customer_product_attribute_01_text else null end
+
+	column 'Segment 3-Sales Team'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3757') then customer_product_attribute_02_text else null end
+
+	column 'Segment 4-Sales Team'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3757') then customer_product_attribute_04_text else null end
+
+	column SELECT-A-SIZE
+		dataType: string
+		displayFolder: 50 Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then sheet_type else null end
+
+	column SHADE
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then customer_product_attribute_35_text else null end
+
+	column 'Sheet Type'
+		dataType: string
+		displayFolder: 50 Product Attributes\10 Category Specific
+		summarizeBy: none
+
+		annotation sourceColumnDbr = sheet_type
+
+	column 'SHELF EFFICIENCY'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then customer_product_attribute_08_text else null end
+
+	column Size
+		dataType: string
+		displayFolder: 50 Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3650') then size_group else size end
+
+	column 'SIZE - GROUP SIZE'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then customer_product_attribute_09_text else null end
+
+	column 'Size - Pack Size'
+		dataType: string
+		displayFolder: 50 Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then size_group else null end
+
+	column 'Size - Total Wipes'
+		dataType: string
+		displayFolder: 50 Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then size else null end
+
+	column 'Size - Unit Size'
+		dataType: string
+		displayFolder: 50 Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then size_description else null end
+
+	column 'Size Description'
+		dataType: string
+		displayFolder: 50 Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = size_description
+
+	column 'Size Group'
+		dataType: string
+		displayFolder: 50 Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = size_group
+
+	column 'Size Group 01'
+		dataType: string
+		displayFolder: 50 Product Attributes\10 Category Specific
+		summarizeBy: none
+
+		annotation sourceColumnDbr = size_group_1
+
+	column 'Size Group 02'
+		dataType: string
+		displayFolder: 50 Product Attributes\10 Category Specific
+		summarizeBy: none
+
+		annotation sourceColumnDbr = size_group_2
+
+	column 'Size Group 03'
+		dataType: string
+		displayFolder: 50 Product Attributes\10 Category Specific
+		summarizeBy: none
+
+		annotation sourceColumnDbr = size_group_3
+
+	column 'Size Tier Value'
+		dataType: string
+		displayFolder: 50 Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = size_tier
+
+	column 'Size Unit ID'
+		dataType: string
+		displayFolder: 50 Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_4046') then customer_product_attribute_03_text else null end
+
+	column 'Size Unit of Measure'
+		dataType: string
+		displayFolder: 50 Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = size_unit_of_measure
+
+	column 'Skin Type'
+		dataType: string
+		displayFolder: 50 Product Attributes\10 Category Specific
+		summarizeBy: none
+
+		annotation sourceColumnDbr = skin_type
+
+	column 'SKU Description'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3740','cds_4174') then cust_prod_name else null end
+
+	column 'SKU Priority'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3642') then customer_product_attribute_08_text else null end
+
+	column 'Sku Size - Sales Team'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3757') then size_description else null end
+
+	column 'SKU Status'
+		dataType: string
+		displayFolder: 60 Supply Chain Info
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3740') then customer_product_life_cycle_stage else null end
+
+	column SMIC
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr =
+				case when data_provider_code_part in ('cds_4089') then concat(format_number(cast(cust_prod_level_1_id as decimal) , '00'), format_number(cast(cust_prod_level_2_id as decimal), '00'), format_number(cast(cust_prod_level_3_id as decimal), '00'), format_number(cast(cust_prod_level_4_id as decimal), '00'), format_number(cast(cust_prod_level_5_id as decimal),
+				'00')) else null end
+
+	column 'Source System ID (Product)'
+		dataType: int64
+		summarizeBy: none
+
+		annotation sourceColumnDbr = coalesce(srce_sys_id,-9999)
+
+	column 'Spray vs Stick'
+		dataType: string
+		displayFolder: 50 Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3650') then variety else null end
+
+	column 'Stat Unit Factor'
+		dataType: double
+		formatString: #,##0.000000
+		displayFolder: 80 Product Status and Stats
+		summarizeBy: none
+
+		annotation sourceColumnDbr = stat_unit_factor
+
+	column 'Status - Sales Team'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3757') then sub_category_name else null end
+
+	column 'Store Warehouse Alignment Code'
+		dataType: string
+		displayFolder: 80 Product Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = Used to set up Store Warehouse Linkage.  If the column "Store Warehouse Linking Strategy" is set to "A" in the Customer folder then this field is used to create the linkage.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_1868','cds_3666') then warehouse_alignment_code else warehouse_alignment_code end
+
+	column Strength
+		dataType: string
+		displayFolder: 50 Product Attributes\10 Category Specific
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then customer_product_attribute_04_text else strength end
+
+	column 'Sub Brand'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3141','cds_3789','cds_4164','cds_3844','cds_3846') then cust_prod_level_6_name else sub_brand_name end
+
+	column 'Sub Brand Detail'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = sales_team_sub_brand_detail
+
+	column 'Sub Category'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3141','cds_3789','cds_4164','cds_3844','cds_3846') then cust_prod_level_4_name else sub_category_name end
+
+	column 'Sub Sector'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = sub_sector_name
+
+	column 'Sub Segment'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = sales_team_sub_segment
+
+	column Subclass
+		dataType: string
+		displayFolder: 20 Customer Product View
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3740','cds_4174') then cust_prod_level_6_name else null end
+
+	column 'Subclass ID'
+		dataType: string
+		displayFolder: 20 Customer Product View
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3740','cds_4174') then cust_prod_level_6_id else null end
+
+	column SubGrp
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3650') then customer_product_attribute_02_text else null end
+
+	column Suds
+		dataType: string
+		displayFolder: 50 Product Attributes\10 Category Specific
+		summarizeBy: none
+
+		annotation 'Business Description' = Laundry
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = suds
+
+	column 'Supplier to Whs Outer Case Barcode'
+		dataType: string
+		displayFolder: 70 Package Dimensions
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3666') then supplier_to_whs_outer_case_barcode else supplier_to_whs_outer_case_barcode end
+
+	column 'Supplier to Whs Outer Case Cost'
+		dataType: decimal
+		formatString: #,##0.00
+		displayFolder: 70 Package Dimensions
+		summarizeBy: none
+
+		annotation 'Business Description' = Cost of Case
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = supplier_to_whs_outer_case_cost
+
+	column 'Supplier to Whs Outer Case Quantity'
+		dataType: decimal
+		formatString: #,##0
+		displayFolder: 70 Package Dimensions
+		summarizeBy: none
+
+		annotation sourceColumnDbr = supplier_to_whs_outer_case_quantity
+
+	column 'Supplier to Whs Outer Case Quantity Invert'
+		dataType: decimal
+		formatString: #,##0.00
+		displayFolder: 70 Package Dimensions
+		summarizeBy: none
+
+		annotation 'Business Description' = The quantity of Consumer Units (with the GTIN that is the product key) that are found in the Case that P&G ships to the Retailer warehouse. Set equal to the Inner Case Quantity if there is only one level of packaging
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = case when coalesce(supplier_to_whs_outer_case_quantity,0)=0 then null else 1/supplier_to_whs_outer_case_quantity end
+
+	column 'Supplier to Whs Outer Case Weight'
+		dataType: string
+		displayFolder: 70 Package Dimensions
+		summarizeBy: none
+
+		annotation 'Business Description' = Weight of Case
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = supplier_to_whs_outer_case_weight
+
+	column Symptom
+		dataType: string
+		displayFolder: 50 Product Attributes\10 Category Specific
+		summarizeBy: none
+
+		annotation 'Business Description' = Haircare
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = symptom
+
+	column System
+		dataType: string
+		displayFolder: 50 Product Attributes\10 Category Specific
+		summarizeBy: none
+
+		annotation sourceColumnDbr = system
+
+	column Thickness
+		dataType: string
+		displayFolder: 50 Product Attributes\10 Category Specific
+		summarizeBy: none
+
+		annotation 'Business Description' = Tissue
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = thickness
+
+	column Tier
+		dataType: string
+		displayFolder: 50 Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3650') then customer_product_attribute_01_text else null end
+
+	column 'Time of Use'
+		dataType: string
+		displayFolder: 50 Product Attributes\10 Category Specific
+		summarizeBy: none
+
+		annotation 'Business Description' = Multiple categories
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = time_of_use
+
+	column 'Total Business'
+		dataType: string
+		displayFolder: 00 Total Business
+		summarizeBy: none
+
+		annotation 'Business Description' = This is a parameter for a Total Roll-Up calculated on the Application side
+
+		annotation 'Calculation Explanation' = This is a parameter for a Total Roll-Up calculated on the Application side
+
+		annotation sourceColumnDbr = 'Total Business'
+
+	column Type
+		dataType: string
+		displayFolder: 50 Product Attributes\10 Category Specific
+		summarizeBy: none
+
+		annotation sourceColumnDbr = type
+
+	column UPC
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_1434','cds_3667','cds_4148','cds_4204') then cust_barcode_id when data_provider_code_part in ('cds_3650') then item_gtin when data_provider_code_part in ('cds_4039') then prod_key else null end
+
+	column 'UPC Description'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3650') then prod_name when data_provider_code_part in ('cds_3740','cds_4174') then customer_product_alternate_language_name else null end
+
+	column 'UPC Source'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then customer_product_attribute_45_text else null end
+
+	column 'UPC with Description'
+		dataType: string
+		displayFolder: 80 Product Status and Stats
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then customer_product_alternate_language_name else null end
+
+	column Use
+		dataType: string
+		displayFolder: 50 Product Attributes\10 Category Specific
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3585','cds_3738','cds_3764','cds_3776') then number_of_use else `use` end
+
+	column Variety
+		dataType: string
+		displayFolder: 50 Product Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = variety
+
+	column 'VENDOR NAME'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_3883','cds_3884','cds_4078') then customer_product_attribute_01_text else null end
+
+	column 'Vendor Pack Qty'
+		dataType: decimal
+		formatString: #,##0.00
+		displayFolder: 70 Package Dimensions
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_1434','cds_3667') then supplier_to_whs_outer_case_quantity else null end
+
+	column 'Vendor UPC Number'
+		dataType: string
+		displayFolder: 91 Other
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_4089') then customer_product_attribute_03_text else null end
+
+	column 'VNDR Name'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_4046') then cust_supply_name else null end
+
+	column 'VNDR Num'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_4046') then cust_supply_id else null end
+
+	column 'Wakefern Item Code'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = case when data_provider_code_part in ('cds_4046') then cust_item_num else null end
+
+	column 'Whs to Store Inner Case Barcode'
+		dataType: string
+		displayFolder: 70 Package Dimensions
+		summarizeBy: none
+
+		annotation sourceColumnDbr = whs_to_store_inner_case_barcode
+
+	column 'Whs to Store Inner Case Cost'
+		dataType: decimal
+		formatString: #,##0.00
+		displayFolder: 70 Package Dimensions
+		summarizeBy: none
+
+		annotation 'Business Description' = Cost of Inner Case
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = whs_to_store_inner_case_cost
+
+	column 'Whs to Store Inner Case Quantity'
+		dataType: decimal
+		formatString: #,##0
+		displayFolder: 70 Package Dimensions
+		summarizeBy: sum
+
+		annotation sourceColumnDbr = whs_to_store_inner_case_quantity
+
+	column 'Whs to Store Inner Case Weight'
+		dataType: decimal
+		formatString: #,##0.0
+		displayFolder: 70 Package Dimensions
+		summarizeBy: none
+
+		annotation 'Business Description' = Weight of Inner Case
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = whs_to_store_inner_case_weight
+
+	annotation connection = OLE_IMP
+
+	annotation dataStudioEditable = y
+
+	annotation fastTable = V31_Product
+
+	annotation fromClause = fmnadaily.D_prod_dim_vw prod_dim_vw
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation RLS_filter_statement = '31 Product'[Source System ID (Product)] in {SSID}
+
+	annotation schema = fmnadaily
+

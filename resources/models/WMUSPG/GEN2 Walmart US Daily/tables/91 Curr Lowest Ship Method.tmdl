@@ -1,0 +1,34 @@
+﻿table '91 Curr Lowest Ship Method'
+	isHidden
+
+	column attr_key
+		dataType: string
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = attr_key
+
+	column 'Curr Lowest Ship Method'
+		dataType: string
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = Curr_Lowest_Ship_Method
+
+	column 'Source System ID (Curr Lowest Ship Method)'
+		dataType: string
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = Source_System_ID_Curr_Lowest_Ship_Method
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V91_Curr_Lowest_Ship_Method
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = wmuspgdaily
+

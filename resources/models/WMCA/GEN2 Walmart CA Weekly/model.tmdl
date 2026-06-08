@@ -1,0 +1,81 @@
+﻿model 'GEN2 Walmart CA Weekly'
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	defaultMeasure: '00 Measures'.DefaultMeasure
+
+annotation __TEdtr = 1
+
+annotation PBI_ProTooling = ["TMDL-Extension"]
+
+annotation schemaPrefix = fmca
+
+ref table '00 Measures'
+ref table '00 Measures Base'
+ref table '00 Measures Custom'
+ref table '10 Data Provider'
+ref table '20 Time'
+ref table '21 Time Rolling (445)'
+ref table '21 Time Rolling (Cust)'
+ref table '21 Time Rolling (Mkt)'
+ref table '21 Time Rolling (Real)'
+ref table '22 Time Order Forecast'
+ref table '23 Time Sales Forecast'
+ref table '31 Product'
+ref table '32 Product Group'
+ref table '33 Product Hist'
+ref table '51 Warehouse'
+ref table '61 Store'
+ref table '62 Store Group'
+ref table '63 Store Product Group'
+ref table '64 Pre During Post'
+ref table '71 Event'
+ref table '81 Store Calls'
+ref table '81 Store Calls Call Photo Link'
+ref table '81 Store Calls Call Recorded Date'
+ref table '81 Store Calls Call Time'
+ref table '81 Store Calls Event ID'
+ref table '90 POS Flags'
+ref table '99 PDM'
+ref table Bridge_Store_Prod_Whse
+ref table Bridge_Whse_Prod
+ref table Bridge_Whse_Prod_Store
+ref table F_Calls
+ref table F_Calls_SPC
+ref table F_DP
+ref table F_Num_Days
+ref table F_Order_Forecast
+ref table F_POS_S
+ref table F_POS_S_S0
+ref table F_POS_S_SBCC
+ref table F_POS_S_SPC
+ref table F_POS_S_SWL1
+ref table F_POS_S_SWL1_SPC
+ref table F_POS_S_SWL2
+ref table F_POS_S_SWL3
+ref table F_POS_S_SWL3_SPC
+ref table F_POS_W
+ref table F_POS_W_SWL1
+ref table F_POS_W_SWL1_SPC
+ref table F_POS_W_W0
+ref table F_Sales_Forecast
+ref table F_Sales_Forecast_Hist
+ref table F_Sales_Forecast_Hist_S0
+ref table F_Sales_Forecast_Hist_SPC
+ref table F_Sales_Forecast_Hist_SWL1
+ref table F_Sales_Forecast_Hist_SWL1_SPC
+ref table F_Sales_Forecast_S0
+ref table F_Sales_Forecast_SPC
+ref table F_Sales_Forecast_SWL1
+ref table F_Sales_Forecast_SWL1_SPC
+ref table F_Sales_Forecast_SWL2
+ref table F_Sales_Forecast_SWL3
+ref table F_Sales_Forecast_SWL3_SPC
+ref table RLS_USERS
+
+ref perspective 'Walmart CA P&G Only'
+ref perspective 'Walmart CA CatMan'
+ref perspective 'Walmart.ca CA P&G Only (eComm & PreSub)'
+ref perspective 'Walmart CA P&G Supply Metrics'
+ref perspective 'Walmart.ca CatMan'
+ref perspective 'Walgreens US'
+

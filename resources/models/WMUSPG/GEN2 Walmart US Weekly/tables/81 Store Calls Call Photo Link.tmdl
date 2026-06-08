@@ -1,0 +1,34 @@
+﻿table '81 Store Calls Call Photo Link'
+
+	column 'Call Photo link'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = URL link to picture hosted on Organizations website.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Call_Photo_link
+
+	column pict_retail_exec_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+
+		annotation 'Business Description' = URL link to picture hosted on Organizations website.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = pict_retail_exec_key
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V81_Store_Calls_Call_Photo_Link
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = wmuspg
+

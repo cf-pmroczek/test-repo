@@ -1,0 +1,18 @@
+﻿table '90 Return Center DC Nbr'
+
+	column 'Return Center DC Nbr'
+		dataType: string
+		isAvailableInMdx: false
+
+		annotation sourceColumn = Return_Center_DC_Nbr
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V90_Return_Center_DC_Nbr
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = wmuspgweekly
+

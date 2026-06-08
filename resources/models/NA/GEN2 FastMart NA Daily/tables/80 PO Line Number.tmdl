@@ -1,0 +1,23 @@
+﻿table '80 PO Line Number'
+
+	column 'PO Line Number'
+		dataType: int64
+		formatString: #,##0
+		summarizeBy: none
+
+		annotation 'Business Description' = A row number giving details of the item on purchase order  - Fixed for the life of a PO. PO Line numbers don�t change, but additional lines can be added after creation.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = PO_Line_Number
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V80_PO_Line_Number
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = fmnadaily
+

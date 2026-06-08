@@ -1,0 +1,25 @@
+{
+  "cluster_name": "EA-cluster",
+  "spark_version": "17.3.x-scala2.13",
+  "spark_conf": {
+    "fs.azure.account.auth.type.blobcdhlaunchpadda52%(suffix)s.dfs.core.windows.net": "OAuth",
+    "fs.azure.account.oauth.provider.type.blobcdhlaunchpadda52%(suffix)s.dfs.core.windows.net": "org.apache.hadoop.fs.azurebfs.oauth2.ClientCredsTokenProvider",
+    "fs.azure.account.oauth2.client.id.blobcdhlaunchpadda52%(suffix)s.dfs.core.windows.net": "{{secrets/default/az-sp-extended-devops-app-da-52%(suffix)s-ID}}",
+    "fs.azure.account.oauth2.client.secret.blobcdhlaunchpadda52%(suffix)s.dfs.core.windows.net": "{{secrets/default/az-sp-extended-devops-app-da-52%(suffix)s-KEY}}",
+    "fs.azure.account.oauth2.client.endpoint.blobcdhlaunchpadda52%(suffix)s.dfs.core.windows.net": "https://login.microsoftonline.com/3596192b-fdf5-4e2c-a6fa-acb706c963d8/oauth2/token"
+  },
+  "spark_env_vars": {
+    "PYSPARK_PYTHON": "/databricks/python3/bin/python3"
+  },
+  "autotermination_minutes": 60,
+  "instance_pool_name": "EA_pool_worker",
+  "enable_local_disk_encryption": false,
+  "driver_instance_pool_name": "EA_pool_driver",
+  "data_security_mode": "USER_ISOLATION",
+  "runtime_engine": "PHOTON",
+  "effective_spark_version": "17.3.x-scala2.13",
+  "autoscale": {
+    "min_workers": 2,
+    "max_workers": 50
+  }
+}

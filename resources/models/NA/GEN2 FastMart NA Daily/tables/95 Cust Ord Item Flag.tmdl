@@ -1,0 +1,18 @@
+﻿table '95 Cust Ord Item Flag'
+
+	column 'Cust Ord Item Flag'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumn = Cust_Ord_Item_Flag
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V95_Cust_Ord_Item_Flag
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = fmnadaily
+

@@ -1,0 +1,2151 @@
+﻿table '20 Time'
+
+	column '# of days in Month (445)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 20 Weekly 445 Calendar\10 Weekly 445 Details
+		summarizeBy: none
+
+		annotation 'Business Description' = # of days in Month
+
+		annotation sourceColumnDbr = datediff(day,w445_month_start_date, w445_month_end_date)+1
+
+	column '# of days in Month (Cust)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 30 Customer Calendar\10 Customer Calendar Details
+		summarizeBy: none
+
+		annotation 'Business Description' = # of days in Month
+
+		annotation sourceColumnDbr = datediff(day,cust_month_start_date, cust_month_end_date)+1
+
+	column '# of days in Month (Mkt)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 40 Market Calendar\10 Market Details
+		summarizeBy: none
+
+		annotation 'Business Description' = # of days in Month
+
+		annotation sourceColumnDbr = datediff(day,mkt_month_start_date, mkt_month_end_date)+1
+
+	column '# of days in Month (Real)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 10 Real Month Calendar\10 Real Month Details
+		summarizeBy: none
+
+		annotation 'Business Description' = # of days in Month
+
+		annotation sourceColumnDbr = datediff(day,real_month_start_date, real_month_end_date)+1
+
+	column '# of days in Quarter (445)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 20 Weekly 445 Calendar\10 Weekly 445 Details
+		summarizeBy: none
+
+		annotation 'Business Description' = # of days in Quarter
+
+		annotation sourceColumnDbr = datediff(day,w445_quarter_start_date, w445_quarter_end_date)+1
+
+	column '# of days in Quarter (Cust)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 30 Customer Calendar\10 Customer Calendar Details
+		summarizeBy: none
+
+		annotation 'Business Description' = # of days in Quarter
+
+		annotation sourceColumnDbr = datediff(day,cust_quarter_start_date, cust_quarter_end_date)+1
+
+	column '# of days in Quarter (Mkt)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 40 Market Calendar\10 Market Details
+		summarizeBy: none
+
+		annotation 'Business Description' = # of days in Quarter
+
+		annotation sourceColumnDbr = datediff(day,mkt_quarter_start_date, mkt_quarter_end_date)+1
+
+	column '# of days in Quarter (Real)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 10 Real Month Calendar\10 Real Month Details
+		summarizeBy: none
+
+		annotation 'Business Description' = # of days in Quarter
+
+		annotation sourceColumnDbr = datediff(day,real_quarter_start_date, real_quarter_end_date)+1
+
+	column '# of days in Week (445)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 20 Weekly 445 Calendar\10 Weekly 445 Details
+		summarizeBy: none
+
+		annotation 'Business Description' = # of days in Week
+
+		annotation sourceColumnDbr = datediff(day,w445_week_start_date, w445_week_end_date)+1
+
+	column '# of days in Week (Cust)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 30 Customer Calendar\10 Customer Calendar Details
+		summarizeBy: none
+
+		annotation 'Business Description' = # of days in Week
+
+		annotation sourceColumnDbr = datediff(day,cust_week_start_date, cust_week_end_date)+1
+
+	column '# of days in Week (Mkt)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 40 Market Calendar\10 Market Details
+		summarizeBy: none
+
+		annotation 'Business Description' = # of days in Week
+
+		annotation sourceColumnDbr = datediff(day,mkt_week_start_date, mkt_week_end_date)+1
+
+	column '# of days in Year (445)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 20 Weekly 445 Calendar\10 Weekly 445 Details
+		summarizeBy: none
+
+		annotation 'Business Description' = # of days in Year - 365, except leap years (different in each calendar/retailer)
+
+		annotation sourceColumnDbr = datediff(day,w445_year_start_date, w445_year_end_date)+1
+
+	column '# of days in Year (Cust)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 30 Customer Calendar\10 Customer Calendar Details
+		summarizeBy: none
+
+		annotation 'Business Description' = # of days in Year
+
+		annotation sourceColumnDbr = datediff(day,cust_year_start_date, cust_year_end_date)+1
+
+	column '# of days in Year (Mkt)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 40 Market Calendar\10 Market Details
+		summarizeBy: none
+
+		annotation 'Business Description' = # of days in Year - 365, except leap years (different in each calendar/retailer)
+
+		annotation sourceColumnDbr = datediff(day,mkt_year_start_date, mkt_year_end_date)+1
+
+	column '# of days in Year (Real)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 10 Real Month Calendar\10 Real Month Details
+		summarizeBy: none
+
+		annotation 'Business Description' = # of days in Year
+
+		annotation sourceColumnDbr = datediff(day,real_year_start_date, real_year_end_date)+1
+
+	column 'Cal Month (Cust)'
+		dataType: string
+		displayFolder: 30 Customer Calendar\10 Customer Calendar Details
+		summarizeBy: none
+
+		annotation sourceColumnDbr = cust_cal_month_period_name
+
+	column 'Cal Month (Mkt)'
+		dataType: string
+		displayFolder: 40 Market Calendar\10 Market Details
+		summarizeBy: none
+
+		annotation sourceColumnDbr = mkt_cal_month_period_name
+
+	column 'Cal Quarter (Cust)'
+		dataType: string
+		displayFolder: 30 Customer Calendar\10 Customer Calendar Details
+		summarizeBy: none
+
+		annotation sourceColumnDbr = cust_cal_quarter_period_name
+
+	column 'Cal Quarter (Mkt)'
+		dataType: string
+		displayFolder: 40 Market Calendar\10 Market Details
+		summarizeBy: none
+
+		annotation sourceColumnDbr = mkt_cal_quarter_period_name
+
+	column 'Cal Week (Cust)'
+		dataType: string
+		displayFolder: 30 Customer Calendar\10 Customer Calendar Details
+		summarizeBy: none
+
+		annotation sourceColumnDbr = cust_cal_week_period_name
+
+	column 'Cal Week (Mkt)'
+		dataType: string
+		displayFolder: 40 Market Calendar\10 Market Details
+		summarizeBy: none
+
+		annotation sourceColumnDbr = mkt_cal_week_period_name
+
+	column 'Cal Year (Cust)'
+		dataType: string
+		displayFolder: 30 Customer Calendar\10 Customer Calendar Details
+		summarizeBy: none
+
+		annotation sourceColumnDbr = cust_cal_year_period_name
+
+	column 'Cal Year (Mkt)'
+		dataType: string
+		displayFolder: 40 Market Calendar\10 Market Details
+		summarizeBy: none
+
+		annotation sourceColumnDbr = mkt_cal_year_period_name
+
+	column 'Cal Year Order Name (Cust)'
+		dataType: string
+		displayFolder: 30 Customer Calendar\10 Customer Calendar Details
+		summarizeBy: none
+
+		annotation sourceColumnDbr = cust_cal_year_order_name
+
+	column 'Cal Year Order Name (Mkt)'
+		dataType: string
+		displayFolder: 40 Market Calendar\10 Market Details
+		summarizeBy: none
+
+		annotation sourceColumnDbr = mkt_cal_year_order_name
+
+	column 'Customer Name (Time)'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = Name of Customer and Country eg "Walmart US". Assigned once during implementation setup. Can be changed by Operations via ticket.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = CUST_NAME
+
+	column data_provider_key
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+
+		annotation 'Business Description' = Day Date - Date in Date format
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = data_provider_key
+
+	column 'Day (445)'
+		dataType: string
+		displayFolder: 20 Weekly 445 Calendar
+		summarizeBy: none
+
+		annotation 'Business Description' = Day - Date in text format "YYYY-MM-DD". Useful for sorting when date format causes issues in downloads.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = day_period_name
+
+	column 'Day (Cust)'
+		dataType: string
+		displayFolder: 30 Customer Calendar
+		summarizeBy: none
+
+		annotation 'Business Description' = Day
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = day_period_name
+
+	column 'Day (Mkt)'
+		dataType: string
+		displayFolder: 40 Market Calendar
+		summarizeBy: none
+
+		annotation 'Business Description' = Day - Date in text format "YYYY-MM-DD". Useful for sorting when date format causes issues in downloads.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = day_period_name
+
+	column 'Day (Real)'
+		dataType: string
+		displayFolder: 10 Real Month Calendar
+		summarizeBy: none
+
+		annotation 'Business Description' = Day - Date in text format "YYYY-MM-DD". Useful for sorting when date format causes issues in downloads.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = day_period_name
+
+	column 'Day Date (445)'
+		dataType: dateTime
+		displayFolder: 20 Weekly 445 Calendar
+		summarizeBy: none
+
+		annotation 'Business Description' = Day Date - Date in Date format
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = day_date
+
+	column 'Day Date (Cust)'
+		dataType: dateTime
+		displayFolder: 30 Customer Calendar
+		summarizeBy: none
+
+		annotation 'Business Description' = Day Date
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = day_date
+
+	column 'Day Date (Mkt)'
+		dataType: dateTime
+		displayFolder: 40 Market Calendar
+		summarizeBy: none
+
+		annotation 'Business Description' = Day Date - Date in Date format
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = day_date
+
+	column 'Day Date (Real)'
+		dataType: dateTime
+		displayFolder: 10 Real Month Calendar
+		summarizeBy: none
+
+		annotation 'Business Description' = Day Date - Date in Date format
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = day_date
+
+	column 'Day of Month (445)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 20 Weekly 445 Calendar\10 Weekly 445 Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Day of Month
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = datediff(day,w445_month_start_date, day_date)+1
+
+	column 'Day of Month (Cust)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 30 Customer Calendar\10 Customer Calendar Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Week of Month - Week number from 1 to 5
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = datediff(day,cust_month_start_date, day_date)+1
+
+	column 'Day of Month (Mkt)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 40 Market Calendar\10 Market Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Day of Month
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = datediff(day,mkt_month_start_date, day_date)+1
+
+	column 'Day of Month (Real)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 10 Real Month Calendar\10 Real Month Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Day of Month - day number from 1 to 31
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = datediff(day,real_month_start_date, day_date)+1
+
+	column 'Day of Quarter (445)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 20 Weekly 445 Calendar\10 Weekly 445 Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Day of Quarter
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = datediff(day,w445_quarter_start_date, day_date)+1
+
+	column 'Day of Quarter (Cust)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 30 Customer Calendar\10 Customer Calendar Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Day of Quarter
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = datediff(day,cust_quarter_start_date, day_date)+1
+
+	column 'Day of Quarter (Mkt)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 40 Market Calendar\10 Market Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Day of Quarter
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = datediff(day,mkt_quarter_start_date, day_date)+1
+
+	column 'Day of Quarter (Real)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 10 Real Month Calendar\10 Real Month Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Day of Quarter - day number from 1 to 91
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = datediff(day,real_quarter_start_date, day_date)+1
+
+	column 'Day of Week (445)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 20 Weekly 445 Calendar\10 Weekly 445 Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Day of Week - from 1 to 7
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = datediff(day,w445_week_start_date, day_date)+1
+
+	column 'Day of Week (Cust)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 30 Customer Calendar\10 Customer Calendar Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Day of Week - from 1 to 7
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = datediff(day,cust_week_start_date, day_date)+1
+
+	column 'Day of Week (Mkt)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 40 Market Calendar\10 Market Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Day of Week - from 1 to 7
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = datediff(day,mkt_week_start_date, day_date)+1
+
+	column 'Day of Year (445)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 20 Weekly 445 Calendar\10 Weekly 445 Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Day of Year
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = datediff(day,w445_year_start_date, day_date)+1
+
+	column 'Day of Year (Cust)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 30 Customer Calendar\10 Customer Calendar Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Day of Year
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = datediff(day,cust_year_start_date, day_date)+1
+
+	column 'Day of Year (Mkt)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 40 Market Calendar\10 Market Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Day of Year
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = datediff(day,mkt_year_start_date, day_date)+1
+
+	column 'Day of Year (Real)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 10 Real Month Calendar\10 Real Month Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Day of Year - day number 1 to 365 (or more in leap years)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = datediff(day,real_year_start_date, day_date)+1
+
+	column 'Day Order (445)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 20 Weekly 445 Calendar
+		summarizeBy: none
+
+		annotation 'Business Description' = Current Day is Order = 0, Yesterday Order = 1, 2 Days ago Order = 2, Tomorrow Order = -1
+
+		annotation sourceColumnDbr = day_order
+
+	column 'Day Order (Cust)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 30 Customer Calendar
+		summarizeBy: none
+
+		annotation 'Business Description' = Current Day is Order = 0, Yesterday Order = 1, 2 Days ago Order = 2, Tomorrow Order = -1
+
+		annotation sourceColumnDbr = day_order
+
+	column 'Day Order (Mkt)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 40 Market Calendar
+		summarizeBy: none
+
+		annotation 'Business Description' = Current Day is Order = 0, Yesterday Order = 1, 2 Days ago Order = 2, Tomorrow Order = -1
+
+		annotation sourceColumnDbr = day_order
+
+	column 'Day Order (Real)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 10 Real Month Calendar
+		summarizeBy: none
+
+		annotation 'Business Description' = Current Day is Order = 0, Yesterday Order = 1, 2 Days ago Order = 2, Tomorrow Order = -1
+
+		annotation sourceColumnDbr = day_order
+
+	column day_date
+		dataType: dateTime
+		isHidden
+		formatString: Short Date
+		summarizeBy: none
+
+		annotation 'Business Description' = Day Date - Date in Date format
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = day_date
+
+	column day_date_364
+		dataType: dateTime
+		isHidden
+		summarizeBy: none
+
+		annotation 'Business Description' = Day Date - Date in Date format
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = day_date_364
+
+	column day_date_365
+		dataType: dateTime
+		isHidden
+		summarizeBy: none
+
+		annotation 'Business Description' = Day Date - Date in Date format
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = day_date_365
+
+	column dp_time_key
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+
+		annotation 'Business Description' = Day Date - Date in Date format
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = dp_time_key
+
+	column dp_time_key_364
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+
+		annotation 'Business Description' = Day Date - Date in Date format
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = dp_time_key_364
+
+	column dp_time_key_365
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+
+		annotation 'Business Description' = Day Date - Date in Date format
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = dp_time_key_365
+
+	column 'Month (445)'
+		dataType: string
+		displayFolder: 20 Weekly 445 Calendar
+		summarizeBy: none
+
+		annotation 'Business Description' = Month - this is 4 week or 5 week month ie 28 or 35 days long.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = w445_month_period_name
+
+	column 'Month (Cust)'
+		dataType: string
+		displayFolder: 30 Customer Calendar
+		summarizeBy: none
+
+		annotation 'Business Description' = Month
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = cust_month_period_name
+
+	column 'Month (Mkt)'
+		dataType: string
+		displayFolder: 40 Market Calendar
+		summarizeBy: none
+
+		annotation 'Business Description' = Month - this is 4 week or 5 week month ie 28 or 35 days long.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = mkt_month_period_name
+
+	column 'Month (Real)'
+		dataType: string
+		displayFolder: 10 Real Month Calendar
+		summarizeBy: none
+
+		annotation 'Business Description' = Month (starts first of month) - Note there are no weeks in this calendar
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = real_month_period_name
+
+	column 'Month Abbr (445)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 20 Weekly 445 Calendar\10 Weekly 445 Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Month Abbreviation according to your customer convention
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = w445_month_num
+
+	column 'Month Abbr (Cust)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 30 Customer Calendar\10 Customer Calendar Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Month Abbreviation according to your customer convention
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = cust_month_num
+
+	column 'Month Abbr (Mkt)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 30 Market Calendar\10 Market Calendar Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Month Abbreviation according to your Market convention
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = mkt_month_num
+
+	column 'Month Abbr (Real)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 10 Real Month Calendar\10 Real Month Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Month Abbreviation according to your customer convention
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = real_month_num
+
+	column 'Month End Date (445)'
+		dataType: dateTime
+		displayFolder: 20 Weekly 445 Calendar\10 Weekly 445 Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Month End Date
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = w445_month_end_date
+
+	column 'Month End Date (Cust)'
+		dataType: dateTime
+		displayFolder: 30 Customer Calendar\10 Customer Calendar Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Month End Date
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = cust_month_end_date
+
+	column 'Month End Date (Mkt)'
+		dataType: dateTime
+		displayFolder: 40 Market Calendar\10 Market Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Month End Date
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = mkt_month_end_date
+
+	column 'Month End Date (Real)'
+		dataType: dateTime
+		displayFolder: 10 Real Month Calendar\10 Real Month Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Month End Date
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = real_month_end_date
+
+	column 'Month Name (445)'
+		dataType: string
+		displayFolder: 20 Weekly 445 Calendar\10 Weekly 445 Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Month Name
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = w445_month_desc
+
+	column 'Month Name (Cust)'
+		dataType: string
+		displayFolder: 30 Customer Calendar\10 Customer Calendar Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Month Name
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = cust_month_desc
+
+	column 'Month Name (Mkt)'
+		dataType: string
+		displayFolder: 40 Market Calendar\10 Market Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Month Name
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = mkt_month_desc
+
+	column 'Month Name (Real)'
+		dataType: string
+		displayFolder: 10 Real Month Calendar\10 Real Month Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Month Name
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = real_month_desc
+
+	column 'Month of Quarter (445)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 20 Weekly 445 Calendar\10 Weekly 445 Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Month of Quarter e.g Feb = 2 in the JFM quarter
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = cast(substring(w445_month_period_name,6,2) as int) % 3 + case when cast(substring(w445_month_period_name,6,2) as int) % 3 =0 then 3 else 0 end
+
+	column 'Month of Quarter (Cust)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 30 Customer Calendar\10 Customer Calendar Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Month of Quarter depending on how your customer creates quarters
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = cast(right(cust_month_period_name,2) as int) % 3 + case when cast(right(cust_month_period_name,2) as int) % 3 =0 then 3 else 0 end
+
+	column 'Month of Quarter (Mkt)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 40 Market Calendar\10 Market Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Month of Quarter e.g Feb = 2 in the JFM quarter
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = cast(right(mkt_month_period_name,2) as int) % 3 + case when cast(right(mkt_month_period_name,2) as int) % 3 =0 then 3 else 0 end
+
+	column 'Month of Quarter (Real)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 10 Real Month Calendar\10 Real Month Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Month of Quarter e.g Feb = 2 in the JFM quarter
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = cast(substring(real_month_period_name,6,2) as int) % 3 + case when cast(substring(real_month_period_name,6,2) as int) % 3 =0 then 3 else 0 end
+
+	column 'Month of Year (445)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 20 Weekly 445 Calendar\10 Weekly 445 Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Month of Year e.g. 1 = Jan (in 445 months, it could be different for customer calendars)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = cast(substring(w445_month_period_name,6,2) as int)
+
+	column 'Month of Year (Cust)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 30 Customer Calendar\10 Customer Calendar Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Month of Year e.g. 1 = the first month of the year for your customer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = cast(right(cust_month_period_name,2) as int)
+
+	column 'Month of Year (Mkt)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 40 Market Calendar\10 Market Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Month of Year e.g. 1 = Jan (in 445 months, it could be different for customer calendars)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = cast(right(mkt_month_period_name,2) as int)
+
+	column 'Month of Year (Real)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 10 Real Month Calendar\10 Real Month Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Month of Year e.g. 1 = Jan (in real months, it could be different for customer calendars)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = cast(substring(real_month_period_name,6,2) as int)
+
+	column 'Month Order (445)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 20 Weekly 445 Calendar
+		summarizeBy: none
+
+		annotation 'Business Description' = Current Month is Order = 0, Last Month Order = 1, 2 months ago Order = 2, Next Month Order = -1
+
+		annotation sourceColumnDbr = w445_month_order
+
+	column 'Month Order (Cust)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 30 Customer Calendar
+		summarizeBy: none
+
+		annotation 'Business Description' = Current Month is Order = 0, Last Month Order = 1, 2 months ago Order = 2, Next Month Order = -1
+
+		annotation sourceColumnDbr = cust_month_order
+
+	column 'Month Order (Mkt)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 40 Market Calendar
+		summarizeBy: none
+
+		annotation 'Business Description' = Current Month is Order = 0, Last Month Order = 1, 2 months ago Order = 2, Next Month Order = -1
+
+		annotation sourceColumnDbr = mkt_month_order
+
+	column 'Month Order (Real)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 10 Real Month Calendar
+		summarizeBy: none
+
+		annotation 'Business Description' = Current Month is Order = 0, Last Month Order = 1, 2 months ago Order = 2, Next Month Order = -1
+
+		annotation sourceColumnDbr = real_month_order
+
+	column 'Month Start Date (445)'
+		dataType: dateTime
+		displayFolder: 20 Weekly 445 Calendar\10 Weekly 445 Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Month Start Date
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = w445_month_start_date
+
+	column 'Month Start Date (Cust)'
+		dataType: dateTime
+		displayFolder: 30 Customer Calendar\10 Customer Calendar Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Month Start Date
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = cust_month_start_date
+
+	column 'Month Start Date (Mkt)'
+		dataType: dateTime
+		displayFolder: 40 Market Calendar\10 Market Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Month Start Date
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = mkt_month_start_date
+
+	column 'Month Start Date (Real)'
+		dataType: dateTime
+		displayFolder: 10 Real Month Calendar\10 Real Month Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Month Start Date
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = real_month_start_date
+
+	column 'NIQ-Period Description'
+		dataType: string
+		displayFolder: 30 Customer Calendar
+		summarizeBy: none
+
+		annotation 'Business Description' = Day
+
+		annotation sourceColumnDbr = day_period_name
+
+	column 'PG Month (445)'
+		dataType: string
+		displayFolder: 20 Weekly 445 Calendar\10 Weekly 445 Details
+		summarizeBy: none
+
+		annotation 'Business Description' = PG Month
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = w445_fiscal_month_period_name
+
+	column 'PG Month (Cust)'
+		dataType: string
+		displayFolder: 30 Customer Calendar\10 Customer Calendar Details
+		summarizeBy: none
+
+		annotation 'Business Description' = PG Quarter
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = cust_fiscal_month_period_name
+
+	column 'PG Month (Mkt)'
+		dataType: string
+		displayFolder: 40 Market Calendar\10 Market Details
+		summarizeBy: none
+
+		annotation 'Business Description' = PG Month
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = mkt_fiscal_month_period_name
+
+	column 'PG Month (Real)'
+		dataType: string
+		displayFolder: 10 Real Month Calendar\10 Real Month Details
+		summarizeBy: none
+
+		annotation 'Business Description' = PG Month
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = real_fiscal_month_period_name
+
+	column 'PG Quarter (445)'
+		dataType: string
+		displayFolder: 20 Weekly 445 Calendar\10 Weekly 445 Details
+		summarizeBy: none
+
+		annotation 'Business Description' = PG Quarter
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = w445_fiscal_quarter_period_name
+
+	column 'PG Quarter (Cust)'
+		dataType: string
+		displayFolder: 30 Customer Calendar\10 Customer Calendar Details
+		summarizeBy: none
+
+		annotation 'Business Description' = PG Month
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = cust_fiscal_quarter_period_name
+
+	column 'PG Quarter (Mkt)'
+		dataType: string
+		displayFolder: 40 Market Calendar\10 Market Details
+		summarizeBy: none
+
+		annotation 'Business Description' = PG Quarter
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = mkt_fiscal_quarter_period_name
+
+	column 'PG Quarter (Real)'
+		dataType: string
+		displayFolder: 10 Real Month Calendar\10 Real Month Details
+		summarizeBy: none
+
+		annotation 'Business Description' = PG Quarter
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = real_fiscal_quarter_period_name
+
+	column 'PG Week (445)'
+		dataType: string
+		displayFolder: 20 Weekly 445 Calendar\10 Weekly 445 Details
+		summarizeBy: none
+
+		annotation 'Business Description' = PG Week
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = w445_fiscal_week_period_name
+
+	column 'PG Week (Cust)'
+		dataType: string
+		displayFolder: 30 Customer Calendar\10 Customer Calendar Details
+		summarizeBy: none
+
+		annotation 'Business Description' = PG Week
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = cust_fiscal_week_period_name
+
+	column 'PG Week (Mkt)'
+		dataType: string
+		displayFolder: 40 Market Calendar\10 Market Details
+		summarizeBy: none
+
+		annotation 'Business Description' = PG Week
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = mkt_fiscal_week_period_name
+
+	column 'PG Year (445)'
+		dataType: string
+		displayFolder: 20 Weekly 445 Calendar\10 Weekly 445 Details
+		summarizeBy: none
+
+		annotation 'Business Description' = PG Year (starts week containing V1 4)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = w445_fiscal_year_period_name
+
+	column 'PG Year (Cust)'
+		dataType: string
+		displayFolder: 30 Customer Calendar\10 Customer Calendar Details
+		summarizeBy: none
+
+		annotation 'Business Description' = PG Year (starts week containing V1 4)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = cust_fiscal_year_period_name
+
+	column 'PG Year (Mkt)'
+		dataType: string
+		displayFolder: 40 Market Calendar\10 Market Details
+		summarizeBy: none
+
+		annotation 'Business Description' = PG Year (starts week containing V1 4)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = mkt_fiscal_year_period_name
+
+	column 'PG Year (Real)'
+		dataType: string
+		displayFolder: 10 Real Month Calendar\10 Real Month Details
+		summarizeBy: none
+
+		annotation 'Business Description' = PG Year (starts week containing V1 4)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = real_fiscal_year_period_name
+
+	column 'PG Year Order Name (445)'
+		dataType: string
+		displayFolder: 20 Weekly 445 Calendar\10 Weekly 445 Details
+		summarizeBy: none
+
+		annotation sourceColumnDbr = w445_fiscal_year_order_name
+
+	column 'PG Year Order Name (Cust)'
+		dataType: string
+		displayFolder: 30 Customer Calendar\10 Customer Calendar Details
+		summarizeBy: none
+
+		annotation sourceColumnDbr = cust_fiscal_year_order_name
+
+	column 'PG Year Order Name (Mkt)'
+		dataType: string
+		displayFolder: 40 Market Calendar\10 Market Details
+		summarizeBy: none
+
+		annotation sourceColumnDbr = mkt_fiscal_year_order_name
+
+	column 'PG Year Order Name (Real)'
+		dataType: string
+		displayFolder: 10 Real Month Calendar\10 Real Month Details
+		summarizeBy: none
+
+		annotation sourceColumnDbr = real_fiscal_year_order_name
+
+	column 'Quarter (445)'
+		dataType: string
+		displayFolder: 20 Weekly 445 Calendar
+		summarizeBy: none
+
+		annotation 'Business Description' = Quarter
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = w445_quarter_period_name
+
+	column 'Quarter (Cust)'
+		dataType: string
+		displayFolder: 30 Customer Calendar
+		summarizeBy: none
+
+		annotation 'Business Description' = Quarter
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = cust_quarter_period_name
+
+	column 'Quarter (Mkt)'
+		dataType: string
+		displayFolder: 40 Market Calendar
+		summarizeBy: none
+
+		annotation 'Business Description' = Quarter
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = mkt_quarter_period_name
+
+	column 'Quarter (Real)'
+		dataType: string
+		displayFolder: 10 Real Month Calendar
+		summarizeBy: none
+
+		annotation 'Business Description' = Quarter
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = real_quarter_period_name
+
+	column 'Quarter Abbr (445)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 20 Weekly 445 Calendar\10 Weekly 445 Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Quarter Abbreviation according to your customer convention
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = w445_quarter_num
+
+	column 'Quarter Abbr (Cust)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 30 Customer Calendar\10 Customer Calendar Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Quarter Abbreviation according to your customer convention
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = cust_quarter_num
+
+	column 'Quarter Abbr (Mkt)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 30 Market Calendar\10 Market Calendar Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Quarter Abbreviation according to your Market convention
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = mkt_quarter_num
+
+	column 'Quarter Abbr (Real)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 10 Real Month Calendar\10 Real Month Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Quarter Abbreviation according to your customer convention
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = real_quarter_num
+
+	column 'Quarter End Date (445)'
+		dataType: dateTime
+		displayFolder: 20 Weekly 445 Calendar\10 Weekly 445 Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Quarter End Date
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = w445_quarter_end_date
+
+	column 'Quarter End Date (Cust)'
+		dataType: dateTime
+		displayFolder: 30 Customer Calendar\10 Customer Calendar Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Quarter End Date
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = cust_quarter_end_date
+
+	column 'Quarter End Date (Mkt)'
+		dataType: dateTime
+		displayFolder: 40 Market Calendar\10 Market Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Quarter End Date
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = mkt_quarter_end_date
+
+	column 'Quarter End Date (Real)'
+		dataType: dateTime
+		displayFolder: 10 Real Month Calendar\10 Real Month Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Quarter End Date
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = real_quarter_end_date
+
+	column 'Quarter Start Date (445)'
+		dataType: dateTime
+		displayFolder: 20 Weekly 445 Calendar\10 Weekly 445 Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Quarter Start Date
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = w445_quarter_start_date
+
+	column 'Quarter Start Date (Cust)'
+		dataType: dateTime
+		displayFolder: 30 Customer Calendar\10 Customer Calendar Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Quarter Start Date
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = cust_quarter_start_date
+
+	column 'Quarter Start Date (Mkt)'
+		dataType: dateTime
+		displayFolder: 40 Market Calendar\10 Market Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Quarter Start Date
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = mkt_quarter_start_date
+
+	column 'Quarter Start Date (Real)'
+		dataType: dateTime
+		displayFolder: 10 Real Month Calendar\10 Real Month Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Quarter Start Date
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = real_quarter_start_date
+
+	column 'Source System ID (Time)'
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+
+		annotation 'Business Description' = Customer Unique ID - used for access control. Sssigned to each during implementation. It is unique identification number of retailer and cannot be changed without complete re-implementation.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = SRCE_SYS_ID
+
+	column 'Store Inv Day Order (445)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 20 Weekly 445 Calendar\10 Weekly 445 Details
+		summarizeBy: none
+
+		annotation sourceColumnDbr = day_order_inv_store
+
+	column 'Store Inv Day Order (Cust)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 30 Customer Calendar\10 Customer Calendar Details
+		summarizeBy: none
+
+		annotation sourceColumnDbr = day_order_inv_store
+
+	column 'Store Inv Day Order (Mkt)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 40 Market Calendar\10 Market Details
+		summarizeBy: none
+
+		annotation sourceColumnDbr = day_order_inv_store
+
+	column 'Store Inv Day Order (Real)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 10 Real Month Calendar\10 Real Month Details
+		summarizeBy: none
+
+		annotation sourceColumnDbr = day_order_inv_store
+
+	column 'Store Inv Week Order (445)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 20 Weekly 445 Calendar\10 Weekly 445 Details
+		summarizeBy: none
+
+		annotation sourceColumnDbr = w445_week_order_inv_store
+
+	column 'Store Inv Week Order (Cust)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 30 Customer Calendar\10 Customer Calendar Details
+		summarizeBy: none
+
+		annotation sourceColumnDbr = cust_week_order_inv_store
+
+	column 'Store Inv Week Order (Mkt)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 40 Market Calendar\10 Market Details
+		summarizeBy: none
+
+		annotation sourceColumnDbr = mkt_week_order_inv_store
+
+	column 'Week (445)'
+		dataType: string
+		displayFolder: 20 Weekly 445 Calendar
+		summarizeBy: none
+
+		annotation 'Business Description' = Week
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = w445_week_period_name
+
+	column 'Week (Cust)'
+		dataType: string
+		displayFolder: 30 Customer Calendar
+		summarizeBy: none
+
+		annotation 'Business Description' = Week
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = cust_week_name_cdl
+
+	column 'Week (Mkt)'
+		dataType: string
+		displayFolder: 40 Market Calendar
+		summarizeBy: none
+
+		annotation 'Business Description' = Week
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = mkt_week_name_cdl
+
+	column 'Week Abbr (445)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 20 Weekly 445 Calendar\10 Weekly 445 Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Week Abbreviation according to your customer convention
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = w445_week_num
+
+	column 'Week Abbr (Cust)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 30 Customer Calendar\10 Customer Calendar Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Week Abbreviation according to your customer convention
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = cust_week_num
+
+	column 'Week Abbr (Mkt)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 30 Market Calendar\10 Market Calendar Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Week Abbreviation according to your Market convention
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = mkt_week_num
+
+	column 'Week End Date (445)'
+		dataType: dateTime
+		displayFolder: 20 Weekly 445 Calendar\10 Weekly 445 Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Week End Date
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = w445_week_end_date
+
+	column 'Week End Date (Cust)'
+		dataType: dateTime
+		displayFolder: 30 Customer Calendar\10 Customer Calendar Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Week End Date
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = cust_week_end_date
+
+	column 'Week End Date (Mkt)'
+		dataType: dateTime
+		displayFolder: 40 Market Calendar\10 Market Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Week End Date
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = mkt_week_end_date
+
+	column 'Week ending Fri (445)'
+		dataType: string
+		displayFolder: 20 Weekly 445 Calendar\10 Weekly 445 Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Week ending Fri - for use with daily data only
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = concat('w_', date_format(next_day(date_sub(day_date, 1), 'Fri'), 'yyyyMMdd'))
+
+	column 'Week ending Mon (445)'
+		dataType: string
+		displayFolder: 20 Weekly 445 Calendar\10 Weekly 445 Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Week ending Mon - for use with daily data only
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = concat('w_', date_format(next_day(date_sub(day_date, 1), 'Mon'), 'yyyyMMdd'))
+
+	column 'Week ending Sat (445)'
+		dataType: string
+		displayFolder: 20 Weekly 445 Calendar\10 Weekly 445 Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Week ending Sat - for use with daily data only
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = concat('w_', date_format(next_day(date_sub(day_date, 1), 'Sat'), 'yyyyMMdd'))
+
+	column 'Week ending Sun (445)'
+		dataType: string
+		displayFolder: 20 Weekly 445 Calendar\10 Weekly 445 Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Week ending Sun - (used in Standard ISO week) for use with daily data only
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = concat('w_', date_format(next_day(date_sub(day_date, 1), 'Sun'), 'yyyyMMdd'))
+
+	column 'Week ending Thu (445)'
+		dataType: string
+		displayFolder: 20 Weekly 445 Calendar\10 Weekly 445 Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Week ending Thu - for use with daily data only
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = concat('w_', date_format(next_day(date_sub(day_date, 1), 'Thu'), 'yyyyMMdd'))
+
+	column 'Week ending Tue (445)'
+		dataType: string
+		displayFolder: 20 Weekly 445 Calendar\10 Weekly 445 Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Week ending Tue - for use with daily data only
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = concat('w_', date_format(next_day(date_sub(day_date, 1), 'Tue'), 'yyyyMMdd'))
+
+	column 'Week ending Wed (445)'
+		dataType: string
+		displayFolder: 20 Weekly 445 Calendar\10 Weekly 445 Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Week ending Wed - for use with daily data only
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = concat('w_', date_format(next_day(date_sub(day_date, 1), 'Wed'), 'yyyyMMdd'))
+
+	column 'Week of Month (445)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 20 Weekly 445 Calendar\10 Weekly 445 Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Day of Month - day number from 1 to 31
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = (datediff(day,w445_month_start_date, w445_week_end_date)+1)/7
+
+	column 'Week of Month (Cust)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 30 Customer Calendar\10 Customer Calendar Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Day of Month - day number from 1 to 31
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = (datediff(day,cust_month_start_date, cust_week_end_date)+1)/7
+
+	column 'Week of Month (Mkt)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 40 Market Calendar\10 Market Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Day of Month - day number from 1 to 31
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = (datediff(day,mkt_month_start_date, mkt_week_end_date)+1)/7
+
+	column 'Week of Quarter (445)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 20 Weekly 445 Calendar\10 Weekly 445 Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Day of Quarter - day number from 1 to 91
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = (datediff(day,w445_quarter_start_date, w445_week_end_date)+1)/7
+
+	column 'Week of Quarter (Cust)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 30 Customer Calendar\10 Customer Calendar Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Day of Quarter - day number from 1 to 91
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = (datediff(day,cust_quarter_start_date, cust_week_end_date)+1)/7
+
+	column 'Week of Quarter (Mkt)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 40 Market Calendar\10 Market Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Day of Quarter - day number from 1 to 91
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = (datediff(day,mkt_quarter_start_date, mkt_week_end_date)+1)/7
+
+	column 'Week of Year (445)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 20 Weekly 445 Calendar\10 Weekly 445 Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Day of Year - day number 1 to 365 (or more in leap years)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = cast(substring(w445_week_period_name,6,2) as int)
+
+	column 'Week of Year (Cust)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 30 Customer Calendar\10 Customer Calendar Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Day of Year - day number 1 to 365 (or more in leap years)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation comments = 205246, 211177
+
+		annotation sourceColumnDbr = right(cast(cust_week_num as int), 2)
+
+	column 'Week of Year (Mkt)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 40 Market Calendar\10 Market Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Day of Year - day number 1 to 365 (or more in leap years)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation comments = 205246, 211177
+
+		annotation sourceColumnDbr = right(cast(mkt_week_num as int),2)
+
+	column 'Week Order (445)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 20 Weekly 445 Calendar
+		summarizeBy: none
+
+		annotation 'Business Description' = Current Week is Order = 0, Last Week Order = 1, 2 Weeks ago Order = 2, Next Week Order = -1
+
+		annotation sourceColumnDbr = w445_week_order
+
+	column 'Week Order (Cust)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 30 Customer Calendar
+		summarizeBy: none
+
+		annotation 'Business Description' = Current Week is Order = 0, Last Week Order = 1, 2 Weeks ago Order = 2, Next Week Order = -1
+
+		annotation sourceColumnDbr = cust_week_order
+
+	column 'Week Order (Mkt)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 40 Market Calendar
+		summarizeBy: none
+
+		annotation 'Business Description' = Current Week is Order = 0, Last Week Order = 1, 2 Weeks ago Order = 2, Next Week Order = -1
+
+		annotation sourceColumnDbr = mkt_week_order
+
+	column 'Week Start Date (445)'
+		dataType: dateTime
+		displayFolder: 20 Weekly 445 Calendar\10 Weekly 445 Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Week Start Date
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = w445_week_start_date
+
+	column 'Week Start Date (Cust)'
+		dataType: dateTime
+		displayFolder: 30 Customer Calendar\10 Customer Calendar Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Week Start Date
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = cust_week_start_date
+
+	column 'Week Start Date (Mkt)'
+		dataType: dateTime
+		displayFolder: 40 Market Calendar\10 Market Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Week Start Date
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = mkt_week_start_date
+
+	column 'Weekday Long Name (445)'
+		dataType: string
+		displayFolder: 20 Weekly 445 Calendar\10 Weekly 445 Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Weekday Long Name e.g. Tuesday
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = date_format(day_date,'EEEE')
+
+	column 'Weekday Long Name (Cust)'
+		dataType: string
+		displayFolder: 30 Customer Calendar\10 Customer Calendar Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Weekday Long Name e.g. Tuesday
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = date_format(day_date,'EEEE')
+
+	column 'Weekday Long Name (Mkt)'
+		dataType: string
+		displayFolder: 40 Market Calendar\10 Market Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Weekday Long Name e.g. Tuesday
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = date_format(day_date,'EEEE')
+
+	column 'Weekday Long Name (Real)'
+		dataType: string
+		displayFolder: 10 Real Month Calendar\10 Real Month Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Weekday Long Name e.g. Tuesday
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = date_format(day_date,'EEEE')
+
+	column 'Weekday Name (445)'
+		dataType: string
+		displayFolder: 20 Weekly 445 Calendar\10 Weekly 445 Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Weekday Name e.g Tue
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = date_format(day_date,'E')
+
+	column 'Weekday Name (Cust)'
+		dataType: string
+		displayFolder: 30 Customer Calendar\10 Customer Calendar Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Weekday Name e.g Tue
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = date_format(day_date,'E')
+
+	column 'Weekday Name (Mkt)'
+		dataType: string
+		displayFolder: 40 Market Calendar\10 Market Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Weekday Name e.g Tue
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = date_format(day_date,'E')
+
+	column 'Weekday Name (Real)'
+		dataType: string
+		displayFolder: 10 Real Month Calendar\10 Real Month Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Weekday Name e.g Tue
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = date_format(day_date,'E')
+
+	column 'Whse Inv Day Order (445)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 20 Weekly 445 Calendar\10 Weekly 445 Details
+		summarizeBy: none
+
+		annotation sourceColumnDbr = day_order_inv_wh
+
+	column 'Whse Inv Day Order (Cust)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 30 Customer Calendar\10 Customer Calendar Details
+		summarizeBy: none
+
+		annotation sourceColumnDbr = day_order_inv_wh
+
+	column 'Whse Inv Day Order (Mkt)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 40 Market Calendar\10 Market Details
+		summarizeBy: none
+
+		annotation sourceColumnDbr = day_order_inv_wh
+
+	column 'Whse Inv Day Order (Real)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 10 Real Month Calendar\10 Real Month Details
+		summarizeBy: none
+
+		annotation sourceColumnDbr = day_order_inv_wh
+
+	column 'Whse Inv Week Order (445)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 20 Weekly 445 Calendar\10 Weekly 445 Details
+		summarizeBy: none
+
+		annotation sourceColumnDbr = w445_week_order_inv_wh
+
+	column 'Whse Inv Week Order (Cust)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 30 Customer Calendar\10 Customer Calendar Details
+		summarizeBy: none
+
+		annotation sourceColumnDbr = cust_week_order_inv_wh
+
+	column 'Whse Inv Week Order (Mkt)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 40 Market Calendar\10 Market Details
+		summarizeBy: none
+
+		annotation sourceColumnDbr = mkt_week_order_inv_wh
+
+	column 'Year (445)'
+		dataType: string
+		displayFolder: 20 Weekly 445 Calendar
+		summarizeBy: none
+
+		annotation 'Business Description' = Year (Starts week containing Jan 4)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = w445_year_period_name
+
+	column 'Year (Cust)'
+		dataType: string
+		displayFolder: 30 Customer Calendar
+		summarizeBy: none
+
+		annotation 'Business Description' = Year (Starts according to Retailer's year as requested by Sales Team)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = cust_year_period_name
+
+	column 'Year (Mkt)'
+		dataType: string
+		displayFolder: 40 Market Calendar
+		summarizeBy: none
+
+		annotation 'Business Description' = Year (Starts week containing Jan 4)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = mkt_year_period_name
+
+	column 'Year (Real)'
+		dataType: string
+		displayFolder: 10 Real Month Calendar
+		summarizeBy: none
+
+		annotation 'Business Description' = Year (starts Jan 1)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = real_year_period_name
+
+	column 'Year Abbr (445)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 20 Weekly 445 Calendar\10 Weekly 445 Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Year Abbreviation according to your customer convention
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = w445_year_num
+
+	column 'Year Abbr (Cust)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 30 Customer Calendar\10 Customer Calendar Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Year Abbreviation according to your customer convention
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = cust_year_num
+
+	column 'Year Abbr (Mkt)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 30 Market Calendar\10 Market Calendar Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Year Abbreviation according to your Market convention
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = mkt_year_num
+
+	column 'Year Abbr (Real)'
+		dataType: int64
+		formatString: 0
+		displayFolder: 10 Real Month Calendar\10 Real Month Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Year Abbreviation according to your customer convention
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = real_year_num
+
+	column 'Year End Date (445)'
+		dataType: dateTime
+		displayFolder: 20 Weekly 445 Calendar\10 Weekly 445 Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Year End Date
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = w445_year_end_date
+
+	column 'Year End Date (Cust)'
+		dataType: dateTime
+		displayFolder: 30 Customer Calendar\10 Customer Calendar Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Year End Date
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = cust_year_end_date
+
+	column 'Year End Date (Mkt)'
+		dataType: dateTime
+		displayFolder: 40 Market Calendar\10 Market Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Year End Date
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = mkt_year_end_date
+
+	column 'Year End Date (Real)'
+		dataType: dateTime
+		displayFolder: 10 Real Month Calendar\10 Real Month Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Year End Date
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = real_year_end_date
+
+	column 'Year Order Name (445)'
+		dataType: string
+		formatString: 0
+		displayFolder: 20 Weekly 445 Calendar
+		summarizeBy: none
+
+		annotation sourceColumnDbr = w445_year_order_name
+
+	column 'Year Order Name (Cust)'
+		dataType: string
+		formatString: 0
+		displayFolder: 30 Customer Calendar
+		summarizeBy: none
+
+		annotation sourceColumnDbr = cust_year_order_name
+
+	column 'Year Order Name (Mkt)'
+		dataType: string
+		formatString: 0
+		displayFolder: 40 Market Calendar
+		summarizeBy: none
+
+		annotation sourceColumnDbr = mkt_year_order_name
+
+	column 'Year Order Name (Real)'
+		dataType: string
+		formatString: 0
+		displayFolder: 10 Real Month Calendar
+		summarizeBy: none
+
+		annotation sourceColumnDbr = real_year_order_name
+
+	column 'Year Start Date (445)'
+		dataType: dateTime
+		displayFolder: 20 Weekly 445 Calendar\10 Weekly 445 Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Year Start Date
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = w445_year_start_date
+
+	column 'Year Start Date (Cust)'
+		dataType: dateTime
+		displayFolder: 30 Customer Calendar\10 Customer Calendar Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Year Start Date
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = cust_year_start_date
+
+	column 'Year Start Date (Mkt)'
+		dataType: dateTime
+		displayFolder: 40 Market Calendar\10 Market Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Year Start Date
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = mkt_year_start_date
+
+	column 'Year Start Date (Real)'
+		dataType: dateTime
+		displayFolder: 10 Real Month Calendar\10 Real Month Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Year Start Date
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = real_year_start_date
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V20_Time
+
+	annotation fromClause = fmnaweekly.fm_time_dim_vw where granularity='W'
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = fmnaweekly
+

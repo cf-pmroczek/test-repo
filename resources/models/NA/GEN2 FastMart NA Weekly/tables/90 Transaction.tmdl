@@ -1,0 +1,19 @@
+﻿table '90 Transaction'
+
+	column Transaction
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = Transaction
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V90_Transaction
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = fmnaweekly
+

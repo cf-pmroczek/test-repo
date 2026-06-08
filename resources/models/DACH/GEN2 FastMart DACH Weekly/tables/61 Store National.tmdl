@@ -1,0 +1,383 @@
+﻿table '61 Store National'
+
+	column Channel
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = This is used differrently by markets to group stores together according to how the retailers or P&G divide up the market in the country. For "multi customers in one SSID" this may be the Customer Name or a combination of the Channel and customer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = channel_name
+
+	column 'Channel Total'
+		dataType: string
+		displayFolder: 40 Custom Store Attributes
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = customer_site_attribute_01_text
+
+	column City
+		dataType: string
+		displayFolder: 10 Address
+		summarizeBy: none
+
+		annotation 'Business Description' = Address - The customers Town name, although can replace this with a P&G market structure if desired by the whole market. If skipped populate this with the sub-Region name
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = site_city_name
+
+	column County
+		dataType: string
+		displayFolder: 10 Address
+		summarizeBy: none
+
+		annotation 'Business Description' = Address - County. Used for Kroger, maybe other customers
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = site_county_name
+
+	column 'Customer Banner Name'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = The Name on the Store. This may differ from the Customer Name in the Customer Section where a Customer has multiple Banners in the same market. Customers not using this may use Channel to differentiate.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = site_banner_name
+
+	column 'Customer Name'
+		dataType: string
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumnDbr = cust_name
+
+	column 'Customer Region Top 6'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = The customers region structure name (whatever it is called e.g. Division), although you can replace this with a P&G market structure if desired by the whole market.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = cust_site_level_1_name
+
+	column 'Customer Sub Region 1'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = The customers sub-region structure name, although you can replace this with a P&G market structure if desired by the whole market.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = cust_site_level_6_name
+
+	column 'Customer Sub Region 5'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = The customers sub-region structure name, although you can replace this with a P&G market structure if desired by the whole market.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = cust_site_level_2_name
+
+	column data_provider_key
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumnDbr = data_provider_key
+
+	column 'Global Location Number'
+		dataType: string
+		displayFolder: 30 Store Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = GS1 "barcode" for a location, a 14 digit international number for a location. Not often populated but this does allow cross data type work to be done with say "Ship To" points in Shipments
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = gln_number
+
+	column 'ISO Country Code'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = iso_country_alpha_code
+
+	column 'ISO Country Number'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = 3 Number ISO code for the country e.g USA = 840
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = iso_country_numeric_code
+
+	column 'ISO Currency Code'
+		dataType: string
+		displayFolder: 30 Store Status and Stats
+		summarizeBy: none
+
+		annotation sourceColumnDbr = iso_currency_alpha_code
+
+	column 'ISO USD Exchange Rate'
+		dataType: double
+		formatString: #,##0.000000
+		displayFolder: 30 Store Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = ISO Country Exchange Rate from RDS (GEDB) in the form of Dollars per local currency to 6 decimal places.  e.g. UK (GBP) is 1.223456 US (USD) . This changes once a year at Firm time and the new value is used across all history.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = exchange_rate
+
+	column 'MasterMinder Create Date'
+		dataType: dateTime
+		displayFolder: 30 Store Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = Date store created in ADW
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = create_date
+
+	column 'MasterMinder Last Updated Date'
+		dataType: dateTime
+		displayFolder: 30 Store Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = Date store last updated in ADW
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = site_updated_date
+
+	column 'MasterMinder Store ID'
+		dataType: string
+		formatString: 0
+		displayFolder: 30 Store Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = The Global Store ID used by the system for a product to link it to the measures. It is not hidden here because there must be one lace to get it as this is the only unique code for stores when looking across a market or Globally.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = site_id
+
+	column 'PG Sales Rep 0 (Sales Manager)'
+		dataType: string
+		displayFolder: 20 Field Sales
+		summarizeBy: none
+
+		annotation 'Business Description' = High Level Field Sales - Used for distribution and searching for "my stores" in the Field Sales Teams
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = pg_sales_representative_0
+
+	column 'PG Sales Rep 1 (District Sales Rep)'
+		dataType: string
+		displayFolder: 20 Field Sales
+		summarizeBy: none
+
+		annotation 'Business Description' = Medium Level Field Sales - Used for distribution and searching for "my stores" in the Field Sales Teams
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = pg_sales_representative_1
+
+	column 'PG Sales Rep 2 (Field Sales Rep)'
+		dataType: string
+		displayFolder: 20 Field Sales
+		summarizeBy: none
+
+		annotation 'Business Description' = Low Level Field Sales - Used for distribution and searching for "my stores" in the Filed Sales Teams
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = pg_sales_representative_2
+
+	column 'PG Std Area'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = geo_lvl_3_name
+
+	column 'PG Std Country Group'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = geo_lvl_4_name
+
+	column 'PG Std Country Name'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = geo_lvl_6_name
+
+	column 'PG Std Region'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = geo_lvl_2_name
+
+	column 'PG Std Reporting Group'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = geo_lvl_5_name
+
+	column secure_group_key
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumnDbr = secure_group_key_part
+
+	column 'Source System ID'
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumnDbr = srce_sys_id
+
+	column State
+		dataType: string
+		displayFolder: 10 Address
+		summarizeBy: none
+
+		annotation 'Business Description' = Address - State or County or Department of the store as it appears in the store's address
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = site_state_name
+
+	column 'Store Active Status'
+		dataType: string
+		displayFolder: 30 Store Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = Status of Store usually directly from the customer's files e.g. Active or Inactive, New or Current or Old, but other combinations can be used and set by P&G for the country
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = site_active_status_code
+
+	column 'Store Name'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = INTERNAL & EXTERNAL STANDARD STORE NAME - the convention is to use the Retailers name for the store always. Any concatenation with the Store No, Banner, Customer name is to be avoided unless this is a legacy "multi cube setup" in SER. No new customers should be set up this way. One SSID per customer country combination is the expectation.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = site_name
+
+	column 'Store Number'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = The retailers own ID for the store left padded with zeros to the retailers data type length e.g. 0213, 3457
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = site_num
+
+	column 'Store Open Date'
+		dataType: dateTime
+		displayFolder: 30 Store Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = Store Open Date. In the absense of a "Store Active Status" this together with Store Close date can show store status.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = open_date
+
+	column 'Store Size Area Meters'
+		dataType: decimal
+		formatString: #,##0.0
+		displayFolder: 30 Store Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = The area of the store in square meters . Preferably the total selling floor space including foyer and cash registers, but in some retailers this may exclude non-selling space e.g. retaurant, toilets or even cash registers. It sometimes also includes carparking space which can be misleading. This should ideally be a number only to allow maths i.e. work out sales per square meter, but including a unit of measure is permitted if the retailer delivers the data in that format
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = size_area_in_square_meter
+
+	column 'Store Size class'
+		dataType: string
+		displayFolder: 30 Store Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = a Grouping of Store Sizes, usefull to look at similarsized stores together.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = size_class
+
+	column 'Store Type'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = Used to describe the physical size or format of the store e.g. Superstore, Hypermakret, High Street, Neighbourbood store.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = site_type_name
+
+	column store_key
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumnDbr = site_key
+
+	column Street
+		dataType: string
+		displayFolder: 10 Address
+		summarizeBy: none
+
+		annotation 'Business Description' = Address - Street Nameof the store as it appears in the store's address
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = site_street_address
+
+	column 'Zip Code'
+		dataType: string
+		displayFolder: 10 Address
+		summarizeBy: none
+
+		annotation 'Business Description' = Address - Zip Code or Post Code of the store as it appears in the store's address. This should be the Public address rather than the delivery address if that is different.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = site_post_code
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V61_Store_National
+
+	annotation fromClause = dachweekly.W_store_dim_vw store_dim_vw where srce_sys_id='3893'
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = dachweekly
+

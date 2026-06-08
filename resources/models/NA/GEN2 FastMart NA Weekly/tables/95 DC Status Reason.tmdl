@@ -1,0 +1,24 @@
+﻿table '95 DC Status Reason'
+
+	column 'DC Status Reason'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumn = DC_Status_Reason
+
+	column 'DC Status Reason Code'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumn = DC_Status_Reason_Code
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V95_DC_Status_Reason
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = fmnaweekly
+

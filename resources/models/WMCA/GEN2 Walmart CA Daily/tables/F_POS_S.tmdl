@@ -1,0 +1,1134 @@
+﻿table F_POS_S
+	isHidden
+
+	column Basket_Cost
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Basket Cost
+
+		annotation sourceColumn = Basket_Cost
+
+	column Basket_Occurrences
+		dataType: decimal
+		isHidden
+		formatString: #,##0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Basket Occurrences
+
+		annotation sourceColumn = Basket_Occurrences
+
+	column Basket_Profit
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Basket Profit
+
+		annotation sourceColumn = Basket_Profit
+
+	column Basket_Unit_Sales
+		dataType: decimal
+		isHidden
+		formatString: #,##0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Basket Unit Sales
+
+		annotation sourceColumn = Basket_Unit_Sales
+
+	column Basket_Value_Sales
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Basket Value Sales
+
+		annotation sourceColumn = Basket_Value_Sales
+
+	column business_event_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		displayFolder: 000 Dim Keys
+		summarizeBy: none
+
+		annotation sourceColumn = business_event_key
+
+	column Comp_Store_POS_Unit_Sales
+		dataType: decimal
+		isHidden
+		formatString: #,##0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Comp Store POS Unit Sales
+
+		annotation sourceColumn = Comp_Store_POS_Unit_Sales
+
+	column Comp_Store_POS_Value_Sales
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Comp Store POS Value Sales
+
+		annotation sourceColumn = Comp_Store_POS_Value_Sales
+
+	column Cost_Price
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Cost Price
+
+		annotation sourceColumn = Cost_Price
+
+	column Custom_Store_Measure_Real_01
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Custom Store Measure Real 01
+
+		annotation sourceColumn = Custom_Store_Measure_Real_01
+
+	column Custom_Store_Measure_Real_02
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Custom Store Measure Real 02
+
+		annotation sourceColumn = Custom_Store_Measure_Real_02
+
+	column Custom_Store_Measure_Real_03
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Custom Store Measure Real 03
+
+		annotation sourceColumn = Custom_Store_Measure_Real_03
+
+	column Custom_Store_Measure_Real_04
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Custom Store Measure Real 04
+
+		annotation sourceColumn = Custom_Store_Measure_Real_04
+
+	column Custom_Store_Measure_Real_05
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Custom Store Measure Real 05
+
+		annotation sourceColumn = Custom_Store_Measure_Real_05
+
+	column Custom_Store_Measure_Real_06
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Custom Store Measure Real 06
+
+		annotation sourceColumn = Custom_Store_Measure_Real_06
+
+	column Custom_Store_Measure_Real_07
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Custom Store Measure Real 07
+
+		annotation sourceColumn = Custom_Store_Measure_Real_07
+
+	column Custom_Store_Measure_Real_08
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Custom Store Measure Real 08
+
+		annotation sourceColumn = Custom_Store_Measure_Real_08
+
+	column Custom_Store_Measure_Real_09
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Custom Store Measure Real 09
+
+		annotation sourceColumn = Custom_Store_Measure_Real_09
+
+	column Custom_Store_Measure_Real_10
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Custom Store Measure Real 10
+
+		annotation sourceColumn = Custom_Store_Measure_Real_10
+
+	column Custom_Store_Measure_Real_11
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Custom Store Measure Real 11
+
+		annotation sourceColumn = Custom_Store_Measure_Real_11
+
+	column Custom_Store_Measure_Real_12
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Custom Store Measure Real 12
+
+		annotation sourceColumn = Custom_Store_Measure_Real_12
+
+	column Custom_Store_Measure_Real_13
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Custom Store Measure Real 13
+
+		annotation sourceColumn = Custom_Store_Measure_Real_13
+
+	column Custom_Store_Measure_Real_15
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Custom Store Measure Real 15
+
+		annotation sourceColumn = Custom_Store_Measure_Real_15
+
+	column Custom_Store_Measure_Real_16
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Custom Store Measure Real 16
+
+		annotation sourceColumn = Custom_Store_Measure_Real_16
+
+	column Custom_Store_Measure_Real_17
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Custom Store Measure Real 17
+
+		annotation sourceColumn = Custom_Store_Measure_Real_17
+
+	column Custom_Store_Measure_Real_18
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Custom Store Measure Real 18
+
+		annotation sourceColumn = Custom_Store_Measure_Real_18
+
+	column Custom_Store_Measure_Real_19
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Custom Store Measure Real 19
+
+		annotation sourceColumn = Custom_Store_Measure_Real_19
+
+	column Custom_Store_Measure_Real_20
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Custom Store Measure Real 20
+
+		annotation sourceColumn = Custom_Store_Measure_Real_20
+
+	column Custom_Store_Measure_Real_41
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Custom Store Measure Real 41
+
+		annotation sourceColumn = Custom_Store_Measure_Real_41
+
+	column Custom_Store_Measure_Real_42
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Custom Store Measure Real 42
+
+		annotation sourceColumn = Custom_Store_Measure_Real_42
+
+	column Custom_Store_Measure_Real_43
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Custom Store Measure Real 43
+
+		annotation sourceColumn = Custom_Store_Measure_Real_43
+
+	column Custom_Store_Measure_Real_44
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Custom Store Measure Real 44
+
+		annotation sourceColumn = Custom_Store_Measure_Real_44
+
+	column Custom_Store_Measure_Real_45
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Custom Store Measure Real 45
+
+		annotation sourceColumn = Custom_Store_Measure_Real_45
+
+	column Custom_Store_Measure_Real_46
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Custom Store Measure Real 46
+
+		annotation sourceColumn = Custom_Store_Measure_Real_46
+
+	column Custom_Store_Measure_Real_47
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Custom Store Measure Real 47
+
+		annotation sourceColumn = Custom_Store_Measure_Real_47
+
+	column Custom_Store_Measure_Real_48
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Custom Store Measure Real 48
+
+		annotation sourceColumn = Custom_Store_Measure_Real_48
+
+	column Custom_Store_Measure_Real_49
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Custom Store Measure Real 49
+
+		annotation sourceColumn = Custom_Store_Measure_Real_49
+
+	column Custom_Store_Measure_Real_52
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Custom Store Measure Real 52
+
+		annotation sourceColumn = Custom_Store_Measure_Real_52
+
+	column data_provider_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		displayFolder: 000 Dim Keys
+		summarizeBy: none
+
+		annotation sourceColumn = data_provider_key
+
+	column day_date
+		dataType: dateTime
+		isHidden
+		displayFolder: 000 Dim Keys
+		summarizeBy: none
+
+		annotation sourceColumn = day_date
+
+	column day_date_selling
+		dataType: dateTime
+		isHidden
+		displayFolder: 000 Dim Keys
+
+		annotation sourceColumn = day_date_selling
+
+	column dp_time_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		displayFolder: 000 Dim Keys
+		summarizeBy: none
+
+		annotation sourceColumn = dp_time_key
+
+	column Non-Promoted_POS_Unit_Sales
+		dataType: decimal
+		isHidden
+		formatString: #,##0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Non-Promoted POS Unit Sales
+
+		annotation sourceColumn = Non-Promoted_POS_Unit_Sales
+
+	column Non-Promoted_POS_Value_Sales
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Non-Promoted POS Value Sales
+
+		annotation sourceColumn = Non-Promoted_POS_Value_Sales
+
+	column Out_Of_Stock_Count
+		dataType: int64
+		isHidden
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+		summarizeBy: none
+
+		annotation 'Business Description' = Out Of Stock Count
+
+		annotation sourceColumn = Out_Of_Stock_Count
+
+	column POS_Cost_Sales
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = POS Cost Sales
+
+		annotation sourceColumn = POS_Cost_Sales
+
+	column pos_flags
+		dataType: int64
+		isHidden
+		displayFolder: 000 Dim Keys
+		summarizeBy: none
+
+		annotation sourceColumn = pos_flags
+
+	column POS_Unit_Sales
+		dataType: decimal
+		isHidden
+		formatString: #,##0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = POS Unit Sales
+
+		annotation sourceColumn = POS_Unit_Sales
+
+	column POS_Unit_Sales_Channel_1
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = POS Unit Sales Channel 1
+
+		annotation sourceColumn = POS_Unit_Sales_Channel_1
+
+	column POS_Unit_Sales_Channel_2
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = POS Unit Sales Channel 2
+
+		annotation sourceColumn = POS_Unit_Sales_Channel_2
+
+	column POS_Unit_Sales_Channel_3
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = POS Unit Sales Channel 3
+
+		annotation sourceColumn = POS_Unit_Sales_Channel_3
+
+	column POS_Value_Sales
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = POS Value Sales
+
+		annotation sourceColumn = POS_Value_Sales
+
+	column POS_Value_Sales_Channel_1
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = POS Value Sales Channel 1
+
+		annotation sourceColumn = POS_Value_Sales_Channel_1
+
+	column POS_Value_Sales_Channel_2
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = POS Value Sales Channel 2
+
+		annotation sourceColumn = POS_Value_Sales_Channel_2
+
+	column POS_Value_Sales_Channel_3
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = POS Value Sales Channel 3
+
+		annotation sourceColumn = POS_Value_Sales_Channel_3
+
+	column prod_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		displayFolder: 000 Dim Keys
+		summarizeBy: none
+
+		annotation sourceColumn = prod_key
+
+	column prod_key_onhand
+		dataType: int64
+		isHidden
+		formatString: 0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+		summarizeBy: none
+
+		annotation sourceColumn = prod_key_onhand
+
+	column prod_key_selling
+		dataType: int64
+		isHidden
+		formatString: 0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+		summarizeBy: none
+
+		annotation sourceColumn = prod_key_selling
+
+	column prod_key_traited
+		dataType: int64
+		isHidden
+		formatString: 0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+		summarizeBy: none
+
+		annotation sourceColumn = prod_key_traited
+
+	column prod_key_valid
+		dataType: int64
+		isHidden
+		formatString: 0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+		summarizeBy: none
+
+		annotation sourceColumn = prod_key_valid
+
+	column promo_id
+		dataType: string
+		isHidden
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+		summarizeBy: none
+
+		annotation sourceColumn = promo_id
+
+	column Promoted_POS_Unit_Sales
+		dataType: decimal
+		isHidden
+		formatString: #,##0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Promoted POS Unit Sales
+
+		annotation sourceColumn = Promoted_POS_Unit_Sales
+
+	column Promoted_POS_Value_Sales
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Promoted POS Value Sales
+
+		annotation sourceColumn = Promoted_POS_Value_Sales
+
+	column Promoted_Shelf_Price
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Promoted Shelf Price
+
+		annotation sourceColumn = Promoted_Shelf_Price
+
+	column Selling_Distribution_Points
+		dataType: int64
+		isHidden
+		formatString: 0
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Selling Distribution Points
+
+		annotation sourceColumn = Selling_Distribution_Points
+
+	column Shelf_Capacity_in_Units
+		dataType: decimal
+		isHidden
+		formatString: #,##0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Shelf Capacity in Units
+
+		annotation sourceColumn = Shelf_Capacity_in_Units
+
+	column Shelf_Price
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Shelf Price
+
+		annotation sourceColumn = Shelf_Price
+
+	column Store_Allocated_Cost_On_Hand_in_Warehouse
+		dataType: decimal
+		isHidden
+		formatString: #,##0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Store Allocated Cost On Hand in Warehouse
+
+		annotation sourceColumn = Store_Allocated_Cost_On_Hand_in_Warehouse
+
+	column Store_Allocated_Units_On_Hand_in_Warehouse
+		dataType: decimal
+		isHidden
+		formatString: #,##0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Store Allocated Units On Hand in Warehouse
+
+		annotation sourceColumn = Store_Allocated_Units_On_Hand_in_Warehouse
+
+	column Store_Allocated_Value_On_Hand_in_Warehouse
+		dataType: decimal
+		isHidden
+		formatString: #,##0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Store Allocated Value On Hand in Warehouse
+
+		annotation sourceColumn = Store_Allocated_Value_On_Hand_in_Warehouse
+
+	column Store_Backroom_On_Hand_Unit_Adjustment
+		dataType: decimal
+		isHidden
+		formatString: #,##0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Store Backroom On Hand Unit Adjustment
+
+		annotation sourceColumn = Store_Backroom_On_Hand_Unit_Adjustment
+
+	column Store_Backroom_On_Hand_Value_Adjustment
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Store Backroom On Hand Value Adjustment
+
+		annotation sourceColumn = Store_Backroom_On_Hand_Value_Adjustment
+
+	column Store_Cost_In_Transit
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Store Cost In Transit
+
+		annotation sourceColumn = Store_Cost_In_Transit
+
+	column Store_Cost_On_Hand
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Store Cost On Hand
+
+		annotation sourceColumn = Store_Cost_On_Hand
+
+	column Store_Cost_On_Order
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Store Cost On Order
+
+		annotation sourceColumn = Store_Cost_On_Order
+
+	column Store_Cost_Received
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Store Cost Received
+
+		annotation sourceColumn = Store_Cost_Received
+
+	column Store_Forceout_Units
+		dataType: decimal
+		isHidden
+		formatString: #,##0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Store Forceout Units
+
+		annotation sourceColumn = Store_Forceout_Units
+
+	column store_key_onhand
+		dataType: int64
+		isHidden
+		formatString: 0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+		summarizeBy: none
+
+		annotation sourceColumn = store_key_onhand
+
+	column store_key_selling
+		dataType: int64
+		isHidden
+		formatString: 0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+		summarizeBy: none
+
+		annotation sourceColumn = store_key_selling
+
+	column store_key_traited
+		dataType: int64
+		isHidden
+		formatString: 0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+		summarizeBy: none
+
+		annotation sourceColumn = store_key_traited
+
+	column store_key_valid
+		dataType: int64
+		isHidden
+		formatString: 0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+		summarizeBy: none
+
+		annotation sourceColumn = store_key_valid
+
+	column Store_On_Hand_Distribution_Points
+		dataType: int64
+		isHidden
+		formatString: 0
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Store On Hand Distribution Points
+
+		annotation sourceColumn = Store_On_Hand_Distribution_Points
+
+	column store_prod_key
+		dataType: string
+		isHidden
+		isAvailableInMdx: false
+		displayFolder: 000 Dim Keys
+		summarizeBy: none
+
+		annotation sourceColumn = store_prod_key
+
+	column Store_Shelf_On_Hand_Unit_Adjustment
+		dataType: decimal
+		isHidden
+		formatString: #,##0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Store Shelf On Hand Unit Adjustment
+
+		annotation sourceColumn = Store_Shelf_On_Hand_Unit_Adjustment
+
+	column Store_Shelf_On_Hand_Value_Adjustment
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Store Shelf On Hand Value Adjustment
+
+		annotation sourceColumn = Store_Shelf_On_Hand_Value_Adjustment
+
+	column Store_to_Warehouse_Cost_Returned
+		dataType: decimal
+		isHidden
+		formatString: #,##0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Store to Warehouse Cost Returned
+
+		annotation sourceColumn = Store_to_Warehouse_Cost_Returned
+
+	column Store_to_Warehouse_Units_Returned
+		dataType: decimal
+		isHidden
+		formatString: #,##0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Store to Warehouse Units Returned
+
+		annotation sourceColumn = Store_to_Warehouse_Units_Returned
+
+	column Store_to_Warehouse_Value_Returned
+		dataType: decimal
+		isHidden
+		formatString: #,##0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Store to Warehouse Value Returned
+
+		annotation sourceColumn = Store_to_Warehouse_Value_Returned
+
+	column Store_Units_In_Transit
+		dataType: decimal
+		isHidden
+		formatString: #,##0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Store Units In Transit
+
+		annotation sourceColumn = Store_Units_In_Transit
+
+	column Store_Units_On_Hand
+		dataType: decimal
+		isHidden
+		formatString: #,##0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Store Units On Hand
+
+		annotation sourceColumn = Store_Units_On_Hand
+
+	column Store_Units_On_Order
+		dataType: decimal
+		isHidden
+		formatString: #,##0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Store Units On Order
+
+		annotation sourceColumn = Store_Units_On_Order
+
+	column Store_Units_Received
+		dataType: decimal
+		isHidden
+		formatString: #,##0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Store Units Received
+
+		annotation sourceColumn = Store_Units_Received
+
+	column Store_Units_Returned_By_Consumer
+		dataType: decimal
+		isHidden
+		formatString: #,##0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Store Units Returned By Consumer
+
+		annotation sourceColumn = Store_Units_Returned_By_Consumer
+
+	column Store_Value_In_Transit
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Store Value In Transit
+
+		annotation sourceColumn = Store_Value_In_Transit
+
+	column Store_Value_On_Hand
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Store Value On Hand
+
+		annotation sourceColumn = Store_Value_On_Hand
+
+	column Store_Value_On_Order
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Store Value On Order
+
+		annotation sourceColumn = Store_Value_On_Order
+
+	column Store_Value_Received
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Store Value Received
+
+		annotation sourceColumn = Store_Value_Received
+
+	column Store_Value_Returned_By_Consumer
+		dataType: decimal
+		isHidden
+		formatString: #,##0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Store Value Returned By Consumer
+
+		annotation sourceColumn = Store_Value_Returned_By_Consumer
+
+	column Total_Store_Item_Count
+		dataType: int64
+		isHidden
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+		summarizeBy: none
+
+		annotation 'Business Description' = Total Store Item Count
+
+		annotation sourceColumn = Total_Store_Item_Count
+
+	column Traited_Distribution_Points
+		dataType: int64
+		isHidden
+		formatString: 0
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Traited Distribution Points
+
+		annotation sourceColumn = Traited_Distribution_Points
+
+	column Valid_Distribution_Points
+		dataType: int64
+		isHidden
+		formatString: 0
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Valid Distribution Points
+
+		annotation sourceColumn = Valid_Distribution_Points
+
+	column WM_Mark_Up_Mark_Down_Unit_Qty
+		dataType: decimal
+		isHidden
+		formatString: #,##0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = WM Mark Up Mark Down Unit Qty
+
+		annotation sourceColumn = WM_Mark_Up_Mark_Down_Unit_Qty
+
+	column WM_Mark_Up_Mark_Down_Value
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = WM Mark Up Mark Down Value
+
+		annotation sourceColumn = WM_Mark_Up_Mark_Down_Value
+
+	column WM_Replen_Out_Of_Stock_Count
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = WM Replen Out Of Stock Count
+
+		annotation sourceColumn = WM_Replen_Out_Of_Stock_Count
+
+	column WM_Replen_Total_Store_Item_Count
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = WM Replen Total Store Item Count
+
+		annotation sourceColumn = WM_Replen_Total_Store_Item_Count
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = VF_POS_S_Daily
+
+	annotation mode = import
+
+	annotation partCount = many
+
+	annotation schema = wmca
+

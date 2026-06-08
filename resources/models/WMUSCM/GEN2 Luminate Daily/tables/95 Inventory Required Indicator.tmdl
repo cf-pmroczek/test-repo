@@ -1,0 +1,18 @@
+﻿table '95 Inventory Required Indicator'
+
+	column 'Inventory Required Indicator'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumn = Inventory_Required_Indicator
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = v95_inventory_required_indicator
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = lumdaily
+

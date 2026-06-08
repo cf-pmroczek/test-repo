@@ -1,0 +1,18 @@
+﻿table '90 AOG Order Flag'
+
+	column 'AOG Order Flag'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumn = AOG_Order_Flag
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V90_AOG_Order_Flag
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = fmnaweekly
+

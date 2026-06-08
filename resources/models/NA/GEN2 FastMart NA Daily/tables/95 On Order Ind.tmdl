@@ -1,0 +1,18 @@
+﻿table '95 On Order Ind'
+
+	column 'On Order Ind'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumn = On_Order_Ind
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V95_On_Order_Ind
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = fmnadaily
+

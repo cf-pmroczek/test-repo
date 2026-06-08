@@ -1,0 +1,18 @@
+﻿table '90 Return Reason Code'
+
+	column 'Return Reason Code'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumn = Return_Reason_Code
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V90_Return_Reason_Code
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = wmuspgdaily
+

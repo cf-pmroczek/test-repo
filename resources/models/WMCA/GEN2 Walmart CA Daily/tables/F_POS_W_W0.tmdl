@@ -1,0 +1,321 @@
+﻿table F_POS_W_W0
+	isHidden
+
+	column Custom_Warehouse_Measure_Real_01
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Custom Warehouse Measure Real 01
+
+		annotation sourceColumn = Custom_Warehouse_Measure_Real_01
+
+	column Custom_Warehouse_Measure_Real_02
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Custom Warehouse Measure Real 02
+
+		annotation sourceColumn = Custom_Warehouse_Measure_Real_02
+
+	column Custom_Warehouse_Measure_Real_03
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Custom Warehouse Measure Real 03
+
+		annotation sourceColumn = Custom_Warehouse_Measure_Real_03
+
+	column Custom_Warehouse_Measure_Real_04
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Custom Warehouse Measure Real 04
+
+		annotation sourceColumn = Custom_Warehouse_Measure_Real_04
+
+	column Custom_Warehouse_Measure_Real_05
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Custom Warehouse Measure Real 05
+
+		annotation sourceColumn = Custom_Warehouse_Measure_Real_05
+
+	column data_provider_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		displayFolder: 000 Dim Keys
+		summarizeBy: none
+
+		annotation sourceColumn = data_provider_key
+
+	column day_date
+		dataType: dateTime
+		isHidden
+		displayFolder: 000 Dim Keys
+
+		annotation sourceColumn = day_date
+
+	column dp_time_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		displayFolder: 000 Dim Keys
+		summarizeBy: none
+
+		annotation sourceColumn = dp_time_key
+
+	column prod_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		displayFolder: 000 Dim Keys
+		summarizeBy: none
+
+		annotation sourceColumn = prod_key
+
+	column Row_Count
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Warehouse Unit Cost
+
+		annotation sourceColumn = Row_Count
+
+	column Total_Warehouse_Cost_On_Hand
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Total Warehouse Cost On Hand
+
+		annotation sourceColumn = Total_Warehouse_Cost_On_Hand
+
+	column Total_Warehouse_Units_On_Hand
+		dataType: decimal
+		isHidden
+		formatString: #,##0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Total Warehouse Units On Hand
+
+		annotation sourceColumn = Total_Warehouse_Units_On_Hand
+
+	column Total_Warehouse_Value_On_Hand
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Total Warehouse Value On Hand
+
+		annotation sourceColumn = Total_Warehouse_Value_On_Hand
+
+	column Warehouse_On_Hand_Distribution_Points
+		dataType: int64
+		isHidden
+		formatString: 0
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Warehouse On Hand Distribution Points
+
+		annotation sourceColumn = Warehouse_On_Hand_Distribution_Points
+
+	column Warehouse_Out_Of_Stock_Count
+		dataType: int64
+		isHidden
+		formatString: 0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Warehouse Out Of Stock Count
+
+		annotation sourceColumn = Warehouse_Out_Of_Stock_Count
+
+	column Warehouse_Store_Order_Units
+		dataType: decimal
+		isHidden
+		formatString: #,##0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Warehouse Store Order Units
+
+		annotation sourceColumn = Warehouse_Store_Order_Units
+
+	column Warehouse_Supplier_Order_Cost
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Warehouse Supplier Order Cost
+
+		annotation sourceColumn = Warehouse_Supplier_Order_Cost
+
+	column Warehouse_Supplier_Order_Units
+		dataType: decimal
+		isHidden
+		formatString: #,##0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Warehouse Supplier Order Units
+
+		annotation sourceColumn = Warehouse_Supplier_Order_Units
+
+	column Warehouse_Supplier_Order_Value
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Warehouse Supplier Order Value
+
+		annotation sourceColumn = Warehouse_Supplier_Order_Value
+
+	column Warehouse_Unit_Cost
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Warehouse Unit Cost
+
+		annotation sourceColumn = Warehouse_Unit_Cost
+
+	column Warehouse_Units_Out_of_Stock
+		dataType: decimal
+		isHidden
+		formatString: #,##0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Warehouse Units Out of Stock
+
+		annotation sourceColumn = Warehouse_Units_Out_of_Stock
+
+	column Warehouse_Units_Picked
+		dataType: decimal
+		isHidden
+		formatString: #,##0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Warehouse Units Picked
+
+		annotation sourceColumn = Warehouse_Units_Picked
+
+	column Warehouse_Units_Received
+		dataType: decimal
+		isHidden
+		formatString: #,##0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Warehouse Units Received
+
+		annotation sourceColumn = Warehouse_Units_Received
+
+	column Warehouse_Units_Shipped_to_Store
+		dataType: decimal
+		isHidden
+		formatString: #,##0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Warehouse Units Shipped to Store
+
+		annotation sourceColumn = Warehouse_Units_Shipped_to_Store
+
+	column Warehouse_Valid
+		dataType: int64
+		isHidden
+		formatString: 0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Warehouse Valid
+
+		annotation sourceColumn = Warehouse_Valid
+
+	column Warehouse_Value_Out_of_Stock
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Warehouse Value Out of Stock
+
+		annotation sourceColumn = Warehouse_Value_Out_of_Stock
+
+	column Warehouse_Value_Picked
+		dataType: decimal
+		isHidden
+		formatString: #,##0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Warehouse Value Picked
+
+		annotation sourceColumn = Warehouse_Value_Picked
+
+	column Warehouse_Value_Received
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Warehouse Value Received
+
+		annotation sourceColumn = Warehouse_Value_Received
+
+	column Warehouse_Value_Shipped_to_Store
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Warehouse Value Shipped to Store
+
+		annotation sourceColumn = Warehouse_Value_Shipped_to_Store
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = VF_POS_W_Daily_W0
+
+	annotation mode = import
+
+	annotation partCount = many
+
+	annotation schema = wmca
+

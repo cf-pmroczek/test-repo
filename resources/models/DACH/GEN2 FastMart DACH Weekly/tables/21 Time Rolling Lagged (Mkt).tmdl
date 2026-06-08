@@ -1,0 +1,190 @@
+﻿table '21 Time Rolling Lagged (Mkt)'
+
+	column data_provider_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumnDbr = data_provider_key
+
+	column day_date
+		dataType: dateTime
+		isHidden
+		summarizeBy: none
+
+		annotation sourceColumnDbr = day_date
+
+	column day_date_ya
+		dataType: dateTime
+		isHidden
+		summarizeBy: none
+
+		annotation sourceColumnDbr = dateadd(day,-364,day_date)
+
+	column dp_time_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumnDbr = CONCAT(LEFT(dp_time_key, len(dp_time_key) - 9), RIGHT(CAST(real_data_provider_key AS VARCHAR(30)), 9))
+
+	column dp_time_key_ya
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumnDbr = CONCAT(LEFT(dp_time_key_ya, len(dp_time_key_ya) - 9), RIGHT(CAST(real_data_provider_key AS VARCHAR(30)), 9))
+
+	column 'Lagged # of days in period (Mkt)'
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+
+		annotation 'Business Description' = # of days in selected period (Period Name)
+
+		annotation sourceColumnDbr = `#_of_days_in_period_Mkt`
+
+	column 'Lagged End Date (Mkt)'
+		dataType: dateTime
+		summarizeBy: none
+
+		annotation 'Business Description' = End date of the selected period (Period Name)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = End_Date_Mkt
+
+	column 'Lagged Order (Mkt)'
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+
+		annotation 'Business Description' = Order. An integer number used to show "Periods Ago". Also used to "time shift" measures. A positive number eg 7 shows 7 periods ago counting back from 1 the last complete week. 0= this week. Negative numbers eg -1 shows next week, -2 week after next etc.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = Order_Mkt
+
+	column 'Lagged Period Name (Mkt)'
+		dataType: string
+		summarizeBy: none
+		sortByColumn: 'Lagged Sort (Mkt)'
+
+		annotation 'Business Description' = Period Name e.g. L4W, L3M, FYTD (P&G's year, CYTD (starts week containing Jan 4)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = Period_Name_Mkt
+
+	column 'Lagged Period Name for YA (Mkt)'
+		dataType: string
+		summarizeBy: none
+		sortByColumn: 'Lagged Sort YA (Mkt)'
+
+		annotation 'Business Description' = Period Name for YA eg if you selected L4W This would return L4W YA
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = Period_Name_for_YA_Mkt
+
+	column 'Lagged Period Type (Mkt)'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = Period Type e.g. LxW or LxM enables you to short list the Period names or  help group them
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = Period_Type_Mkt
+
+	column 'Lagged Sort (Mkt)'
+		dataType: string
+		isHidden
+		summarizeBy: none
+
+		annotation 'Business Description' = Order. An integer number used to show "Periods Ago". Also used to "time shift" measures. A positive number eg 7 shows 7 periods ago counting back from 1 the last complete week. 0= this week. Negative numbers eg -1 shows next week, -2 week after next etc.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = Sort_Mkt
+
+	column 'Lagged Sort YA (Mkt)'
+		dataType: string
+		isHidden
+		summarizeBy: none
+
+		annotation 'Business Description' = Order. An integer number used to show "Periods Ago". Also used to "time shift" measures. A positive number eg 7 shows 7 periods ago counting back from 1 the last complete week. 0= this week. Negative numbers eg -1 shows next week, -2 week after next etc.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = Sort_YA_Mkt
+
+	column 'Lagged Start Date (Mkt)'
+		dataType: dateTime
+		summarizeBy: none
+
+		annotation 'Business Description' = Start Date of the selected period (Period Name)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = Start_Date_Mkt
+
+	column 'Lagged Year Indicator (Mkt)'
+		dataType: string
+		isHidden
+		summarizeBy: none
+
+		annotation 'Business Description' = Year Indicator
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = Year_Indicator_Mkt
+
+	column 'Source System ID'
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumnDbr = Source_System_ID
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V21_Time_Rolling_Lagged_Mkt
+
+	annotation fromClause =
+			(
+			    SELECT
+			        t.`Source_System_ID`,
+			        t.`data_provider_key`,
+			        t.`day_date`,
+			        t.`Period_Type_Mkt`,
+			        t.`Period_Name_Mkt`,
+			        t.`Start_Date_Mkt`,
+			        t.`End_Date_Mkt`,
+			        t.`#_of_days_IN_period_Mkt`,
+			        t.`Order_Mkt`,
+			        t.`Sort_Mkt`,
+			        t.`Sort_YA_Mkt`,
+			        t.`Year_Indicator_Mkt`,
+			        t.`Period_Name_for_YA_Mkt`,
+			        CAST(t.`dp_time_key` AS VARCHAR(30)) AS `dp_time_key`,
+			        CAST(t.`dp_time_key_ya` AS VARCHAR(30)) AS `dp_time_key_ya`,
+			        c.data_provider_key as real_data_provider_key
+			    FROM dachweekly.V21_Time_Rolling_Mkt_vw AS t
+			    JOIN dach.fm_cust_dim AS c ON t.data_provider_key = c.lagged_data_provider_key
+			    WHERE
+			        t.`Period_Name_Mkt` LIKE 'L%W'
+			        OR t.`Period_Name_Mkt` LIKE 'L%W YA'
+			        OR t.`Period_Name_Mkt` LIKE 'Prior L%W'
+			        OR t.`Period_Name_Mkt` LIKE 'Prior L%W YA'
+			    ) AS lagged
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = dachweekly
+

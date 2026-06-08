@@ -1,0 +1,175 @@
+﻿model 'GEN2 FastMart NA Daily'
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	defaultMeasure: '00 Measures'.DefaultMeasure
+
+annotation __TEdtr = 1
+
+annotation PBI_ProTooling = ["TMDL-Extension"]
+
+annotation schemaPrefix = fmna
+
+ref table '00 Measures'
+ref table '00 Measures Base'
+ref table '00 Measures Custom'
+ref table '10 Data Provider'
+ref table '20 Time'
+ref table '20 Time Test'
+ref table '21 Time Rolling (445)'
+ref table '21 Time Rolling (Cust)'
+ref table '21 Time Rolling (Mkt)'
+ref table '21 Time Rolling (Real)'
+ref table '22 Time Order Forecast'
+ref table '23 Time Sales Forecast'
+ref table 23_Time_Sales_Forecast_DAY
+ref table '31 Product'
+ref table '32 Product Group'
+ref table '51 Warehouse'
+ref table '61 Store'
+ref table '62 Store Group'
+ref table '63 Store Product Group'
+ref table '64 Pre During Post'
+ref table '71 Event'
+ref table '72 Event (5)'
+ref table '80 PO Buyer'
+ref table '80 PO Create Date'
+ref table '80 PO Current Cancel If Not Shipped Date'
+ref table '80 PO Current Delivery Deadline'
+ref table '80 PO Date'
+ref table '80 PO Delivered Date'
+ref table '80 PO Direct to Store Flag'
+ref table '80 PO Event'
+ref table '80 PO Line Number'
+ref table '80 PO Line Status'
+ref table '80 PO Number'
+ref table '80 PO Original Delivery Deadline'
+ref table '80 PO Status'
+ref table '81 Purchase Order Type'
+ref table '81 Store Calls'
+ref table '81 Store Calls Call Photo Link'
+ref table '81 Store Calls Call Recorded Date'
+ref table '81 Store Calls Call Time'
+ref table '81 Store Calls Event ID'
+ref table '90 AOG Order Flag'
+ref table '90 Auth Flag'
+ref table '90 Backroom Inventory'
+ref table '90 Banner Auth Flag'
+ref table '90 Cancel When Out Flag'
+ref table '90 Clearance Indicator'
+ref table '90 Corp CIC Status Code'
+ref table '90 Customer In Stock Flag'
+ref table '90 Delivery Type'
+ref table '90 Display Item Indicator'
+ref table '90 First Available Date'
+ref table '90 Item Auto Replenishment Flag'
+ref table '90 Item Restricted Flag'
+ref table '90 Last Order Date'
+ref table '90 Last Received Date'
+ref table '90 Order Book Flag'
+ref table '90 Presentation Stock Last Update'
+ref table '90 Presentation Type Desc'
+ref table '90 Priority'
+ref table '90 Promo Indicator'
+ref table '90 Push Only'
+ref table '90 Register'
+ref table '90 Retail Status Active Indicator'
+ref table '90 ROG CIC Status Code'
+ref table '90 ROG ID'
+ref table '90 ROG UPC Status Code'
+ref table '90 Source DC'
+ref table '90 Status Code'
+ref table '90 Store Auth First Date'
+ref table '90 Store Auth Flag'
+ref table '90 Store Auth Last Date'
+ref table '90 Store Auth Status Code'
+ref table '90 Store Authorized'
+ref table '90 Store Item Status Code'
+ref table '90 Transaction'
+ref table '95 Buyer ID'
+ref table '95 Buyer Name'
+ref table '95 CGO Orderable'
+ref table '95 Cust Ord Item Flag'
+ref table '95 DC Status Code'
+ref table '95 DC Status Effective Date'
+ref table '95 DC Status Reason'
+ref table '95 Division Orderable Flag'
+ref table '95 On Order Ind'
+ref table '95 Whse Item Status Code'
+ref table '99 PDM'
+ref table Bridge_Store_Prod_Whse
+ref table Bridge_Whse_Prod
+ref table Bridge_Whse_Prod_Store
+ref table F_Calls
+ref table F_Calls_SPC
+ref table F_DP
+ref table F_Num_Days
+ref table F_Order_Forecast
+ref table F_PO
+ref table F_PO_SWL1
+ref table F_POS_S
+ref table F_POS_S_ALL
+ref table F_POS_S_PROMO5
+ref table F_POS_S_S0
+ref table F_POS_S_SBCC
+ref table F_POS_S_SPC
+ref table F_POS_S_SWL1
+ref table F_POS_S_SWL1_SPC
+ref table F_POS_S_SWL2
+ref table F_POS_S_SWL3
+ref table F_POS_S_SWL3_SPC
+ref table F_POS_W
+ref table F_POS_W_SWL1
+ref table F_POS_W_SWL1_SPC
+ref table F_POS_W_W0
+ref table F_Sales_Forecast
+ref table F_Sales_Forecast_DAY
+ref table F_Sales_Forecast_DAY_Hist
+ref table F_Sales_Forecast_DAY_Hist_S0
+ref table F_Sales_Forecast_DAY_Hist_SPC
+ref table F_Sales_Forecast_DAY_Hist_SWL1
+ref table F_Sales_Forecast_DAY_Hist_SWL1_SPC
+ref table F_Sales_Forecast_DAY_S0
+ref table F_Sales_Forecast_DAY_SPC
+ref table F_Sales_Forecast_DAY_SWL1
+ref table F_Sales_Forecast_DAY_SWL1_SPC
+ref table F_Sales_Forecast_DAY_SWL2
+ref table F_Sales_Forecast_DAY_SWL3
+ref table F_Sales_Forecast_DAY_SWL3_SPC
+ref table F_Sales_Forecast_Hist
+ref table F_Sales_Forecast_Hist_S0
+ref table F_Sales_Forecast_Hist_SPC
+ref table F_Sales_Forecast_Hist_SWL1
+ref table F_Sales_Forecast_Hist_SWL1_SPC
+ref table F_Sales_Forecast_S0
+ref table F_Sales_Forecast_SPC
+ref table F_Sales_Forecast_SWL1
+ref table F_Sales_Forecast_SWL1_SPC
+ref table F_Sales_Forecast_SWL2
+ref table F_Sales_Forecast_SWL3
+ref table F_Sales_Forecast_SWL3_SPC
+ref table RLS_USERS
+
+ref perspective Canada
+ref perspective US
+ref perspective 'Amazon CA'
+ref perspective 'Amazon US'
+ref perspective 'Costco CA'
+ref perspective 'Costco US'
+ref perspective CVS
+ref perspective Kroger
+ref perspective Loblaws
+ref perspective Meijer
+ref perspective 'Sams US'
+ref perspective Woodman
+ref perspective 'Family Dollar CATMAN'
+ref perspective 'Family Dollar P&G'
+ref perspective DoorDash
+ref perspective 'Costco CA (Atlas)'
+ref perspective 'Home Depot'
+ref perspective Lowes
+ref perspective Albertsons
+ref perspective Instacart
+ref perspective Ahold/Delhaize
+ref perspective Wakefern
+ref perspective 'Amazon GEO'
+

@@ -1,0 +1,22 @@
+﻿table '80 PO Delivered Date'
+
+	column 'PO Delivered Date'
+		dataType: dateTime
+		summarizeBy: none
+
+		annotation 'Business Description' = The date on which the PO delivery to the store or warehouse was made or the trailer was dropped on the yard at the warehouse.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = PO_Delivered_Date
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = v80_po_delivered_date
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = lumdaily
+

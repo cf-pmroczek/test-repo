@@ -1,0 +1,160 @@
+{
+  "cds_4017": {
+    "CUST_AUDIT_FCT": {
+      "VF_Cust_Audit_Daily": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "PLAN_FIXTURE_POSITION_DAY_FCT_V1": {
+      "VF_Planogram": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_CUSTSERV_PERF_WEEK_FCT": {
+      "VF_OTIF": {
+        "start_CY_bias": 819,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_ORDER_FCT_V2": {
+      "VF_PO": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_ORDER_FORECAST_FCT_V1": {
+      "VF_Order_Forecast": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_SALES_FORECAST_FCT_V1": {
+      "VF_Sales_Forecast_HIST": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": 17,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_STORE_DAY_FCT_V2": {
+      "VF_POS_S_Daily": {
+        "start_CY_bias": 553,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_STORE_WEEK_FCT_V2": {
+      "VF_POS_S_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_WHSE_DAY_FCT_V1": {
+      "VF_POS_W_Daily": {
+        "start_CY_bias": 553,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_WHSE_WEEK_FCT_V1": {
+      "VF_POS_W_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    }
+  },
+  "cds_4018": {
+    "POS_STORE_DAY_FCT_V2": {
+      "VF_POS_S_Daily": {
+        "start_CY_bias": 553,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_STORE_WEEK_FCT_V2": {
+      "VF_POS_S_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    }
+  },
+  "cds_4120": {
+    "POS_STORE_DAY_FCT_V2": {
+      "VF_POS_S_Daily": {
+        "start_CY_bias": 553,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    },
+    "POS_STORE_WEEK_FCT_V2": {
+      "VF_POS_S_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": true,
+        "skip_backend_processing": false
+      }
+    }
+  },
+  "cds_8004": {
+    "LOYALTY_WEEK_FCT_V1": {
+      "VF_Loyalty_Weekly": {
+        "start_CY_bias": 826,
+        "start_YA_bias": null,
+        "end_YA_bias": null,
+        "retention_number": null,
+        "perform_init_load_during_first_processing": false,
+        "skip_backend_processing": false
+      }
+    }
+  }
+}

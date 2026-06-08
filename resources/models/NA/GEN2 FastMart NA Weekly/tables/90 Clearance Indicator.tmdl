@@ -1,0 +1,18 @@
+﻿table '90 Clearance Indicator'
+
+	column 'Clearance Indicator'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumn = Clearance_Indicator
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V90_Clearance_Indicator
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = fmnaweekly
+

@@ -1,0 +1,18 @@
+﻿table '90 Auth Flag'
+
+	column 'Auth Flag'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumn = Auth_Flag
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V90_Auth_Flag
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = fmnaweekly
+

@@ -1,0 +1,20 @@
+﻿table '90 Item Auto Replenishment Flag'
+
+	column 'Item Auto Replenishment Flag'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = Item Auto Replenishment Flag
+
+		annotation sourceColumn = Item_Auto_Replenishment_Flag
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V90_Item_Auto_Replenishment_Flag
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = fmnaweekly
+

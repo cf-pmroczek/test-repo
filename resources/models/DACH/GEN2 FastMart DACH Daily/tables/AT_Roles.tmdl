@@ -1,0 +1,25 @@
+﻿table AT_Roles
+
+	column CatmanRegular
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = CatmanRegular
+
+	column Role
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumn = Role
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = VAT_Roles
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = dachdaily
+

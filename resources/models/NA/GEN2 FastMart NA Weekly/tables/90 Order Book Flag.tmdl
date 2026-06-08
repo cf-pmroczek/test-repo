@@ -1,0 +1,19 @@
+﻿table '90 Order Book Flag'
+
+	column 'Order Book Flag'
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = Order_Book_Flag
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V90_Order_Book_Flag
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = fmnaweekly
+

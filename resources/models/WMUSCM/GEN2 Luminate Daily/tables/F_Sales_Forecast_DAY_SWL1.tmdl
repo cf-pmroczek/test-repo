@@ -1,0 +1,122 @@
+﻿table F_Sales_Forecast_DAY_SWL1
+	isHidden
+
+	column data_provider_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		displayFolder: 000 Dim Keys
+		summarizeBy: none
+
+		annotation sourceColumn = data_provider_key
+
+	column day_date
+		dataType: dateTime
+		isHidden
+		displayFolder: 000 Dim Keys
+
+		annotation sourceColumn = day_date
+
+	column dp_time_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		displayFolder: 000 Dim Keys
+		summarizeBy: none
+
+		annotation sourceColumn = dp_time_key
+
+	column forecast_key
+		dataType: string
+		isHidden
+		formatString: 0
+		displayFolder: 000 Dim Keys
+		summarizeBy: none
+
+		annotation sourceColumn = forecast_key
+
+	column forecast_ver_period_end_date
+		dataType: dateTime
+		isHidden
+		displayFolder: 000 Dim Keys
+
+		annotation sourceColumn = forecast_ver_period_end_date
+
+	column Forecasted_Distribution_Points
+		dataType: int64
+		isHidden
+		formatString: #,##0
+		displayFolder: 000 Measures
+
+		annotation sourceColumn = Forecasted_Distribution_Points
+
+	column POS_Base_Forecast_Units
+		dataType: decimal
+		isHidden
+		formatString: #,##0.0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = POS Base Forecast Units
+
+		annotation sourceColumn = POS_Base_Forecast_Units
+
+	column POS_Event_Forecast_Units
+		dataType: decimal
+		isHidden
+		formatString: #,##0.0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = POS Event Forecast Units
+
+		annotation sourceColumn = POS_Event_Forecast_Units
+
+	column POS_Total_Forecast_Units
+		dataType: decimal
+		isHidden
+		formatString: #,##0.0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = POS Total Forecast Units
+
+		annotation sourceColumn = POS_Total_Forecast_Units
+
+	column prod_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		displayFolder: 000 Dim Keys
+		summarizeBy: none
+
+		annotation sourceColumn = prod_key
+
+	column store_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		displayFolder: 000 Dim Keys
+		summarizeBy: none
+
+		annotation sourceColumn = store_key
+
+	column wh_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		displayFolder: 000 Dim Keys
+		summarizeBy: none
+
+		annotation sourceColumn = wh_key
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = vf_sales_forecast_day_swl1
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = lum
+

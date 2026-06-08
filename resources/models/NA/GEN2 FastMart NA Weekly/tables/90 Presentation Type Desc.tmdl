@@ -1,0 +1,18 @@
+﻿table '90 Presentation Type Desc'
+
+	column 'Presentation Type Desc'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumn = Presentation_Type_Desc
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V90_Presentation_Type_Desc
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = fmnaweekly
+

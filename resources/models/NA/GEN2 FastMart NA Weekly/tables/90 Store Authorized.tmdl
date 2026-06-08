@@ -1,0 +1,18 @@
+﻿table '90 Store Authorized'
+
+	column 'Store Authorized'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumn = Store_Authorized
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V90_Store_Authorized
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = fmnaweekly
+

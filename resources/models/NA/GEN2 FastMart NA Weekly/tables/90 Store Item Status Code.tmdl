@@ -1,0 +1,24 @@
+﻿table '90 Store Item Status Code'
+
+	column 'Club Status Code'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumn = Club_Status_Code
+
+	column 'Store Item Status Code'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumn = Store_Item_Status_Code
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V90_Store_Item_Status_Code
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = fmnaweekly
+

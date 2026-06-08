@@ -1,0 +1,18 @@
+﻿table '95 Cancel When Out Indicator'
+
+	column 'Cancel When Out Indicator'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumn = Cancel_When_Out_Indicator
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V95_Cancel_When_Out_Indicator
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = wmuspgdaily
+

@@ -1,0 +1,878 @@
+﻿table '61 Store'
+
+	column Channel
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = This is used differrently by markets to group stores together according to how the retailers or P&G divide up the market in the country. For "multi customers in one SSID" this may be the Customer Name or a combination of the Channel and customer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = channel_name
+
+	column City
+		dataType: string
+		displayFolder: 10 Address
+		summarizeBy: none
+
+		annotation 'Business Description' = Address - The customers Town name, although can replace this with a P&G market structure if desired by the whole market. If skipped populate this with the sub-Region name
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = site_city_name
+
+	column County
+		dataType: string
+		displayFolder: 10 Address
+		summarizeBy: none
+
+		annotation 'Business Description' = Address - County. Used for Kroger, maybe other customers
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = site_county_name
+
+	column 'Custom Store Attribute Text 01'
+		dataType: string
+		displayFolder: 40 Custom Store Attributes
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = customer_site_attribute_01_text
+
+	column 'Custom Store Attribute Text 02'
+		dataType: string
+		displayFolder: 40 Custom Store Attributes
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = customer_site_attribute_02_text
+
+	column 'Custom Store Attribute Text 03'
+		dataType: string
+		displayFolder: 40 Custom Store Attributes
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = customer_site_attribute_03_text
+
+	column 'Custom Store Attribute Text 04'
+		dataType: string
+		displayFolder: 40 Custom Store Attributes
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = customer_site_attribute_04_text
+
+	column 'Custom Store Attribute Text 05'
+		dataType: string
+		displayFolder: 40 Custom Store Attributes
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = customer_site_attribute_05_text
+
+	column 'Custom Store Attribute Text 07'
+		dataType: string
+		displayFolder: 40 Custom Store Attributes
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = customer_site_attribute_07_text
+
+	column 'Custom Store Attribute Text 08'
+		dataType: string
+		displayFolder: 40 Custom Store Attributes
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = customer_site_attribute_08_text
+
+	column 'Custom Store Attribute Text 09'
+		dataType: string
+		displayFolder: 40 Custom Store Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = customer_site_attribute_09_text
+
+	column 'Custom Store Attribute Text 10'
+		dataType: string
+		displayFolder: 40 Custom Store Attributes
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = customer_site_attribute_10_text
+
+	column 'Custom Store Attribute Text 11'
+		dataType: string
+		displayFolder: 40 Custom Store Attributes
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = customer_site_attribute_11_text
+
+	column 'Custom Store Attribute Text 12'
+		dataType: string
+		displayFolder: 40 Custom Store Attributes
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = customer_site_attribute_12_text
+
+	column 'Custom Store Attribute Text 16'
+		dataType: string
+		displayFolder: 40 Custom Store Attributes
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = customer_site_attribute_16_text
+
+	column 'Custom Store Attribute Text 17'
+		dataType: string
+		displayFolder: 40 Custom Store Attributes
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = customer_site_attribute_17_text
+
+	column 'Custom Store Attribute Text 18'
+		dataType: string
+		displayFolder: 40 Custom Store Attributes
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = customer_site_attribute_18_text
+
+	column 'Custom Store Attribute Text 20'
+		dataType: string
+		displayFolder: 40 Custom Store Attributes
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = customer_site_attribute_20_text
+
+	column 'Custom Store Attribute Text 21'
+		dataType: string
+		displayFolder: 40 Custom Store Attributes
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = customer_site_attribute_21_text
+
+	column 'Custom Store Attribute Text 22'
+		dataType: string
+		displayFolder: 40 Custom Store Attributes
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = customer_site_attribute_22_text
+
+	column 'Custom Store Attribute Text 23'
+		dataType: string
+		displayFolder: 40 Custom Store Attributes
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = customer_site_attribute_23_text
+
+	column 'Custom Store Attribute Text 24'
+		dataType: string
+		displayFolder: 40 Custom Store Attributes
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = customer_site_attribute_24_text
+
+	column 'Custom Store Attribute Text 25'
+		dataType: string
+		displayFolder: 40 Custom Store Attributes
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = customer_site_attribute_25_text
+
+	column 'Custom Store Attribute Text 26'
+		dataType: string
+		displayFolder: 40 Custom Store Attributes
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = customer_site_attribute_26_text
+
+	column 'Customer Banner Name'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = The Name on the Store. This may differ from the Customer Name in the Customer Section where a Customer has multiple Banners in the same market. Customers not using this may use Channel to differentiate.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = site_banner_name
+
+	column 'Customer Name (Store)'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = cust_name
+
+	column 'DMA Name'
+		dataType: string
+		displayFolder: 40 Custom Store Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = customer_site_attribute_07_text
+
+	column DryWarehouse
+		dataType: string
+		displayFolder: 30 Store Status and Stats
+		summarizeBy: none
+
+		annotation sourceColumnDbr = deriv_dry_supplying_warehouse_id
+
+	column 'eCom Node'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = customer_site_attribute_03_text
+
+	column 'eCommerce Store Flag'
+		dataType: string
+		displayFolder: 30 Store Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = Bricks and Mortar Store picks for eCommerce or is a dedicated eCommerce store
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = e_commerce_site_indicator
+
+	column 'Financial Reporting Code'
+		dataType: string
+		displayFolder: 30 Store Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = No Definition: used differently by each retailer e.g. WalMart uses this to define store types for financial reporting, similar to store type but used by WalMart themselves. For example: SC is Supercenter, SS is Small Store, etc.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = financial_report_code
+
+	column 'Global Location Number'
+		dataType: string
+		displayFolder: 30 Store Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = GS1 "barcode" for a location, a 14 digit international number for a location. Not often populated but this does allow cross data type work to be done with say "Ship To" points in Shipments
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = gln_number
+
+	column 'ISO Country Code'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = iso_country_alpha_code
+
+	column 'ISO Country Number'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = 3 Number ISO code for the country e.g USA = 840
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = iso_country_numeric_code
+
+	column 'ISO Currency Code'
+		dataType: string
+		displayFolder: 30 Store Status and Stats
+		summarizeBy: none
+
+		annotation sourceColumnDbr = iso_currency_alpha_code
+
+	column 'ISO USD Exchange Rate'
+		dataType: double
+		formatString: #,##0.000000
+		displayFolder: 30 Store Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = ISO Country Exchange Rate from RDS (GEDB) in the form of Dollars per local currency to 6 decimal places.  e.g. UK (GBP) is 1.223456 US (USD) . This changes once a year at Firm time and the new value is used across all history.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = exchange_rate
+
+	column Latitude
+		dataType: string
+		displayFolder: 10 Address
+		summarizeBy: none
+
+		annotation sourceColumnDbr = site_latitude
+
+	column Longitude
+		dataType: string
+		displayFolder: 10 Address
+		summarizeBy: none
+
+		annotation sourceColumnDbr = site_longitude
+
+	column 'Market ID'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = cust_site_level_4_name
+
+	column 'MasterMinder Create Date'
+		dataType: dateTime
+		displayFolder: 30 Store Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = Date store created in ADW
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = create_date
+
+	column 'MasterMinder Last Updated Date'
+		dataType: dateTime
+		displayFolder: 30 Store Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = Date store last updated in ADW
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = site_updated_date
+
+	column 'MasterMinder Store ID'
+		dataType: string
+		displayFolder: 30 Store Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = The Global Store ID used by the system for a product to link it to the measures. It is not hidden here because there must be one lace to get it as this is the only unique code for stores when looking across a market or Globally.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = site_id
+
+	column 'MasterMinder Store ID CSV'
+		dataType: string
+		displayFolder: 30 Store Status and Stats
+		summarizeBy: none
+
+		annotation sourceColumnDbr = concat('"',site_id,'"')
+
+	column MDSEMajorZone
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = merchandise_major_zone
+
+	column MDSESubZone
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = merchandise_sub_zone
+
+	column 'New Store Flag'
+		dataType: string
+		displayFolder: 30 Store Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = Set by customer team to show new stores.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = new_site_indicator
+
+	column 'PG Std Area'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = geo_lvl_3_name
+
+	column 'PG Std Country Group'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = geo_lvl_4_name
+
+	column 'PG Std Country Name'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = geo_lvl_6_name
+
+	column 'PG Std Region'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = geo_lvl_2_name
+
+	column 'PG Std Reporting Group'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = geo_lvl_5_name
+
+	column Phone
+		dataType: string
+		displayFolder: 10 Address
+		summarizeBy: none
+
+		annotation 'Business Description' = Address - Phone Number of the store
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = site_phone_num
+
+	column 'Project Store Flag'
+		dataType: string
+		displayFolder: 30 Store Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = Store is part of a project eg Relocation (Y/N)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = project_relocated_site_indicator
+
+	column RegularWarehouse
+		dataType: string
+		displayFolder: 30 Store Status and Stats
+		summarizeBy: none
+
+		annotation sourceColumnDbr = deriv_regular_supplying_warehouse_id
+
+	column 'SDO 1'
+		dataType: string
+		displayFolder: 40 Custom Store Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = customer_site_attribute_01_text
+
+	column 'SDO 2'
+		dataType: string
+		displayFolder: 40 Custom Store Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = customer_site_attribute_02_text
+
+	column 'Source System ID (Store)'
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumnDbr = coalesce(srce_sys_id,-9999)
+
+	column State
+		dataType: string
+		displayFolder: 10 Address
+		summarizeBy: none
+
+		annotation 'Business Description' = Address - State or County or Department of the store as it appears in the store's address
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = site_state_name
+
+	column 'State Custom Filter Aggr'
+		dataType: string
+		displayFolder: 10 Address
+		summarizeBy: none
+
+		annotation 'Calculation Explanation' = Returns 3 values: 1. PR for Puerto Rico, 2. AK_HI for Alaska and Hawaii, 3. Other
+
+		annotation sourceColumnDbr = case when site_state_name = 'PR' then 'PR' when site_state_name in ('AK', 'HI') then 'AK_HI' else 'Other' end
+
+	column 'Store Active Flag (Temp)'
+		dataType: string
+		displayFolder: 40 Custom Store Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = customer_site_attribute_12_text
+
+	column 'Store Active Status'
+		dataType: string
+		displayFolder: 30 Store Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = Status of Store usually directly from the customer's files e.g. Active or Inactive, New or Current or Old, but other combinations can be used and set by P&G for the country
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = site_active_status_code
+
+	column 'Store Close Date'
+		dataType: dateTime
+		displayFolder: 30 Store Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = Store close Date. In the absense of a "Store Active Status" this together with Store Open date can show store status.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = close_date
+
+	column 'Store Comp Code'
+		dataType: string
+		displayFolder: 30 Store Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = customer_site_attribute_27_text
+
+	column 'Store Comp Desc'
+		dataType: string
+		displayFolder: 30 Store Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = customer_site_attribute_28_text
+
+	column 'Store Comp Flag'
+		dataType: string
+		displayFolder: 30 Store Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = A Comp Store is one that existed all of last year. Ie Wall Street would include sales from this store in a "Like for Like" statement on the Retailer's growth in turnover. Example Target Mature Store (open >730 days). There is also a flag in the measures
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = comparable_indicator
+
+	column 'Store Dry Run Date'
+		dataType: dateTime
+		displayFolder: 30 Store Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = No Definition: used differently by each retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = dry_run_date
+
+	column 'Store Expansion Open Date'
+		dataType: dateTime
+		displayFolder: 30 Store Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = Store expansion or upgrade date
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = expansion_date
+
+	column 'Store Latitude'
+		dataType: string
+		displayFolder: 10 Address
+		summarizeBy: none
+
+		annotation 'Business Description' = Store Latitude
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = site_latitude
+
+	column 'Store Longitude'
+		dataType: string
+		displayFolder: 10 Address
+		summarizeBy: none
+
+		annotation 'Business Description' = Store Longitude
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = site_longitude
+
+	column 'Store Manager 1 Up'
+		dataType: string
+		displayFolder: 10 Address
+		summarizeBy: none
+
+		annotation 'Business Description' = Address - Store Manager's immediate manager (1 Up)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = site_manager_1_up_name
+
+	column 'Store Manager 2 Up'
+		dataType: string
+		displayFolder: 10 Address
+		summarizeBy: none
+
+		annotation 'Business Description' = Address - Store Manager's manager's manager (2 Up)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = site_manager_2_up_name
+
+	column 'Store Manager Name'
+		dataType: string
+		displayFolder: 10 Address
+		summarizeBy: none
+
+		annotation 'Business Description' = Address - Store Manager Name, although this is typically not well maintained in Retailers or by P&G
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = site_manager_name
+
+	column 'Store Name'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = INTERNAL & EXTERNAL STANDARD STORE NAME - the convention is to use the Retailers name for the store always. Any concatenation with the Store No, Banner, Customer name is to be avoided unless this is a legacy "multi cube setup" in SER. No new customers should be set up this way. One SSID per customer country combination is the expectation.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = site_name
+
+	column 'Store Number'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = The retailers own ID for the store left padded with zeros to the retailers data type length e.g. 0213, 3457
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = site_num
+
+	column 'Store Number (Int)'
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+
+		annotation 'Business Description' = The retailers own ID for the store left padded with zeros to the retailers data type length e.g. 0213, 3457
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = try_cast(site_num as INT)
+
+	column 'Store Open Date'
+		dataType: dateTime
+		displayFolder: 30 Store Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = Store Open Date. In the absense of a "Store Active Status" this together with Store Close date can show store status.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = open_date
+
+	column 'Store REA Alert Flag'
+		dataType: string
+		displayFolder: 30 Store Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = REA Alerts are generated for this Store.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = site_rea_indicator
+
+	column 'Store Size Area Sq ft'
+		dataType: decimal
+		formatString: #,##0.0
+		displayFolder: 30 Store Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = The area of the store in square feet . Preferably the total selling floor space including foyer and cash registers, but in some retailers this may exclude non-selling space e.g. retaurant, toilets or even cash registers. It sometimes also includes carparking space which can be misleading. This should ideally be a number only to allow maths i.e. work out sales per square meter, but including a unit of measure is permitted if the retailer delivers the data in that format
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = size_area_in_square_feet
+
+	column 'Store Size class'
+		dataType: string
+		displayFolder: 30 Store Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = a Grouping of Store Sizes, usefull to look at similarsized stores together.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = size_class
+
+	column 'Store Type'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = Used to describe the physical size or format of the store e.g. Superstore, Hypermakret, High Street, Neighbourbood store.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = site_type_name
+
+	column store_key
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumnDbr = site_key
+
+	column Street
+		dataType: string
+		displayFolder: 10 Address
+		summarizeBy: none
+
+		annotation 'Business Description' = Address - Street Nameof the store as it appears in the store's address
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = site_street_address
+
+	column 'Sunday Open Flag'
+		dataType: string
+		displayFolder: 30 Store Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = Can be used in a country for any rest day e.g. Friday in Saudi Arabia
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = sunday_open_indicator
+
+	column TDLINX
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = customer_site_attribute_09_text
+
+	column 'WM Business Unit'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = cust_site_level_1_name
+
+	column 'WM Market ID'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = cust_site_level_4_id
+
+	column 'WM Open Status'
+		dataType: string
+		displayFolder: 40 Custom Store Attributes
+		summarizeBy: none
+
+		annotation sourceColumnDbr = customer_site_attribute_12_text
+
+	column 'WM Region ID'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = cust_site_level_3_id
+
+	column 'WM Region Name'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = cust_site_level_3_name
+
+	column 'WM Subdivision ID'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = cust_site_level_2_id
+
+	column 'WM Subdivision Name'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = cust_site_level_2_name
+
+	column 'Zip Code'
+		dataType: string
+		displayFolder: 10 Address
+		summarizeBy: none
+
+		annotation 'Business Description' = Address - Zip Code or Post Code of the store as it appears in the store's address. This should be the Public address rather than the delivery address if that is different.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = site_post_code
+
+	annotation connection = OLE_IMP
+
+	annotation dataStudioEditable = y
+
+	annotation fastTable = V61_Store
+
+	annotation fromClause = wmuspgdaily.D_store_dim_vw store_dim_vw
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation RLS_filter_statement = '61 Store'[Source System ID (Store)] in {SSID}
+
+	annotation schema = wmuspgdaily
+

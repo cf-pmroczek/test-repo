@@ -1,0 +1,18 @@
+﻿table '90 Store Auth Status Code'
+
+	column 'Store Auth Status Code'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumn = Store_Auth_Status_Code
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V90_Store_Auth_Status_Code
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = fmnadaily
+

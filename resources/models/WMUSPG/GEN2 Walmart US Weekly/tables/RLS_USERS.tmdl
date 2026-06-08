@@ -1,0 +1,60 @@
+﻿table RLS_USERS
+
+	column data_provider_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = data_provider_key
+
+	column data_provider_name
+		dataType: string
+		isHidden
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = data_provider_name
+
+	column isWalmart
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = isWalmart
+
+	column srce_sys_id
+		dataType: string
+		isHidden
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = srce_sys_id
+
+	column user_id
+		dataType: string
+		isHidden
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = user_id
+
+	column user_name
+		dataType: string
+		isHidden
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = user_name
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = VRLS_USERS
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = wmuspgweekly
+

@@ -1,0 +1,19 @@
+﻿table '90 Source DC'
+
+	column 'Sourced DC or Vendor'
+		dataType: string
+		isAvailableInMdx: false
+		summarizeBy: none
+
+		annotation sourceColumn = Sourced_DC_or_Vendor
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V90_Source_DC
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = fmnadaily
+

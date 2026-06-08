@@ -1,0 +1,279 @@
+﻿table F_PO_SWL1
+	isHidden
+
+	column data_provider_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = data_provider_key
+
+	column day_date
+		dataType: dateTime
+		isHidden
+		summarizeBy: none
+
+		annotation sourceColumn = day_date
+
+	column 'Direct to Store Flag'
+		dataType: string
+		isHidden
+		summarizeBy: none
+
+		annotation 'Business Description' = 1 if the PO is to be delivered directly to the store, else 0 (warehouse)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Direct_to_Store_Flag
+
+	column dp_time_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = dp_time_key
+
+	column order_create_dp_time_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = order_create_dp_time_key
+
+	column order_type_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = order_type_key
+
+	column 'PO Buyer'
+		dataType: string
+		isHidden
+		summarizeBy: none
+
+		annotation 'Business Description' = Customer buyer responsible for creating the order - Fixed for the life of a PO
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = PO_Buyer
+
+	column 'PO Create Date'
+		dataType: dateTime
+		isHidden
+		summarizeBy: none
+
+		annotation 'Business Description' = Date the Purchase Order was created - order was placed.  - Fixed for the life of a PO - PO Type 03 and 53 are merchandising purchase orders, The other types are replenishment (e.g. 20, 50, 33, 37), 20 - Repl
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = PO_Create_Date
+
+	column 'PO Current Cancel If Not Shipped Date'
+		dataType: dateTime
+		isHidden
+		summarizeBy: none
+
+		annotation 'Business Description' = Date the Purchase Order is to be cancelled if not yet shipped - Fixed for the life of a PO
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = PO_Current_Cancel_If_Not_Shipped_Date
+
+	column 'PO Current Delivery Deadline'
+		dataType: dateTime
+		isHidden
+		summarizeBy: none
+
+		annotation 'Business Description' = The current date in the system that the PO merchandise must arrive at the warehouse or store. This is not used to join the PO data to the Sales date in the POS data. For WalMart this current Must Arrive by Date can be a result of extension(s) to Cancel Date. Must Arrive by Date compliance does not use this date, it used the Original MABD.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = PO_Current_Delivery_Deadline
+
+	column 'PO Delivered Date'
+		dataType: dateTime
+		isHidden
+		summarizeBy: none
+
+		annotation 'Business Description' = The date on which the PO delivery to the store or warehouse was made or the trailer was dropped on the yard at the warehouse.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = PO_Delivered_Date
+
+	column 'PO Event'
+		dataType: string
+		isHidden
+		summarizeBy: none
+
+		annotation 'Business Description' = An event name for a special event that may be created on a purchase order. Can be used to identify purchase orders labeled for a special event. Used by Walmart to distinguish dotcom sales.   - Fixed for the life of a PO
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = PO_Event
+
+	column 'PO Line Number'
+		dataType: int64
+		isHidden
+		formatString: #,##0
+		summarizeBy: none
+
+		annotation 'Business Description' = A row number giving details of the item on purchase order  - Fixed for the life of a PO. PO Line numbers don�t change, but additional lines can be added after creation.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = PO_Line_Number
+
+	column 'PO Line Status'
+		dataType: string
+		isHidden
+		summarizeBy: none
+
+		annotation 'Business Description' = Status of line on Purchase Order - Does change if deadline is moved. E.g. WalMart uses - 'C' - Cancelled,  'A' - Active
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = PO_Line_Status
+
+	column 'PO Number'
+		dataType: string
+		isHidden
+		summarizeBy: none
+
+		annotation 'Business Description' = Number assigned to the Purchase Order. Watchout: some customers reuse Order numbers after a period of time e.g. Walmart reuses POs after 1 year but they are unique for that year (rolling 52 weeks)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = PO_Number
+
+	column 'PO Original Delivery Deadline'
+		dataType: dateTime
+		isHidden
+		summarizeBy: none
+
+		annotation 'Business Description' = The original date on the Purchase Order.  In WalMart this is called the original MABD, the Must Arrive by Date on the PO.  Must Arrive by Date compliance is measured against this original Must Arrive by Date.  ***Date which should be used to join to calendar tables. So this is the date used to join the PO data to the Sales date in the POS data.***
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = PO_Original_Delivery_Deadline
+
+	column 'PO Status'
+		dataType: string
+		isHidden
+		summarizeBy: none
+
+		annotation 'Business Description' = Status of Purchase Order. E.g. WalMart uses - 'C' - Cancelled,  'A' - Active
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = PO_Status
+
+	column PO_Delivered_Count
+		dataType: int64
+		isHidden
+		formatString: #,##0
+		isAvailableInMdx: false
+
+		annotation 'Business Description' = PO Line Cost Delivered
+
+		annotation sourceColumn = PO_Delivered_Count
+
+	column PO_Line_Cost_Delivered
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+
+		annotation 'Business Description' = PO Line Cost Delivered
+
+		annotation sourceColumn = PO_Line_Cost_Delivered
+
+	column PO_Line_Cost_Ordered
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+
+		annotation 'Business Description' = PO Line Cost Ordered
+
+		annotation sourceColumn = PO_Line_Cost_Ordered
+
+	column PO_Line_Unit_Cost_Price
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+
+		annotation 'Business Description' = PO Line Unit Cost Price
+
+		annotation sourceColumn = PO_Line_Unit_Cost_Price
+
+	column PO_Line_Units_Delivered
+		dataType: int64
+		isHidden
+		formatString: #,##0
+		isAvailableInMdx: false
+
+		annotation 'Business Description' = PO Line Units Delivered
+
+		annotation sourceColumn = PO_Line_Units_Delivered
+
+	column PO_Line_Units_Ordered
+		dataType: int64
+		isHidden
+		formatString: #,##0
+		isAvailableInMdx: false
+
+		annotation 'Business Description' = PO Line Units Ordered
+
+		annotation sourceColumn = PO_Line_Units_Ordered
+
+	column PO_On_Time_Count
+		dataType: int64
+		isHidden
+		formatString: #,##0
+		isAvailableInMdx: false
+
+		annotation 'Business Description' = PO Line Cost Delivered
+
+		annotation sourceColumn = PO_On_Time_Count
+
+	column prod_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = prod_key
+
+	column store_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = store_key
+
+	column wh_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = wh_key
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = VF_PO_SWL1
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = wmca
+

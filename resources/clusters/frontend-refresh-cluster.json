@@ -1,0 +1,36 @@
+{
+  "cluster_name": "frontend-refresh-cluster",
+  "spark_version": "18.1.x-scala2.13",
+  "azure_attributes": {
+    "first_on_demand": 1,
+    "availability": "ON_DEMAND_AZURE",
+    "spot_bid_max_price": -1
+  },
+  "node_type_id": "Standard_D8ads_v6",
+  "driver_node_type_id": "Standard_D8ads_v6",
+  "autotermination_minutes": 60,
+  "enable_elastic_disk": true,
+  "init_scripts": [
+    {
+      "workspace": {
+        "destination": "%(init-script-path)s"
+      }
+    }
+  ],
+  "spark_conf": {
+    "fs.azure.account.auth.type.blobcdhlaunchpadda52%(suffix)s.dfs.core.windows.net": "OAuth",
+    "fs.azure.account.oauth.provider.type.blobcdhlaunchpadda52%(suffix)s.dfs.core.windows.net": "org.apache.hadoop.fs.azurebfs.oauth2.ClientCredsTokenProvider",
+    "fs.azure.account.oauth2.client.id.blobcdhlaunchpadda52%(suffix)s.dfs.core.windows.net": "{{secrets/default/az-sp-extended-devops-app-da-52%(suffix)s-ID}}",
+    "fs.azure.account.oauth2.client.secret.blobcdhlaunchpadda52%(suffix)s.dfs.core.windows.net": "{{secrets/default/az-sp-extended-devops-app-da-52%(suffix)s-KEY}}",
+    "fs.azure.account.oauth2.client.endpoint.blobcdhlaunchpadda52%(suffix)s.dfs.core.windows.net": "https://login.microsoftonline.com/3596192b-fdf5-4e2c-a6fa-acb706c963d8/oauth2/token"
+  },
+  "cluster_log_conf": { "dbfs": { "destination": "dbfs:/cluster-logs" } },
+  "enable_local_disk_encryption": false,
+  "data_security_mode": "USER_ISOLATION",
+  "runtime_engine": "STANDARD",
+  "autoscale": { "min_workers": 1, "max_workers": 12 },
+  "apply_policy_default_values": false,
+  "custom_attributes": {
+    "restartable": "true"
+  }
+}

@@ -1,0 +1,61 @@
+﻿table '00 Measures Custom'
+
+	measure 'Digital AUR' = DIVIDE ( [Digital $ Sales], [Digital Unit Sales] )
+		formatString: $,0.00
+		displayFolder: 230 Ecommerce\60 Channel Sales
+
+		annotation comments = Average Unit Retail Price for Digital Channel
+
+		annotation created_by = thota.dc@pg.com
+
+		annotation last_updated_by = thota.dc@pg.com
+
+	measure 'Digital AUR % Chg' = DIVIDE ( [Digital AUR] - [Digital AUR YA], [Digital AUR YA] ) * 100
+		formatString: #,##0.0
+		displayFolder: 230 Ecommerce\60 Channel Sales
+
+		annotation comments = Average Unit Retail Price % Chg vs YA for Digital Channel
+
+		annotation created_by = thota.dc@pg.com
+
+		annotation last_updated_by = thota.dc@pg.com
+
+	measure 'Digital AUR IYA' = DIVIDE ( [Digital AUR], [Digital AUR YA] ) * 100
+		formatString: #,##0.0
+		displayFolder: 230 Ecommerce\60 Channel Sales
+
+		annotation comments = Average Unit Retail Price IYA for Digital Channel
+
+		annotation created_by = thota.dc@pg.com
+
+		annotation last_updated_by = thota.dc@pg.com
+
+	measure 'Digital AUR YA' = DIVIDE ( [Digital $ Sales YA], [Digital Unit Sales YA] )
+		formatString: $,0.00
+		displayFolder: 230 Ecommerce\60 Channel Sales
+
+		annotation comments = Average Unit Retail Price YA for Digital Channel
+
+		annotation created_by = thota.dc@pg.com
+
+		annotation last_updated_by = thota.dc@pg.com
+
+	column '00 Measures Custom'
+		dataType: string
+		isHidden
+		summarizeBy: none
+
+		annotation 'Business Description' = Dummy
+
+		annotation sourceColumn = 00_Measures_Custom
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V00_Measures
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = lumweekly
+

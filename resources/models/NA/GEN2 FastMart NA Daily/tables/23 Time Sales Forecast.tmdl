@@ -1,0 +1,125 @@
+﻿table '23 Time Sales Forecast'
+
+	column 'Customer Name (Time Sales Forecast)'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = Name of Customer and Country eg "Walmart US". Assigned once during implementation setup. Can be changed by Operations via ticket.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = CUST_NAME
+
+	column 'Forecast Lag'
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+
+		annotation 'Business Description' = The number of weeks between the forecast version date and forecast sales date
+
+		annotation sourceColumnDbr = lag
+
+	column 'Forecast Version Date'
+		dataType: dateTime
+		summarizeBy: none
+
+		annotation 'Business Description' = The date that the Forecast was made
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = forecast_ver_period_end_date
+
+	column 'Forecast Version Order (Desc)'
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+
+		annotation 'Business Description' = The order of forecast versions.  1 is the most recent forecast version.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = ORDR_VERS_DATE
+
+	column 'Forecast Version Week (445)'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = The week name for the date of the forecast using 445 calendar
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = FRCST_VERS_445_WK_NAME
+
+	column 'Forecast Version Week (Cust)'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = The week name for the date of the forecast using Customer calendar
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = FRCST_VERS_CUST_WK_NAME
+
+	column forecast_key
+		dataType: string
+		isHidden
+		formatString: 0
+		summarizeBy: none
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = forecast_key
+
+	column 'Forecasted Sales Date'
+		dataType: dateTime
+		formatString: 0
+		summarizeBy: none
+
+		annotation 'Business Description' = The number of weeks between the forecast version date and forecast sales date
+
+		annotation sourceColumnDbr = forecast_sales_end_date
+
+	column 'Forecasted Sales Date (Weekly)'
+		dataType: dateTime
+		formatString: 0
+		summarizeBy: none
+
+		annotation 'Business Description' = The number of weeks between the forecast version date and forecast sales date
+
+		annotation sourceColumnDbr = FRCSTED_SALES_DATE_WKLY
+
+	column 'Forecasted Week Version Order'
+		dataType: int64
+		formatString: 0
+		displayFolder: Historical Forecast Versions
+		summarizeBy: none
+
+		annotation 'Business Description' = TO BE CONFIRMED: Number of Weeks into the past from the Forecast Version Date that forecast is for. 1 is most recent forecast, 2 is one that is a week old etc.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = ORDR_VERS_FRCST
+
+	column 'Source System ID (Time Sales Forecast)'
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+
+		annotation 'Business Description' = Customer Unique ID - used for access control. Sssigned to each during implementation. It is unique identification number of retailer and cannot be changed without complete re-implementation.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = SRCE_SYS_ID
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V23_Time_Sales_Forecast
+
+	annotation fromClause = fmnadaily.pos_sales_forecast_dim_vw
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = fmnadaily
+

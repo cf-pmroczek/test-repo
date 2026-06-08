@@ -1,0 +1,19 @@
+﻿table '90 Store Auth Last Date'
+
+	column 'Store Auth Last Date'
+		dataType: dateTime
+		formatString: Short Date
+		summarizeBy: none
+
+		annotation sourceColumn = Store_Auth_Last_Date
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V90_Store_Auth_Last_Date
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = fmnaweekly
+

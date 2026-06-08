@@ -1,0 +1,137 @@
+﻿model 'GEN2 Walmart US Daily'
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	defaultMeasure: '00 Measures'.DefaultMeasure
+
+annotation __TEdtr = 1
+
+annotation PBI_ProTooling = ["TMDL-Extension"]
+
+annotation schemaPrefix = wmuspg
+
+ref table '00 Measures'
+ref table '00 Measures Base'
+ref table '00 Measures Custom'
+ref table '10 Data Provider'
+ref table '20 Time'
+ref table '21 Time Rolling (445)'
+ref table '21 Time Rolling (Cust)'
+ref table '21 Time Rolling (Mkt)'
+ref table '21 Time Rolling (Real)'
+ref table '22 Time Order Forecast'
+ref table '23 Time Sales Forecast'
+ref table 23_Time_Sales_Forecast_DAY
+ref table '31 Product'
+ref table '32 Product Group'
+ref table '51 Warehouse'
+ref table '61 Store'
+ref table '62 Store Group'
+ref table '63 Store Product Group'
+ref table '64 Pre During Post'
+ref table '71 Event'
+ref table '80 OMS PO Number'
+ref table '80 PO Adjusted Delivery Deadline'
+ref table '80 PO Appointment Date'
+ref table '80 PO Buyer'
+ref table '80 PO Create Date'
+ref table '80 PO Current Cancel If Not Shipped Date'
+ref table '80 PO Current Delivery Deadline'
+ref table '80 PO Delivered Date'
+ref table '80 PO Delivery Deadline'
+ref table '80 PO Direct to Store Flag'
+ref table '80 PO Event'
+ref table '80 PO Line Number'
+ref table '80 PO Line Status'
+ref table '80 PO Number'
+ref table '80 PO Original Delivery Deadline'
+ref table '80 PO Status'
+ref table '81 Purchase Order Type'
+ref table '81 Store Calls'
+ref table '81 Store Calls Call Photo Link'
+ref table '81 Store Calls Call Recorded Date'
+ref table '81 Store Calls Call Time'
+ref table '81 Store Calls Event ID'
+ref table '82 Replenishment Indicator'
+ref table '90 Consumer Return Defective Item IND'
+ref table '90 Consumer Return Reason Code'
+ref table '90 Consumer Return Scan ID'
+ref table '90 Consumer Return Scan Type'
+ref table '90 DC Number'
+ref table '90 MUMD Retail Indicator'
+ref table '90 POS Flags'
+ref table '90 Return Center DC Nbr'
+ref table '90 Return Dest Number'
+ref table '90 Return Reason Code'
+ref table '90 Return Type Code'
+ref table '90 Return Vendor Number'
+ref table '91 Condition Type'
+ref table '91 Curr Lowest Ship Method'
+ref table '91 Curr Replenishable Flag'
+ref table '91 Item Type Code'
+ref table '91 Part of Bundle (Y/N)'
+ref table '91 Pre-Order'
+ref table '91 SFS Eligibility Indicator'
+ref table '91 Variant Value 1'
+ref table '91 Variant Value 2'
+ref table '91 Variant Value 3'
+ref table '95 Cancel When Out Date'
+ref table '95 Cancel When Out Indicator'
+ref table '95 Inventory Required Indicator'
+ref table '99 PDM'
+ref table Bridge_Store_Prod_Whse
+ref table Bridge_Whse_Prod
+ref table Bridge_Whse_Prod_Store
+ref table F_Calls
+ref table F_Calls_SPC
+ref table F_Cust_Audit
+ref table F_DP
+ref table F_Num_Days
+ref table F_Order_Forecast
+ref table F_PO
+ref table F_PO_SWL1
+ref table F_POS_S
+ref table F_POS_S_ALL
+ref table F_POS_S_S0
+ref table F_POS_S_SBCC
+ref table F_POS_S_SPC
+ref table F_POS_S_SWL1
+ref table F_POS_S_SWL1_SPC
+ref table F_POS_S_SWL2
+ref table F_POS_S_SWL3
+ref table F_POS_S_SWL3_SPC
+ref table F_POS_W
+ref table F_POS_W_SBCC
+ref table F_POS_W_SWL1
+ref table F_POS_W_SWL1_SPC
+ref table F_POS_W_W0
+ref table F_Sales_Forecast
+ref table F_Sales_Forecast_DAY
+ref table F_Sales_Forecast_DAY_Hist
+ref table F_Sales_Forecast_DAY_Hist_S0
+ref table F_Sales_Forecast_DAY_Hist_SPC
+ref table F_Sales_Forecast_DAY_Hist_SWL1
+ref table F_Sales_Forecast_DAY_Hist_SWL1_SPC
+ref table F_Sales_Forecast_DAY_S0
+ref table F_Sales_Forecast_DAY_SPC
+ref table F_Sales_Forecast_DAY_SWL1
+ref table F_Sales_Forecast_DAY_SWL1_SPC
+ref table F_Sales_Forecast_DAY_SWL2
+ref table F_Sales_Forecast_DAY_SWL3
+ref table F_Sales_Forecast_DAY_SWL3_SPC
+ref table F_Sales_Forecast_Hist
+ref table F_Sales_Forecast_Hist_S0
+ref table F_Sales_Forecast_Hist_SPC
+ref table F_Sales_Forecast_Hist_SWL1
+ref table F_Sales_Forecast_Hist_SWL1_SPC
+ref table F_Sales_Forecast_S0
+ref table F_Sales_Forecast_SPC
+ref table F_Sales_Forecast_SWL1
+ref table F_Sales_Forecast_SWL1_SPC
+ref table F_Sales_Forecast_SWL2
+ref table F_Sales_Forecast_SWL3
+ref table F_Sales_Forecast_SWL3_SPC
+ref table RLS_USERS
+
+ref perspective 'Walmart US P&G Only'
+ref perspective 'Walmart US Omni P&G Only'
+

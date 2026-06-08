@@ -1,0 +1,18 @@
+﻿table '95 Buyer ID'
+
+	column 'Buyer ID'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumn = Buyer_ID
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V95_Buyer_ID
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = fmnaweekly
+

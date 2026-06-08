@@ -1,0 +1,188 @@
+﻿table '51 Warehouse'
+	isHidden
+
+	column Channel
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = channel_name
+
+	column City
+		dataType: string
+		displayFolder: 10 Warehouse Address
+		summarizeBy: none
+
+		annotation sourceColumnDbr = site_city_name
+
+	column Country
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = geo_id
+
+	column 'Customer Banner Name'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = site_banner_name
+
+	column 'Customer Name (Warehouse)'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = cust_name
+
+	column 'Customer Region Top 6'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = geo_lvl_2_name
+
+	column 'Customer Sub Region 2'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = geo_lvl_3_name
+
+	column 'Customer Sub Region 3'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = geo_lvl_4_name
+
+	column 'Customer Sub Region 4'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = geo_lvl_5_name
+
+	column 'Customer Sub Region 5'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = geo_lvl_6_name
+
+	column data_provider_key
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumnDbr = data_provider_key
+
+	column 'Global Location Number'
+		dataType: string
+		displayFolder: 20 Warehouse Status and Stats
+		summarizeBy: none
+
+		annotation sourceColumnDbr = gln_number
+
+	column 'ISO USD Exchange Rate'
+		dataType: double
+		formatString: #,##0.000000
+		displayFolder: 20 Warehouse Status and Stats
+		summarizeBy: none
+
+		annotation sourceColumnDbr = exchange_rate
+
+	column 'MasterMinder Create Date'
+		dataType: dateTime
+		displayFolder: 20 Warehouse Status and Stats
+		summarizeBy: none
+
+		annotation sourceColumnDbr = create_date
+
+	column 'MasterMinder Last Updated Date'
+		dataType: dateTime
+		displayFolder: 20 Warehouse Status and Stats
+		summarizeBy: none
+
+		annotation sourceColumnDbr = site_updated_date
+
+	column 'MasterMinder Warehouse ID'
+		dataType: string
+		displayFolder: 20 Warehouse Status and Stats
+		summarizeBy: none
+
+		annotation sourceColumnDbr = site_id
+
+	column Phone
+		dataType: string
+		displayFolder: 10 Warehouse Address
+		summarizeBy: none
+
+		annotation sourceColumnDbr = site_phone_num
+
+	column secure_group_key
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumnDbr = coalesce(secure_group_key_part,-9999)
+
+	column 'Source System ID (Warehouse)'
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumnDbr = srce_sys_id
+
+	column State
+		dataType: string
+		displayFolder: 10 Warehouse Address
+		summarizeBy: none
+
+		annotation sourceColumnDbr = site_state_name
+
+	column Street
+		dataType: string
+		displayFolder: 10 Warehouse Address
+		summarizeBy: none
+
+		annotation sourceColumnDbr = site_street_address
+
+	column 'Warehouse Name'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = site_name
+
+	column 'Warehouse Number'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = site_num
+
+	column 'Warehouse Type'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = site_type_name
+
+	column wh_key
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumnDbr = site_key
+
+	column 'Zip Code'
+		dataType: string
+		displayFolder: 10 Warehouse Address
+		summarizeBy: none
+
+		annotation sourceColumnDbr = site_post_code
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V51_Warehouse
+
+	annotation fromClause = dachweekly.W_warehouse_dim_vw warehouse_dim_vw
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation RLS_filter_statement = '51 Warehouse'[Source System ID (Warehouse)] in {SSID}
+
+	annotation schema = dachweekly
+

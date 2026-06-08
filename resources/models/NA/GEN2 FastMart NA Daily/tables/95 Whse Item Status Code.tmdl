@@ -1,0 +1,18 @@
+﻿table '95 Whse Item Status Code'
+
+	column 'Whse Item Status Code'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumn = Whse_Item_Status_Code
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V95_Whse_Item_Status_Code
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = fmnadaily
+

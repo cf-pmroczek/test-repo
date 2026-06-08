@@ -1,0 +1,34 @@
+﻿table 23_Time_Sales_Forecast_DAY
+	isHidden
+
+	column day_date
+		dataType: dateTime
+		isHidden
+		summarizeBy: none
+
+		annotation sourceColumn = day_date
+
+	column dp_time_key
+		dataType: int64
+		isHidden
+		summarizeBy: none
+
+		annotation sourceColumn = dp_time_key
+
+	column forecast_key
+		dataType: string
+		isHidden
+		summarizeBy: none
+
+		annotation sourceColumn = forecast_key
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V23_Time_Sales_Forecast_DAY
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = wmcadaily
+

@@ -1,0 +1,18 @@
+﻿table '90 First Available Date'
+
+	column 'First Available Date'
+		dataType: dateTime
+		summarizeBy: none
+
+		annotation sourceColumn = First_Available_Date
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V90_First_Available_Date
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = fmnaweekly
+

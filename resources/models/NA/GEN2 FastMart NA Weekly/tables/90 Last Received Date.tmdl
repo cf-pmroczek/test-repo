@@ -1,0 +1,19 @@
+﻿table '90 Last Received Date'
+
+	column 'Last Received Date'
+		dataType: dateTime
+		formatString: Short Date
+		summarizeBy: none
+
+		annotation sourceColumn = Last_Received_Date
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V90_Store_Last_Received_Date
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = fmnaweekly
+

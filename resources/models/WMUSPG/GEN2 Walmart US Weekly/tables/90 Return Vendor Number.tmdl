@@ -1,0 +1,20 @@
+﻿table '90 Return Vendor Number'
+	isHidden
+
+	column 'Return Vendor Number'
+		dataType: string
+		isHidden
+		summarizeBy: none
+
+		annotation sourceColumn = Return_Vendor_Number
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V90_Return_Vendor_Number
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = wmuspgweekly
+

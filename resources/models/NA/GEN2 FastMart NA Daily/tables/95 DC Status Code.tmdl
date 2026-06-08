@@ -1,0 +1,18 @@
+﻿table '95 DC Status Code'
+
+	column 'DC Status Code'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumn = DC_Status_Code
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V95_DC_Status_Code
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = fmnadaily
+

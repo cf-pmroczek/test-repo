@@ -1,0 +1,22 @@
+﻿table '80 PO Buyer'
+
+	column 'PO Buyer'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = Customer buyer responsible for creating the order - Fixed for the life of a PO
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = PO_Buyer
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = v80_po_buyer
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = lumdaily
+

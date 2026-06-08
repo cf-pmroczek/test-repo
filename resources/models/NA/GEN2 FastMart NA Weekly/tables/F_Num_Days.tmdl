@@ -1,0 +1,70 @@
+﻿table F_Num_Days
+	isHidden
+
+	column data_provider_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		displayFolder: 000 Dim Keys
+		summarizeBy: none
+
+		annotation sourceColumnDbr = data_provider_key
+
+	column day_date
+		dataType: dateTime
+		isHidden
+		displayFolder: 000 Dim Keys
+
+		annotation sourceColumnDbr = day_date
+
+	column dp_time_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		displayFolder: 000 Dim Keys
+		summarizeBy: none
+
+		annotation sourceColumnDbr = dp_time_key
+
+	column 'Source System ID (F_Num_Days)'
+		dataType: int64
+		isHidden
+		formatString: 0
+		displayFolder: 000 Dim Keys
+		summarizeBy: none
+
+		annotation sourceColumnDbr = srce_sys_id
+
+	column 'Week End Date (445)'
+		dataType: dateTime
+		isHidden
+		displayFolder: 000 Measures
+
+		annotation sourceColumnDbr = w445_week_end_date
+
+	column 'Week End Date (Cust)'
+		dataType: dateTime
+		isHidden
+		displayFolder: 000 Measures
+
+		annotation sourceColumnDbr = cust_week_end_date
+
+	column 'Week End Date (Mkt)'
+		dataType: dateTime
+		isHidden
+		displayFolder: 000 Measures
+
+		annotation sourceColumnDbr = mkt_week_end_date
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = VF_Num_Days
+
+	annotation fromClause = fmnaweekly.pos_num_days_fct_vw where granularity='W'
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = fmnaweekly
+

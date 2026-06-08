@@ -1,0 +1,18 @@
+﻿table '90 Return Dest Number'
+
+	column 'Return Dest Number'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumn = Return_Dest_Number
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V90_Return_Dest_Number
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = wmuspgdaily
+

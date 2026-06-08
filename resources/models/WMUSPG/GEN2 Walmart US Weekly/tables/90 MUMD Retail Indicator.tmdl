@@ -1,0 +1,18 @@
+﻿table '90 MUMD Retail Indicator'
+
+	column 'MUMD Retail Indicator'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumn = MUMD_Retail_Indicator
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V90_MUMD_Retail_Indicator
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = wmuspgweekly
+

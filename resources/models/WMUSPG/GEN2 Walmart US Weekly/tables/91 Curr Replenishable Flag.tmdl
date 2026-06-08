@@ -1,0 +1,34 @@
+﻿table '91 Curr Replenishable Flag'
+	isHidden
+
+	column attr_key
+		dataType: string
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = attr_key
+
+	column 'Curr Replenishable Flag'
+		dataType: string
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = Curr_Replenishable_Flag
+
+	column 'Source System ID (Curr Replenishable Flag)'
+		dataType: string
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = Source_System_ID_Curr_Replenishable_Flag
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V91_Curr_Replenishable_Flag
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = wmuspgweekly
+

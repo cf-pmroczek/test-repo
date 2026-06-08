@@ -1,0 +1,18 @@
+﻿table '90 DC Number'
+
+	column 'DC Number'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumn = DC_Number
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V90_DC_Number
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = wmuspgdaily
+

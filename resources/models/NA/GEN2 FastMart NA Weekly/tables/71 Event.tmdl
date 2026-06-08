@@ -1,0 +1,148 @@
+﻿table '71 Event'
+
+	column business_event_key
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumnDbr = business_event_key
+
+	column 'Customer Name (Event)'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = cust_name
+
+	column 'Price Type'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = Short meaningful name for the promotion or Initiative, may inlude a date in the description, or the date may be excluded to enabel repeat events across time to be identified with the same name
+
+		annotation sourceColumnDbr = prmtn_desc
+
+	column 'Promo Description'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = Short meaningful name for the promotion or Initiative, may inlude a date in the description, or the date may be excluded to enabel repeat events across time to be identified with the same name
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = prmtn_desc
+
+	column 'Promo End Date'
+		dataType: dateTime
+		summarizeBy: none
+
+		annotation 'Business Description' = The day that the promotion ends - usually the date that the promotion trade funds support is agreed to stop
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = event_end_date
+
+	column 'Promo Flag'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = CASE WHEN upper(coalesce(prmtn_desc, '0')) in ('A', 'T') THEN '1'  ELSE '0' END
+
+	column 'Promo ID'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = STANDARD KEY FOR PROMOTIONS/INITIATIVES - Either the customers event ID or P&Gs event ID may be used to give a unique name. Where no other promotion detail is available it will be this ID alone that may be available in reporting and applications. China uses this to distinguish Modern Retail and Distributor type sales. Russia uses this to define Shopper Groups.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = pos_promo_id
+
+	column 'Promo Number'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = pos_promo_id
+
+	column 'Promo Start Date'
+		dataType: dateTime
+		summarizeBy: none
+
+		annotation 'Business Description' = The start date of the promo - usually the first SELLING day although a market may use a first shipments day
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = event_start_date
+
+	column 'Promo Type'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = Highest Level of the Promo or Initiaitve Hierarchy used to collect Promotions and Initiatives into groups
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = event_class_code
+
+	column 'Promotion Flag'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = A 1/0 (occasionaly Y/N) flag to show if something is on promotion. Use the Standard Promotion ID wherever possible.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = CASE WHEN upper(coalesce(event_class_code, 'N')) in ('PROMO', 'PROMOTION') THEN 'Y' WHEN upper(coalesce(event_class_code, 'N')) = 'REGULAR' THEN 'N' WHEN upper(prmtn_code) in ('1', 'Y') THEN 'Y' WHEN upper(prmtn_code) in ('0', 'N') THEN 'N' WHEN upper(coalesce(pos_promo_id, 'N')) not in ('N', '0', '9998') THEN 'Y' ELSE 'N' END
+
+	column 'Promotion Flag Code'
+		dataType: string
+		displayFolder: 10 Event Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Promotion Flag Code
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = promo_status_ind
+
+	column 'Promotion Status Code'
+		dataType: string
+		displayFolder: 10 Event Details
+		summarizeBy: none
+
+		annotation 'Business Description' = The day that the promotion ends - usually the date that the promotion trade funds support is agreed to stop
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = prmtn_stts_code
+
+	column secure_group_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumnDbr = secure_group_key_part
+
+	column 'Source System ID (Event)'
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumnDbr = coalesce(srce_sys_id,-9999)
+
+	annotation connection = OLE_IMP
+
+	annotation dataStudioEditable = y
+
+	annotation fastTable = V71_Event
+
+	annotation fromClause = fmnaweekly.W_business_event_dim_vw
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation RLS_filter_statement = '71 Event'[Source System ID (Event)] in {SSID}
+
+	annotation schema = fmnaweekly
+

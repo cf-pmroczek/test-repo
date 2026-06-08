@@ -1,0 +1,19 @@
+﻿table '90 Retail Status Active Indicator'
+
+	column 'Retail Status Active Indicator'
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = Retail_Status_Active_Indicator
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V90_Retail_Status_Active_Indicator
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = fmnaweekly
+

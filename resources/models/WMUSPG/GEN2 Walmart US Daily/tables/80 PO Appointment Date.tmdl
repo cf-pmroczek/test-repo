@@ -1,0 +1,22 @@
+﻿table '80 PO Appointment Date'
+
+	column 'PO Appointment Date'
+		dataType: dateTime
+		summarizeBy: none
+
+		annotation 'Business Description' = The original date on the Purchase Order.  In WalMart this is called the original MABD, the Must Arrive by Date on the PO.  Must Arrive by Date compliance is measured against this original Must Arrive by Date.  ***Date which should be used to join to calendar tables. So this is the date used to join the PO data to the Sales date in the POS data.***
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = PO_Appointment_Date
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V80_PO_Appointment_Date
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = wmuspgdaily
+

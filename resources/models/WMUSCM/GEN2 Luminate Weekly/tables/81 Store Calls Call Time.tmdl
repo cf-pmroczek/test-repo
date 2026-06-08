@@ -1,0 +1,22 @@
+﻿table '81 Store Calls Call Time'
+
+	column 'Call Time'
+		dataType: dateTime
+		formatString: HH:mm
+
+		annotation 'Business Description' = The Time that the Call to the store was made
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Call_Time
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = v81_store_calls_call_time
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = lumweekly
+

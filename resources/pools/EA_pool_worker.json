@@ -1,0 +1,10 @@
+{
+  "instance_pool_name": "EA_pool_worker",
+  "min_idle_instances": 4,
+  "max_capacity": 50,
+  "node_type_id": "Standard_D16ds_v5",
+  "idle_instance_autotermination_minutes": 5,
+  "preloaded_spark_versions": ["17.3.x-scala2.13"],
+  "environment": "%(environment)s"
+}
+

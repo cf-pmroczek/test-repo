@@ -1,0 +1,22 @@
+﻿table '80 PO Create Date'
+
+	column 'PO Create Date'
+		dataType: dateTime
+		summarizeBy: none
+
+		annotation 'Business Description' = Date the Purchase Order was created - order was placed.  - Fixed for the life of a PO - PO Type 03 and 53 are merchandising purchase orders, The other types are replenishment (e.g. 20, 50, 33, 37), 20 - Repl
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = PO_Create_Date
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = v80_po_create_date
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = lumdaily
+

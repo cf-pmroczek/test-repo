@@ -1,0 +1,34 @@
+﻿table '91 SFS Eligibility Indicator'
+	isHidden
+
+	column attr_key
+		dataType: string
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = attr_key
+
+	column 'SFS Eligibility Indicator'
+		dataType: string
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = SFS_Eligibility_Indicator
+
+	column 'Source System ID (SFS Eligibility Indicator)'
+		dataType: string
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = Source_System_ID_SFS_Eligibility_Indicator
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V91_SFS_Eligibility_Indicator
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = wmuspgweekly
+

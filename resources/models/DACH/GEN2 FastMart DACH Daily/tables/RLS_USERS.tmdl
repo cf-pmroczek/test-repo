@@ -1,0 +1,51 @@
+﻿table RLS_USERS
+	isHidden
+
+	column data_provider_key
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = data_provider_key
+
+	column data_provider_name
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumn = data_provider_name
+
+	column secure_group_key
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = secure_group_key
+
+	column srce_sys_id
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumn = srce_sys_id
+
+	column user_id
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumn = user_id
+
+	column user_name
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumn = user_name
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = VRLS_USERS
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = dachdaily
+

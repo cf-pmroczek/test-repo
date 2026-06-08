@@ -1,0 +1,40 @@
+﻿table '90 POS Flags'
+
+	column 'Cancel When Out Flag'
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = Cancel_When_Out_Flag
+
+	column 'Customer In Stock Flag'
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = Customer_In_Stock_Flag
+
+	column 'Order Book Flag'
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = Order_Book_Flag
+
+	column pos_flags
+		dataType: int64
+		isHidden
+		summarizeBy: none
+
+		annotation sourceColumn = pos_flags
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V90_POS_Flags
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = wmuspgweekly
+

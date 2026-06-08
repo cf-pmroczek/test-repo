@@ -1,0 +1,202 @@
+﻿table '99 PDM'
+
+	column 'Business Definition'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = DEFINITION: The business definition for the measure or attribute. Eg this description, if you are reading this ;-)
+
+		annotation 'Calculation Explanation' = Meta Data - Data is stored in Fastmart Table. Contact Operations to change
+
+		annotation sourceColumn = Business_Definition
+
+	column 'Calculation Definition'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = The calculation description for calculated measures. The format is not always in business language and may appear in "pseudo code" or SQL
+
+		annotation 'Calculation Explanation' = Meta Data - Data is stored in Fastmart Table. Contact Operations to change
+
+		annotation sourceColumn = Calculation_Definition
+
+	column 'Data Type'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = data format
+
+		annotation 'Calculation Explanation' = Meta Data - Data is stored in Fastmart Table. Contact Operations to change
+
+		annotation sourceColumn = Data_Type
+
+	column DAX
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = The calculation description for calculated measures. The format is not always in business language and may appear in "pseudo code" or SQL
+
+		annotation 'Calculation Explanation' = Meta Data - Data is stored in Fastmart Table. Contact Operations to change
+
+		annotation sourceColumn = DAX
+
+	column 'Folder 1'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = Shows the top Folder Name for the presentation of attributes and measures. Eg Customer, Product, Store, Measures
+
+		annotation 'Calculation Explanation' = Meta Data - Data is stored in Fastmart Table. Contact Operations to change
+
+		annotation sourceColumn = Folder_1
+
+	column 'Folder 2'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = Shows the 2nd level Folder Name for the presentation of attributes and measures. Eg the sub folders of Customer, Product, Store, Measures
+
+		annotation 'Calculation Explanation' = Meta Data - Data is stored in Fastmart Table. Contact Operations to change
+
+		annotation sourceColumn = Folder_2
+
+	column 'Folder 3'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = Shows the 3rd level Folder Name for the presentation of attributes and measures. Often not populated
+
+		annotation 'Calculation Explanation' = Meta Data - Data is stored in Fastmart Table. Contact Operations to change
+
+		annotation sourceColumn = Folder_3
+
+	column 'Folder 4'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = Shows the 4th level Folder Name for the presentation of attributes and measures. Often not populated
+
+		annotation 'Calculation Explanation' = Meta Data - Data is stored in Fastmart Table. Contact Operations to change
+
+		annotation sourceColumn = Folder_4
+
+	column 'Folder 5'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = Shows the 4th level Folder Name for the presentation of attributes and measures. Often not populated
+
+		annotation 'Calculation Explanation' = Meta Data - Data is stored in Fastmart Table. Contact Operations to change
+
+		annotation sourceColumn = Folder_5
+
+	column 'Folder 6'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = Shows the 4th level Folder Name for the presentation of attributes and measures. Often not populated
+
+		annotation 'Calculation Explanation' = Meta Data - Data is stored in Fastmart Table. Contact Operations to change
+
+		annotation sourceColumn = Folder_6
+
+	column Format
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = The numerical format that the data is normally shown ie decimal places. It may be stored to more precision.
+
+		annotation 'Calculation Explanation' = Meta Data - Data is stored in Fastmart Table. Contact Operations to change
+
+		annotation sourceColumn = Format
+
+	column isHidden
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = The calculation description for calculated measures. The format is not always in business language and may appear in "pseudo code" or SQL
+
+		annotation 'Calculation Explanation' = Meta Data - Data is stored in Fastmart Table. Contact Operations to change
+
+		annotation sourceColumn = isHidden
+
+	column Name
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = NAME: The Standard name for that Measure or Attribute. This is the name that is seen by most users except where your customer has provided an  ALIAS ie overwritten with your customers name for this field.
+
+		annotation 'Calculation Explanation' = Meta Data - Data is stored in Fastmart Table. Contact Operations to change
+
+		annotation sourceColumn = Name
+
+	column Sort
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = NAME: The Standard name for that Measure or Attribute. This is the name that is seen by most users except where your customer has provided an  ALIAS ie overwritten with your customers name for this field.
+
+		annotation 'Calculation Explanation' = Meta Data - Data is stored in Fastmart Table. Contact Operations to change
+
+		annotation sourceColumn = Sort
+
+	column 'Source Column Name'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = Table Name used in Easy Apps
+
+		annotation 'Calculation Explanation' = Meta Data - Data is stored in Fastmart Table. Contact Operations to change
+
+		annotation sourceColumn = Source_Column_Name
+
+	column 'Source Table Name'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = Table Name used in Easy Apps
+
+		annotation 'Calculation Explanation' = Meta Data - Data is stored in Fastmart Table. Contact Operations to change
+
+		annotation sourceColumn = Source_Table_Name
+
+	column 'Technical Name'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = Technical long name for the field which must be unique.
+
+		annotation 'Calculation Explanation' = Meta Data - Data is stored in Fastmart Table. Contact Operations to change
+
+		annotation sourceColumn = Technical_Name
+
+	column 'Walmart CA CatMan'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = The calculation description for calculated measures. The format is not always in business language and may appear in "pseudo code" or SQL
+
+		annotation 'Calculation Explanation' = Meta Data - Data is stored in Fastmart Table. Contact Operations to change
+
+		annotation sourceColumn = Walmart_CA_CatMan
+
+	column 'Walmart CA P&G Only'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = The calculation description for calculated measures. The format is not always in business language and may appear in "pseudo code" or SQL
+
+		annotation 'Calculation Explanation' = Meta Data - Data is stored in Fastmart Table. Contact Operations to change
+
+		annotation sourceColumn = Walmart_CA_P&G_Only
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V99_PDM
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = wmcadaily
+

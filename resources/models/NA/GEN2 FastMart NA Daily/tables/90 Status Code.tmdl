@@ -1,0 +1,26 @@
+﻿table '90 Status Code'
+
+	column 'Status Code'
+		dataType: string
+		isAvailableInMdx: false
+		summarizeBy: none
+
+		annotation sourceColumn = Status_Code
+
+	column 'Status Code Desc'
+		dataType: string
+		isAvailableInMdx: false
+		summarizeBy: none
+
+		annotation sourceColumn = Status_Code_Desc
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V90_Status_Code
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = fmnadaily
+

@@ -1,0 +1,248 @@
+﻿table F_Cust_Audit
+	isHidden
+
+	column avail_status_flag
+		dataType: int64
+		displayFolder: 000 Measures
+		summarizeBy: none
+
+		annotation sourceColumn = avail_status_flag
+
+	column business_event_key
+		dataType: int64
+		displayFolder: 000 Dim Keys
+		dataCategory: False
+		summarizeBy: none
+
+		annotation sourceColumn = business_event_key
+
+	column compliance_flag
+		dataType: int64
+		displayFolder: 000 Measures
+		summarizeBy: none
+
+		annotation sourceColumn = compliance_flag
+
+	column custom_measure_001_flag
+		dataType: int64
+		displayFolder: 000 Measures
+		summarizeBy: none
+
+		annotation sourceColumn = custom_measure_001_flag
+
+	column custom_measure_002_flag
+		dataType: int64
+		displayFolder: 000 Measures
+		summarizeBy: none
+
+		annotation sourceColumn = custom_measure_002_flag
+
+	column custom_measure_003_flag
+		dataType: int64
+		displayFolder: 000 Measures
+		summarizeBy: none
+
+		annotation sourceColumn = custom_measure_003_flag
+
+	column custom_measure_004_flag
+		dataType: int64
+		displayFolder: 000 Measures
+		summarizeBy: none
+
+		annotation sourceColumn = custom_measure_004_flag
+
+	column custom_measure_005_flag
+		dataType: int64
+		displayFolder: 000 Measures
+		summarizeBy: none
+
+		annotation sourceColumn = custom_measure_005_flag
+
+	column custom_measure_006_flag
+		dataType: int64
+		displayFolder: 000 Measures
+		summarizeBy: none
+
+		annotation sourceColumn = custom_measure_006_flag
+
+	column custom_measure_007_flag
+		dataType: int64
+		displayFolder: 000 Measures
+		summarizeBy: none
+
+		annotation sourceColumn = custom_measure_007_flag
+
+	column custom_measure_009_flag
+		dataType: int64
+		displayFolder: 000 Measures
+
+		annotation sourceColumn = custom_measure_009_flag
+
+	column custom_measure_101_val
+		dataType: decimal
+		displayFolder: 000 Measures
+
+		annotation sourceColumn = custom_measure_101_val
+
+	column custom_measure_102_val
+		dataType: decimal
+		displayFolder: 000 Measures
+
+		annotation sourceColumn = custom_measure_102_val
+
+	column custom_measure_103_val
+		dataType: decimal
+		displayFolder: 000 Measures
+
+		annotation sourceColumn = custom_measure_103_val
+
+	column custom_measure_104_val
+		dataType: decimal
+		displayFolder: 000 Measures
+
+		annotation sourceColumn = custom_measure_104_val
+
+	column custom_measure_105_val
+		dataType: decimal
+		displayFolder: 000 Measures
+
+		annotation sourceColumn = custom_measure_105_val
+
+	column custom_measure_106_val
+		dataType: decimal
+		displayFolder: 000 Measures
+
+		annotation sourceColumn = custom_measure_106_val
+
+	column custom_measure_107_val
+		dataType: decimal
+		displayFolder: 000 Measures
+
+		annotation sourceColumn = custom_measure_107_val
+
+	column data_provider_key
+		dataType: int64
+		displayFolder: 000 Dim Keys
+		dataCategory: False
+		summarizeBy: none
+
+		annotation sourceColumn = data_provider_key
+
+	column day_date
+		dataType: dateTime
+		displayFolder: 000 Dim Keys
+		summarizeBy: none
+
+		annotation sourceColumn = day_date
+
+	column dp_time_key
+		dataType: int64
+		displayFolder: 000 Dim Keys
+		dataCategory: False
+		summarizeBy: none
+
+		annotation sourceColumn = dp_time_key
+
+	column eligibility_status_flag
+		dataType: int64
+		displayFolder: 000 Measures
+		summarizeBy: none
+
+		annotation sourceColumn = eligibility_status_flag
+
+	column item_setup_flag
+		dataType: int64
+		displayFolder: 000 Measures
+		summarizeBy: none
+
+		annotation sourceColumn = item_setup_flag
+
+	column missing_aisle_location_flag
+		dataType: int64
+		displayFolder: 000 Measures
+		summarizeBy: none
+
+		annotation sourceColumn = missing_aisle_location_flag
+
+	column off_modular_clear_flag
+		dataType: int64
+		displayFolder: 000 Measures
+		summarizeBy: none
+
+		annotation sourceColumn = off_modular_clear_flag
+
+	column omni_transactable_status_flag
+		dataType: int64
+		displayFolder: 000 Measures
+		summarizeBy: none
+
+		annotation sourceColumn = omni_transactable_status_flag
+
+	column other_eligibility_flag
+		dataType: int64
+		displayFolder: 000 Measures
+		summarizeBy: none
+
+		annotation sourceColumn = other_eligibility_flag
+
+	column other_publishing_flag
+		dataType: int64
+		displayFolder: 000 Measures
+		summarizeBy: none
+
+		annotation sourceColumn = other_publishing_flag
+
+	column prod_key
+		dataType: int64
+		displayFolder: 000 Dim Keys
+		dataCategory: False
+		summarizeBy: none
+
+		annotation sourceColumn = prod_key
+
+	column prohibited_item_flag
+		dataType: int64
+		displayFolder: 000 Measures
+		summarizeBy: none
+
+		annotation sourceColumn = prohibited_item_flag
+
+	column published_status_flag
+		dataType: int64
+		displayFolder: 000 Measures
+		summarizeBy: none
+
+		annotation sourceColumn = published_status_flag
+
+	column seasonal_flag
+		dataType: int64
+		displayFolder: 000 Measures
+		summarizeBy: none
+
+		annotation sourceColumn = seasonal_flag
+
+	column store_capability_eligibility_flag
+		dataType: int64
+		displayFolder: 000 Measures
+		summarizeBy: none
+
+		annotation sourceColumn = store_capability_eligibility_flag
+
+	column store_key
+		dataType: int64
+		displayFolder: 000 Dim Keys
+		dataCategory: False
+		summarizeBy: none
+
+		annotation sourceColumn = store_key
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = VF_Cust_Audit_Daily
+
+	annotation mode = import
+
+	annotation partCount = many
+
+	annotation schema = lum
+

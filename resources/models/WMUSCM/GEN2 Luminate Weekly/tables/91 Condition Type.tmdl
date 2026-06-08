@@ -1,0 +1,34 @@
+﻿table '91 Condition Type'
+
+	column attr_key
+		dataType: string
+		isHidden
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = attr_key
+
+	column 'Condition Type'
+		dataType: string
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = Condition_Type
+
+	column 'Source System ID (Condition Type)'
+		dataType: string
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = Source_System_ID_Condition_Type
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = v91_condition_type
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = lumweekly
+

@@ -1,0 +1,224 @@
+﻿table '63 Store Product Group'
+
+	column 'Customer Name (Store Product Group)'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumn = Customer_Name_Store_Product_Group
+
+	column group_seg_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = group_seg_key
+
+	column 'Source System ID (Store Product Group)'
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = Source_System_ID_Store_Product_Group
+
+	column 'Store-Product Group Action'
+		dataType: string
+		displayFolder: 10 Store-Product Group Detail
+		summarizeBy: none
+
+		annotation 'Business Description' = Description of what action can be taken or was taken eg Stock Forceout, or promotion Uplift expected
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Store-Product_Group_Action
+
+	column 'Store-Product Group Detail'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = Name of the Store-Product group that is used to cluster Store-Products. E.g. Intervention-Forecast-D2 Pantene JunJul2016, Planogram-Haircare-Shampoo Aug2016.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Store-Product_Group_Detail
+
+	column 'Store-Product Group Event End Date'
+		dataType: dateTime
+		displayFolder: 10 Store-Product Group Detail
+		summarizeBy: none
+
+		annotation 'Business Description' = Analysis that uses this group for an Event can hold the End Date for that event. We call the time between the Start and the End Date the "During-Period".
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Store-Product_Group_Event_End_Date
+
+	column 'Store-Product Group Event Start Date'
+		dataType: dateTime
+		displayFolder: 10 Store-Product Group Detail
+		summarizeBy: none
+
+		annotation 'Business Description' = Analysis that uses this group for an Event can hold the Start Date for that event. We call the time between the Start and the End Date the "During-Period".
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Store-Product_Group_Event_Start_Date
+
+	column 'Store-Product Group Expire Date'
+		dataType: dateTime
+		displayFolder: 10 Store-Product Group Detail
+		summarizeBy: none
+
+		annotation 'Business Description' = The date at which this cluster information will be deleted from the list. This is required to ensure that we keep it really tidy. Usually set to expire in one years time or 18 mnths if you want year ago history
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Store-Product_Group_Expire_Date
+
+	column 'Store-Product Group Level'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = Second Level mechaninism for finding Store-Product clusters quickly eg Intervention-Forecast clusters, Planogram-Haircare clusters etc.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Store-Product_Group_Level
+
+	column 'Store-Product Group Name'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = Name of the Store-Product group that is used to cluster Store-Products. E.g. Intervention-Forecast-D2 Pantene JunJul2016, Planogram-Haircare-Shampoo Aug2016.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Store-Product_Group_Name
+
+	column 'Store-Product Group Notes'
+		dataType: string
+		displayFolder: 10 Store-Product Group Detail
+		summarizeBy: none
+
+		annotation 'Business Description' = Description of why the group exists eg for grouping in reports, for setting targets, for an event
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Store-Product_Group_Notes
+
+	column 'Store-Product Group Owner'
+		dataType: string
+		displayFolder: 10 Store-Product Group Detail
+		summarizeBy: none
+
+		annotation 'Business Description' = email of the owner e.g. birch.jc
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Store-Product_Group_Owner
+
+	column 'Store-Product Group Post-Event End Date'
+		dataType: dateTime
+		displayFolder: 10 Store-Product Group Detail
+		summarizeBy: none
+
+		annotation 'Business Description' = Analysis that uses this group for an Event can set a period after the Event Start Date called the "Post-Period".
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Store-Product_Group_Post-Event_End_Date
+
+	column 'Store-Product Group Post-Event Start Date'
+		dataType: dateTime
+		displayFolder: 10 Store-Product Group Detail
+		summarizeBy: none
+
+		annotation 'Business Description' = Analysis that uses this group for an Event can set a period after the Event Start Date called the "Post-Period".
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Store-Product_Group_Post-Event_Start_Date
+
+	column 'Store-Product Group Pre-Event End Date'
+		dataType: dateTime
+		displayFolder: 10 Store-Product Group Detail
+		summarizeBy: none
+
+		annotation 'Business Description' = Analysis that uses this group for an Event can set a period prior to the Event Start Date called the "Pre-Period".
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Store-Product_Group_Pre-Event_End_Date
+
+	column 'Store-Product Group Pre-Event Start Date'
+		dataType: dateTime
+		displayFolder: 10 Store-Product Group Detail
+		summarizeBy: none
+
+		annotation 'Business Description' = Analysis that uses this group for an Event can set a period prior to the Event Start Date called the "Pre-Period".
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Store-Product_Group_Pre-Event_Start_Date
+
+	column 'Store-Product Group Text01'
+		dataType: string
+		displayFolder: 10 Store-Product Group Detail
+		summarizeBy: none
+
+		annotation 'Business Description' = Text Field to add additional notes or keywords used to search for or cross reference Cluster Groups e.g. can be used in SEA for the "Event Month name" to group events launched in January
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Store-Product_Group_Text01
+
+	column 'Store-Product Group Text02'
+		dataType: string
+		displayFolder: 10 Store-Product Group Detail
+		summarizeBy: none
+
+		annotation 'Business Description' = Text Field to add additional notes or keywords used to search for or cross reference Cluster Groups e.g. can be used in SEA for the "Event Month name" to group events launched in January
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Store-Product_Group_Text02
+
+	column 'Store-Product Group Text03'
+		dataType: string
+		displayFolder: 10 Store-Product Group Detail
+		summarizeBy: none
+
+		annotation 'Business Description' = Text Field to add additional notes or keywords used to search for or cross reference Cluster Groups e.g. can be used in SEA for the "Event Month name" to group events launched in January
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Store-Product_Group_Text03
+
+	column 'Store-Product Group Type'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = Top Level mechaninism for finding Store-Product clusters quickly eg Intervention clusters, Planogram Cluster etc.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Store-Product_Group_Type
+
+	column store_prod_group_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = store_prod_group_key
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V63_Store_Product_Group
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = wmcaweekly
+

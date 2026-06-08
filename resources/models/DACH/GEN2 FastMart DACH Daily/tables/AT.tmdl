@@ -1,0 +1,40 @@
+﻿table AT
+	isHidden
+
+	column at_flag
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumn = at_flag
+
+	column Catman
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumn = Catman
+
+	column CatmanRegular
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = CatmanRegular
+
+	column Regular
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumn = Regular
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = VAT
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation RLS_filter_statement = 'AT'[CatmanRegular] in {AT}
+
+	annotation schema = dachdaily
+

@@ -1,0 +1,10 @@
+CSV,key,row_num,model_name,D,W,comments,table_name,dataCategory,isHidden,part_count,mode,alternateSourcePrecedence,connection,aas,schema_name,fast_table (partition),RLS_filter_statement,fromClause,extraDummyRowValues,dataStudioEditable,lineageTag,PBI_ResultType,PBI_NavigationStepName
+--,nn_30 Customer,1,nn,n,n,,30 Customer,,,,,,,Nielsen Consumption US,,,,,,,590681b3-b419-435d-9f21-28d468b05dd6,Table,
+--,nn_00 Measures,2,nn,n,n,,00 Measures,,,,,,,Nielsen Consumption US,,,,,,,8f52404e-079f-4750-ac7f-bd76b180fd88,Table,Navigation
+--,nn_20 Product,3,nn,n,n,,20 Product,,,,,,,Nielsen Consumption US,,,,,,,bbbd7c65-0175-4499-b1c9-2508a458a1c7,Table,
+--,nn_10 Time Nielsen Rolling Periods,4,nn,n,n,,10 Time Nielsen Rolling Periods,,,,,,,Nielsen Consumption US,,,,,,,3c7c8a07-8d6e-4f22-b786-06533c191d79,Table,
+--,nn_11 Time Nielsen Calendar,5,nn,n,n,,11 Time Nielsen Calendar,,,,,,,Nielsen Consumption US,,,,,,,1ae12f43-81df-427c-8070-0907f03f2eff,,
+--,nn_21 Product Custom Agg,6,nn,n,n,,21 Product Custom Agg,,,,,,,Nielsen Consumption US,,,,,,,3900174f-e4c5-43fc-8c02-2f92778f2a9e,Table,
+--,nn_31 Customer Custom Agg,7,nn,n,n,,31 Customer Custom Agg,,,,,,,Nielsen Consumption US,,,,,,,ff9cf8df-24a7-44bd-8c26-7ccbf5f12596,Table,
+--,nn_Custom Agg Bridge,8,nn,n,n,,Custom Agg Bridge,,TRUE,,,,,Nielsen Consumption US,,,,,,,8d9ca944-9ad2-4801-938c-1329ed66da41,Table,
+--,nn_Product Agg Bridge,9,nn,n,n,,Product Agg Bridge,,TRUE,,,,,Nielsen Consumption US,,,,,,,7633c73c-b333-49ad-9640-aeec4f51e333,Table,

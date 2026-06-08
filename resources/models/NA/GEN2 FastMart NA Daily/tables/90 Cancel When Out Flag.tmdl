@@ -1,0 +1,19 @@
+﻿table '90 Cancel When Out Flag'
+
+	column 'Cancel When Out Flag'
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = Cancel_When_Out_Flag
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V90_Cancel_When_Out_Flag
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = fmnadaily
+

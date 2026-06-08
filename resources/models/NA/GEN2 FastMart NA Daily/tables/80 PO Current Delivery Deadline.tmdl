@@ -1,0 +1,22 @@
+﻿table '80 PO Current Delivery Deadline'
+
+	column 'PO Current Delivery Deadline'
+		dataType: dateTime
+		summarizeBy: none
+
+		annotation 'Business Description' = The current date in the system that the PO merchandise must arrive at the warehouse or store. This is not used to join the PO data to the Sales date in the POS data. For WalMart this current Must Arrive by Date can be a result of extension(s) to Cancel Date. Must Arrive by Date compliance does not use this date, it used the Original MABD.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = PO_Current_Delivery_Deadline
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V80_PO_Current_Delivery_Deadline
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = fmnadaily
+

@@ -1,0 +1,670 @@
+﻿perspective 'Home Depot'
+
+	perspectiveTable '10 Data Provider'
+
+		perspectiveColumn 'Customer Name'
+
+		perspectiveColumn 'Source System ID'
+
+	perspectiveTable '20 Time'
+
+		perspectiveColumn '# of days in Month (445)'
+
+		perspectiveColumn '# of days in Month (Cust)'
+
+		perspectiveColumn '# of days in Month (Real)'
+
+		perspectiveColumn '# of days in Quarter (445)'
+
+		perspectiveColumn '# of days in Quarter (Cust)'
+
+		perspectiveColumn '# of days in Quarter (Real)'
+
+		perspectiveColumn '# of days in Week (445)'
+
+		perspectiveColumn '# of days in Week (Cust)'
+
+		perspectiveColumn '# of days in Year (445)'
+
+		perspectiveColumn '# of days in Year (Cust)'
+
+		perspectiveColumn '# of days in Year (Real)'
+
+		perspectiveColumn 'Cal Month (Cust)'
+
+		perspectiveColumn 'Cal Quarter (Cust)'
+
+		perspectiveColumn 'Cal Week (Cust)'
+
+		perspectiveColumn 'Cal Year (Cust)'
+
+		perspectiveColumn 'Cal Year Order Name (Cust)'
+
+		perspectiveColumn 'Customer Name (Time)'
+
+		perspectiveColumn 'Day (445)'
+
+		perspectiveColumn 'Day (Cust)'
+
+		perspectiveColumn 'Day (Real)'
+
+		perspectiveColumn 'Day Date (445)'
+
+		perspectiveColumn 'Day Date (Cust)'
+
+		perspectiveColumn 'Day Date (Real)'
+
+		perspectiveColumn 'Day of Month (445)'
+
+		perspectiveColumn 'Day of Month (Cust)'
+
+		perspectiveColumn 'Day of Month (Real)'
+
+		perspectiveColumn 'Day of Quarter (445)'
+
+		perspectiveColumn 'Day of Quarter (Cust)'
+
+		perspectiveColumn 'Day of Quarter (Real)'
+
+		perspectiveColumn 'Day of Week (445)'
+
+		perspectiveColumn 'Day of Week (Cust)'
+
+		perspectiveColumn 'Day of Year (445)'
+
+		perspectiveColumn 'Day of Year (Cust)'
+
+		perspectiveColumn 'Day of Year (Real)'
+
+		perspectiveColumn 'Day Order (445)'
+
+		perspectiveColumn 'Day Order (Cust)'
+
+		perspectiveColumn 'Day Order (Real)'
+
+		perspectiveColumn 'Month (445)'
+
+		perspectiveColumn 'Month (Cust)'
+
+		perspectiveColumn 'Month (Real)'
+
+		perspectiveColumn 'Month Abbr (445)'
+
+		perspectiveColumn 'Month Abbr (Cust)'
+
+		perspectiveColumn 'Month Abbr (Real)'
+
+		perspectiveColumn 'Month End Date (445)'
+
+		perspectiveColumn 'Month End Date (Cust)'
+
+		perspectiveColumn 'Month End Date (Real)'
+
+		perspectiveColumn 'Month Name (445)'
+
+		perspectiveColumn 'Month Name (Cust)'
+
+		perspectiveColumn 'Month Name (Real)'
+
+		perspectiveColumn 'Month of Quarter (445)'
+
+		perspectiveColumn 'Month of Quarter (Cust)'
+
+		perspectiveColumn 'Month of Quarter (Real)'
+
+		perspectiveColumn 'Month of Year (445)'
+
+		perspectiveColumn 'Month of Year (Cust)'
+
+		perspectiveColumn 'Month of Year (Real)'
+
+		perspectiveColumn 'Month Order (445)'
+
+		perspectiveColumn 'Month Order (Cust)'
+
+		perspectiveColumn 'Month Order (Real)'
+
+		perspectiveColumn 'Month Start Date (445)'
+
+		perspectiveColumn 'Month Start Date (Cust)'
+
+		perspectiveColumn 'Month Start Date (Real)'
+
+		perspectiveColumn 'PG Month (445)'
+
+		perspectiveColumn 'PG Month (Cust)'
+
+		perspectiveColumn 'PG Month (Real)'
+
+		perspectiveColumn 'PG Quarter (445)'
+
+		perspectiveColumn 'PG Quarter (Cust)'
+
+		perspectiveColumn 'PG Quarter (Real)'
+
+		perspectiveColumn 'PG Week (445)'
+
+		perspectiveColumn 'PG Week (Cust)'
+
+		perspectiveColumn 'PG Year (445)'
+
+		perspectiveColumn 'PG Year (Cust)'
+
+		perspectiveColumn 'PG Year (Real)'
+
+		perspectiveColumn 'PG Year Order Name (445)'
+
+		perspectiveColumn 'PG Year Order Name (Cust)'
+
+		perspectiveColumn 'PG Year Order Name (Real)'
+
+		perspectiveColumn 'Quarter (445)'
+
+		perspectiveColumn 'Quarter (Cust)'
+
+		perspectiveColumn 'Quarter (Real)'
+
+		perspectiveColumn 'Quarter Abbr (445)'
+
+		perspectiveColumn 'Quarter Abbr (Cust)'
+
+		perspectiveColumn 'Quarter Abbr (Real)'
+
+		perspectiveColumn 'Quarter End Date (445)'
+
+		perspectiveColumn 'Quarter End Date (Cust)'
+
+		perspectiveColumn 'Quarter End Date (Real)'
+
+		perspectiveColumn 'Quarter Start Date (445)'
+
+		perspectiveColumn 'Quarter Start Date (Cust)'
+
+		perspectiveColumn 'Quarter Start Date (Real)'
+
+		perspectiveColumn 'Source System ID (Time)'
+
+		perspectiveColumn 'Store Inv Day Order (445)'
+
+		perspectiveColumn 'Store Inv Day Order (Cust)'
+
+		perspectiveColumn 'Store Inv Day Order (Real)'
+
+		perspectiveColumn 'Store Inv Week Order (445)'
+
+		perspectiveColumn 'Store Inv Week Order (Cust)'
+
+		perspectiveColumn 'Week (445)'
+
+		perspectiveColumn 'Week (Cust)'
+
+		perspectiveColumn 'Week Abbr (445)'
+
+		perspectiveColumn 'Week Abbr (Cust)'
+
+		perspectiveColumn 'Week End Date (445)'
+
+		perspectiveColumn 'Week End Date (Cust)'
+
+		perspectiveColumn 'Week ending Fri (445)'
+
+		perspectiveColumn 'Week ending Mon (445)'
+
+		perspectiveColumn 'Week ending Sat (445)'
+
+		perspectiveColumn 'Week ending Sun (445)'
+
+		perspectiveColumn 'Week ending Thu (445)'
+
+		perspectiveColumn 'Week ending Tue (445)'
+
+		perspectiveColumn 'Week ending Wed (445)'
+
+		perspectiveColumn 'Week of Month (445)'
+
+		perspectiveColumn 'Week of Month (Cust)'
+
+		perspectiveColumn 'Week of Quarter (445)'
+
+		perspectiveColumn 'Week of Quarter (Cust)'
+
+		perspectiveColumn 'Week of Year (445)'
+
+		perspectiveColumn 'Week of Year (Cust)'
+
+		perspectiveColumn 'Week Order (445)'
+
+		perspectiveColumn 'Week Order (Cust)'
+
+		perspectiveColumn 'Week Start Date (445)'
+
+		perspectiveColumn 'Week Start Date (Cust)'
+
+		perspectiveColumn 'Weekday Long Name (445)'
+
+		perspectiveColumn 'Weekday Long Name (Cust)'
+
+		perspectiveColumn 'Weekday Long Name (Real)'
+
+		perspectiveColumn 'Weekday Name (445)'
+
+		perspectiveColumn 'Weekday Name (Cust)'
+
+		perspectiveColumn 'Weekday Name (Real)'
+
+		perspectiveColumn 'Whse Inv Day Order (Real)'
+
+		perspectiveColumn 'Whse Inv Week Order (445)'
+
+		perspectiveColumn 'Year (445)'
+
+		perspectiveColumn 'Year (Cust)'
+
+		perspectiveColumn 'Year (Real)'
+
+		perspectiveColumn 'Year Abbr (445)'
+
+		perspectiveColumn 'Year Abbr (Cust)'
+
+		perspectiveColumn 'Year Abbr (Real)'
+
+		perspectiveColumn 'Year End Date (445)'
+
+		perspectiveColumn 'Year End Date (Cust)'
+
+		perspectiveColumn 'Year End Date (Real)'
+
+		perspectiveColumn 'Year Order Name (445)'
+
+		perspectiveColumn 'Year Order Name (Cust)'
+
+		perspectiveColumn 'Year Order Name (Real)'
+
+		perspectiveColumn 'Year Start Date (445)'
+
+		perspectiveColumn 'Year Start Date (Cust)'
+
+		perspectiveColumn 'Year Start Date (Real)'
+
+	perspectiveTable '21 Time Rolling (445)'
+
+		perspectiveColumn '# of days in period (445)'
+
+		perspectiveColumn 'Customer Name (Time Rolling (445))'
+
+		perspectiveColumn 'End Date (445)'
+
+		perspectiveColumn 'Order (445)'
+
+		perspectiveColumn 'Period Name (445)'
+
+		perspectiveColumn 'Period Name for YA (445)'
+
+		perspectiveColumn 'Period Type (445)'
+
+		perspectiveColumn 'Source System ID (Time Rolling (445))'
+
+		perspectiveColumn 'Start Date (445)'
+
+		perspectiveColumn 'Year Indicator (445)'
+
+	perspectiveTable '21 Time Rolling (Cust)'
+
+		perspectiveColumn '# of days in period (Cust)'
+
+		perspectiveColumn 'Customer Name (Time Rolling (Cust))'
+
+		perspectiveColumn 'End Date (Cust)'
+
+		perspectiveColumn 'Order (Cust)'
+
+		perspectiveColumn 'Period Name (Cust)'
+
+		perspectiveColumn 'Period Name for YA (Cust)'
+
+		perspectiveColumn 'Period Type (Cust)'
+
+		perspectiveColumn 'Source System ID (Time Rolling (Cust))'
+
+		perspectiveColumn 'Start Date (Cust)'
+
+		perspectiveColumn 'Year Indicator (Cust)'
+
+	perspectiveTable '31 Product'
+
+		perspectiveColumn AOS-Absorbency
+
+		perspectiveColumn AOS-Audience
+
+		perspectiveColumn 'AOS-Base Pack Count'
+
+		perspectiveColumn 'AOS-Behavioural Segment'
+
+		perspectiveColumn AOS-Benefit
+
+		perspectiveColumn AOS-Brand
+
+		perspectiveColumn AOS-Category
+
+		perspectiveColumn 'AOS-Code Start Date'
+
+		perspectiveColumn 'AOS-Coding Status'
+
+		perspectiveColumn AOS-Collection
+
+		perspectiveColumn AOS-Color
+
+		perspectiveColumn AOS-Comments
+
+		perspectiveColumn AOS-Concentration
+
+		perspectiveColumn AOS-Coverage
+
+		perspectiveColumn AOS-Daypart
+
+		perspectiveColumn 'AOS-Diaper Size'
+
+		perspectiveColumn AOS-Form
+
+		perspectiveColumn AOS-Gender
+
+		perspectiveColumn 'AOS-Global Gender'
+
+		perspectiveColumn 'AOS-Global Target App'
+
+		perspectiveColumn 'AOS-Group Brand'
+
+		perspectiveColumn 'AOS-Group Diaper Size'
+
+		perspectiveColumn 'AOS-Group Scent'
+
+		perspectiveColumn 'AOS-Group Sub-Brand'
+
+		perspectiveColumn 'AOS-Handle Type'
+
+		perspectiveColumn 'AOS-head size'
+
+		perspectiveColumn AOS-Ingredient
+
+		perspectiveColumn 'AOS-Local Price Tier'
+
+		perspectiveColumn AOS-Manufacturer
+
+		perspectiveColumn AOS-Megacategory
+
+		perspectiveColumn AOS-Megaproperty
+
+		perspectiveColumn AOS-Multipack
+
+		perspectiveColumn AOS-Naturals
+
+		perspectiveColumn AOS-OneNum
+
+		perspectiveColumn 'AOS-Package Type'
+
+		perspectiveColumn 'AOS-PG Use'
+
+		perspectiveColumn AOS-PG_CATEGORY_GIFT_SET
+
+		perspectiveColumn AOS-PG_SKU_BASE_SIZE
+
+		perspectiveColumn AOS-Pillar
+
+		perspectiveColumn 'AOS-Price Segment'
+
+		perspectiveColumn 'AOS-Product Size'
+
+		perspectiveColumn 'AOS-PROMO ROTATION'
+
+		perspectiveColumn AOS-Refill
+
+		perspectiveColumn 'AOS-Refill type'
+
+		perspectiveColumn AOS-ROLL_EQVNC_VAL
+
+		perspectiveColumn AOS-ROLL_LIFE_VAL
+
+		perspectiveColumn AOS-Sector
+
+		perspectiveColumn AOS-Segment
+
+		perspectiveColumn 'AOS-Sheet Size'
+
+		perspectiveColumn 'AOS-Stat Factor'
+
+		perspectiveColumn AOS-Strength
+
+		perspectiveColumn 'AOS-Sub Collection'
+
+		perspectiveColumn 'AOS-Sub Sector'
+
+		perspectiveColumn AOS-Sub-Brand
+
+		perspectiveColumn 'AOS-Super Category'
+
+		perspectiveColumn AOS-System
+
+		perspectiveColumn AOS-Thickness
+
+		perspectiveColumn 'AOS-Trimmed UPC'
+
+		perspectiveColumn AOS-Type
+
+		perspectiveColumn 'AOS-US Official'
+
+		perspectiveColumn AOS-Variety
+
+		perspectiveColumn Brand
+
+		perspectiveColumn Category
+
+		perspectiveColumn 'Cust Category'
+
+		perspectiveColumn 'Cust Category #'
+
+		perspectiveColumn 'Cust Class'
+
+		perspectiveColumn 'Cust Class ID'
+
+		perspectiveColumn 'Cust Department'
+
+		perspectiveColumn 'Cust Department #'
+
+		perspectiveColumn 'Cust Item Description'
+
+		perspectiveColumn 'Cust Item Number'
+
+		perspectiveColumn 'Cust Sub Class'
+
+		perspectiveColumn 'Cust Sub Class ID'
+
+		perspectiveColumn 'Cust Sub Sub Class'
+
+		perspectiveColumn 'Cust Sub Sub Class ID'
+
+		perspectiveColumn 'Cust Super Department'
+
+		perspectiveColumn 'Cust Super Department #'
+
+		perspectiveColumn 'Cust UPC Barcode'
+
+		perspectiveColumn 'Cust Vendor Name'
+
+		perspectiveColumn 'Customer Name (Product)'
+
+		perspectiveColumn Form
+
+		perspectiveColumn 'Item Type'
+
+		perspectiveColumn Manufacturer
+
+		perspectiveColumn 'Market Brand'
+
+		perspectiveColumn 'Market Brand Detail'
+
+		perspectiveColumn 'Market Category'
+
+		perspectiveColumn 'Market Form'
+
+		perspectiveColumn 'Market GTIN'
+
+		perspectiveColumn 'Market Manufacturer'
+
+		perspectiveColumn 'Market Product Name'
+
+		perspectiveColumn 'Market Sector'
+
+		perspectiveColumn 'Market Stat Unit Factor'
+
+		perspectiveColumn 'Market Sub Brand'
+
+		perspectiveColumn 'Market Sub Category'
+
+		perspectiveColumn 'Market Sub Sector'
+
+		perspectiveColumn 'PG Std Brand'
+
+		perspectiveColumn 'PG Std Brand (Hier)'
+
+		perspectiveColumn 'PG Std Brand Detail (Hier)'
+
+		perspectiveColumn 'PG Std Brand Element (Hier)'
+
+		perspectiveColumn 'PG Std Case GTIN Code'
+
+		perspectiveColumn 'PG Std Category'
+
+		perspectiveColumn 'PG Std Category (Hier)'
+
+		perspectiveColumn 'PG Std Form'
+
+		perspectiveColumn 'PG Std Form (Hier)'
+
+		perspectiveColumn 'PG Std FPC'
+
+		perspectiveColumn 'PG Std Freq of Use'
+
+		perspectiveColumn 'PG Std Gender'
+
+		perspectiveColumn 'PG Std GTIN'
+
+		perspectiveColumn 'PG Std Life Cycle Stage'
+
+		perspectiveColumn 'PG Std Manufacturer'
+
+		perspectiveColumn 'PG Std Price Tier'
+
+		perspectiveColumn 'PG Std Product Form Detail'
+
+		perspectiveColumn 'PG Std Product Form Group'
+
+		perspectiveColumn 'PG Std Product Name'
+
+		perspectiveColumn 'PG Std Product Size'
+
+		perspectiveColumn 'PG Std Product Tier'
+
+		perspectiveColumn 'PG Std Product Usage'
+
+		perspectiveColumn 'PG Std Scent Detail'
+
+		perspectiveColumn 'PG Std Scent Group'
+
+		perspectiveColumn 'PG Std Sector'
+
+		perspectiveColumn 'PG Std Sector (Hier)'
+
+		perspectiveColumn 'PG Std Segment'
+
+		perspectiveColumn 'PG Std Segment (Hier)'
+
+		perspectiveColumn 'PG Std Stat Factor'
+
+		perspectiveColumn 'PG Std Sub Brand'
+
+		perspectiveColumn 'PG Std Sub Sector'
+
+		perspectiveColumn 'PG Std Sub Sector (Hier)'
+
+		perspectiveColumn 'PG Std Total Products (Hier)'
+
+		perspectiveColumn 'Report Exclude Flag'
+
+		perspectiveColumn Sector
+
+		perspectiveColumn Segment
+
+		perspectiveColumn 'Source System ID (Product)'
+
+		perspectiveColumn 'Stat Unit Factor'
+
+		perspectiveColumn 'Sub Brand'
+
+		perspectiveColumn 'Sub Category'
+
+		perspectiveColumn 'Sub Sector'
+
+		perspectiveColumn 'Sub Segment'
+
+	perspectiveTable '51 Warehouse'
+
+		perspectiveColumn 'Customer Name (Warehouse)'
+
+		perspectiveColumn 'Source System ID (Warehouse)'
+
+		perspectiveColumn 'Warehouse Name'
+
+		perspectiveColumn 'Warehouse Number'
+
+		perspectiveColumn 'Warehouse Type'
+
+	perspectiveTable '61 Store'
+
+		perspectiveColumn City
+
+		perspectiveColumn 'Custom Store Attribute Text 02'
+
+		perspectiveColumn 'Custom Store Attribute Text 03'
+
+		perspectiveColumn 'Custom Store Attribute Text 04'
+
+		perspectiveColumn 'Customer Name (Store)'
+
+		perspectiveColumn District
+
+		perspectiveColumn Division
+
+		perspectiveColumn 'Division ID'
+
+		perspectiveColumn 'Market Area Name'
+
+		perspectiveColumn Phone
+
+		perspectiveColumn Region
+
+		perspectiveColumn 'Region ID'
+
+		perspectiveColumn 'Source System ID (Store)'
+
+		perspectiveColumn State
+
+		perspectiveColumn 'Store Latitude'
+
+		perspectiveColumn 'Store Longitude'
+
+		perspectiveColumn 'Store Name'
+
+		perspectiveColumn 'Store Number'
+
+		perspectiveColumn 'Store Type'
+
+		perspectiveColumn Street
+
+		perspectiveColumn 'Zip Code'
+
+	annotation associated_ssids =
+			cds_2715
+			cds_3843
+
+	annotation code = P19
+

@@ -1,0 +1,19 @@
+﻿table '90 Push Only'
+
+	column 'Push Only'
+		dataType: string
+		isAvailableInMdx: false
+		summarizeBy: none
+
+		annotation sourceColumn = Push_Only
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V90_Push_Only
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = fmnadaily
+

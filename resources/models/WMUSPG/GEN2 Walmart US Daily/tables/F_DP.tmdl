@@ -1,0 +1,50 @@
+﻿table F_DP
+	isHidden
+
+	column 'Customer Name (F_DP)'
+		dataType: string
+		isHidden
+		summarizeBy: none
+
+		annotation 'Business Description' = Name of Customer and Country eg "Walmart US". Assigned once during implementation setup. Can be changed by Operations via ticket.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = CUST_NAME
+
+	column data_provider_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+
+		annotation 'Business Description' = Name of Customer and Country eg "Walmart US". Assigned once during implementation setup. Can be changed by Operations via ticket.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = data_provider_key
+
+	column 'Source System ID (F_DP)'
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+
+		annotation 'Business Description' = Customer Unique ID - used for access control. Sssigned to each during implementation. It is unique identification number of retailer and cannot be changed without complete re-implementation.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = SRCE_SYS_ID
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = VF_DP
+
+	annotation fromClause = wmuspgdaily.D_fm_cust_dim_vw as fm_cust_dim_vw
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = wmuspgdaily
+

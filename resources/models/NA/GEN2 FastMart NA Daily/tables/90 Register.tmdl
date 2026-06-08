@@ -1,0 +1,19 @@
+﻿table '90 Register'
+
+	column Register
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = Register
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V90_Register
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = fmnadaily
+

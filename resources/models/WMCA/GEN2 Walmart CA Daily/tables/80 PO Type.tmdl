@@ -1,0 +1,23 @@
+﻿table '80 PO Type'
+
+	column 'PO Type'
+		dataType: int64
+		formatString: #,##0
+		summarizeBy: none
+
+		annotation 'Business Description' = Type of Purchase Order.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = PO_Type
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V80_PO_Type
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = wmcadaily
+

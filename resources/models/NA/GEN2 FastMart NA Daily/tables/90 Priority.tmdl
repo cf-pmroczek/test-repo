@@ -1,0 +1,19 @@
+﻿table '90 Priority'
+
+	column Priority
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = Priority
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V90_Priority
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = fmnadaily
+

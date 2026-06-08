@@ -1,0 +1,2835 @@
+﻿perspective 'Walmart US Omni Catman'
+
+	perspectiveTable '00 Measures'
+
+		perspectiveMeasure '# of Customer Reviews'
+
+		perspectiveMeasure '# Products Selling'
+
+		perspectiveMeasure '# Products Selling IYA'
+
+		perspectiveMeasure '# Products Selling YA'
+
+		perspectiveMeasure '# Products Traited'
+
+		perspectiveMeasure '# Products Traited IYA'
+
+		perspectiveMeasure '# Products Traited YA'
+
+		perspectiveMeasure '# Products Valid'
+
+		perspectiveMeasure '# Products Valid IYA'
+
+		perspectiveMeasure '# Products Valid YA'
+
+		perspectiveMeasure '# Stores Selling'
+
+		perspectiveMeasure '# Stores Selling IYA'
+
+		perspectiveMeasure '# Stores Selling YA'
+
+		perspectiveMeasure '# Stores Traited'
+
+		perspectiveMeasure '# Stores Traited IYA'
+
+		perspectiveMeasure '# Stores Traited YA'
+
+		perspectiveMeasure '# Stores Valid'
+
+		perspectiveMeasure '# Stores Valid IYA'
+
+		perspectiveMeasure '# Stores Valid YA'
+
+		perspectiveMeasure '# Stores with Inventory'
+
+		perspectiveMeasure '# Stores with Inventory IYA'
+
+		perspectiveMeasure '# Stores with Inventory YA'
+
+		perspectiveMeasure 'ATS $ FC'
+
+		perspectiveMeasure 'ATS $ FC Avg'
+
+		perspectiveMeasure 'ATS $ FC Avg IYA'
+
+		perspectiveMeasure 'ATS $ FC Avg YA'
+
+		perspectiveMeasure 'ATS $ FC IYA'
+
+		perspectiveMeasure 'ATS $ FC YA'
+
+		perspectiveMeasure 'ATS Units FC'
+
+		perspectiveMeasure 'ATS Units FC Avg'
+
+		perspectiveMeasure 'ATS Units FC Avg IYA'
+
+		perspectiveMeasure 'ATS Units FC Avg YA'
+
+		perspectiveMeasure 'ATS Units FC IYA'
+
+		perspectiveMeasure 'ATS Units FC YA'
+
+		perspectiveMeasure AVAIL_ATS
+
+		perspectiveMeasure 'AVAIL_ATS Rate'
+
+		perspectiveMeasure 'AVAIL_Nil Picks'
+
+		perspectiveMeasure 'AVAIL_Nil Picks Rate'
+
+		perspectiveMeasure 'AVAIL_On Hand'
+
+		perspectiveMeasure 'AVAIL_On Hand Rate'
+
+		perspectiveMeasure 'AVAIL_Other - Not Available'
+
+		perspectiveMeasure 'AVAIL_Other - Not Available Rate'
+
+		perspectiveMeasure AVAIL_Reserve
+
+		perspectiveMeasure 'AVAIL_Reserve Rate'
+
+		perspectiveMeasure 'AVAIL_Sales Forecast'
+
+		perspectiveMeasure 'AVAIL_Sales Forecast Rate'
+
+		perspectiveMeasure AVAIL_Watermark
+
+		perspectiveMeasure 'AVAIL_Watermark Rate'
+
+		perspectiveMeasure Available
+
+		perspectiveMeasure 'Available Rate'
+
+		perspectiveMeasure 'Avg Contribution (50/50) per Day'
+
+		perspectiveMeasure 'Avg Contribution (50/50) per Day YA'
+
+		perspectiveMeasure 'Avg Contribution (50/50) per Store per Day'
+
+		perspectiveMeasure 'Avg Contribution (50/50) per Store per Day YA'
+
+		perspectiveMeasure 'Avg Contribution (50/50) per Store per Week'
+
+		perspectiveMeasure 'Avg Contribution (50/50) per Store per Week YA'
+
+		perspectiveMeasure 'Avg Contribution (50/50) per Traited Dist Pt'
+
+		perspectiveMeasure 'Avg Contribution (50/50) per Traited Dist Pt YA'
+
+		perspectiveMeasure 'Avg Contribution (50/50) per Week'
+
+		perspectiveMeasure 'Avg Contribution (50/50) per Week YA'
+
+		perspectiveMeasure 'Avg POS $ Sales per Day'
+
+		perspectiveMeasure 'Avg POS $ Sales per Day YA'
+
+		perspectiveMeasure 'Avg POS $ Sales per Store per Day'
+
+		perspectiveMeasure 'Avg POS $ Sales per Store per Day YA'
+
+		perspectiveMeasure 'Avg POS $ Sales per Store per Week'
+
+		perspectiveMeasure 'Avg POS $ Sales per Store per Week YA'
+
+		perspectiveMeasure 'Avg POS $ Sales per Traited Dist Pt'
+
+		perspectiveMeasure 'Avg POS $ Sales per Traited Dist Pt YA'
+
+		perspectiveMeasure 'Avg POS $ Sales per Valid Dist Pt'
+
+		perspectiveMeasure 'Avg POS $ Sales per Valid Dist Pt YA'
+
+		perspectiveMeasure 'Avg POS $ Sales per Week'
+
+		perspectiveMeasure 'Avg POS $ Sales per Week YA'
+
+		perspectiveMeasure 'Avg POS Unit Sales per Day'
+
+		perspectiveMeasure 'Avg POS Unit Sales per Day YA'
+
+		perspectiveMeasure 'Avg POS Unit Sales per Selling Dist Pt'
+
+		perspectiveMeasure 'Avg POS Unit Sales per Selling Dist Pt YA'
+
+		perspectiveMeasure 'Avg POS Unit Sales per Store per Day'
+
+		perspectiveMeasure 'Avg POS Unit Sales per Store per Day YA'
+
+		perspectiveMeasure 'Avg POS Unit Sales per Store per Week'
+
+		perspectiveMeasure 'Avg POS Unit Sales per Store per Week YA'
+
+		perspectiveMeasure 'Avg POS Unit Sales per Traited Dist Pt'
+
+		perspectiveMeasure 'Avg POS Unit Sales per Traited Dist Pt YA'
+
+		perspectiveMeasure 'Avg POS Unit Sales per Valid Dist Pt'
+
+		perspectiveMeasure 'Avg POS Unit Sales per Valid Dist Pt YA'
+
+		perspectiveMeasure 'Avg POS Unit Sales per Week'
+
+		perspectiveMeasure 'Avg POS Unit Sales per Week YA'
+
+		perspectiveMeasure 'Avg POS Volume Sales per Day'
+
+		perspectiveMeasure 'Avg POS Volume Sales per Day YA'
+
+		perspectiveMeasure 'Avg POS Volume Sales per Selling Dist Pt'
+
+		perspectiveMeasure 'Avg POS Volume Sales per Selling Dist Pt YA'
+
+		perspectiveMeasure 'Avg POS Volume Sales per Store per Day'
+
+		perspectiveMeasure 'Avg POS Volume Sales per Store per Day YA'
+
+		perspectiveMeasure 'Avg POS Volume Sales per Store per Week'
+
+		perspectiveMeasure 'Avg POS Volume Sales per Store per Week YA'
+
+		perspectiveMeasure 'Avg POS Volume Sales per Traited Dist Pt'
+
+		perspectiveMeasure 'Avg POS Volume Sales per Traited Dist Pt YA'
+
+		perspectiveMeasure 'Avg POS Volume Sales per Valid Dist Pt'
+
+		perspectiveMeasure 'Avg POS Volume Sales per Valid Dist Pt YA'
+
+		perspectiveMeasure 'Avg POS Volume Sales per Week'
+
+		perspectiveMeasure 'Avg POS Volume Sales per Week YA'
+
+		perspectiveMeasure 'Avg Product Rating'
+
+		perspectiveMeasure 'Avg Unit Retail Price'
+
+		perspectiveMeasure 'Avg Unit Retail Price % Chg'
+
+		perspectiveMeasure 'Avg Unit Retail Price IYA'
+
+		perspectiveMeasure 'Avg Unit Retail Price YA'
+
+		perspectiveMeasure 'Avg Volume Price'
+
+		perspectiveMeasure 'Avg Volume Price % Chg'
+
+		perspectiveMeasure 'Avg Volume Price IYA'
+
+		perspectiveMeasure 'Avg Volume Price YA'
+
+		perspectiveMeasure 'BIS $ Sales'
+
+		perspectiveMeasure 'BIS $ Sales % Chg'
+
+		perspectiveMeasure 'BIS $ Sales CYA'
+
+		perspectiveMeasure 'BIS $ Sales IYA'
+
+		perspectiveMeasure 'BIS $ Sales YA'
+
+		perspectiveMeasure 'BIS Unit Sales'
+
+		perspectiveMeasure 'BIS Unit Sales % Chg'
+
+		perspectiveMeasure 'BIS Unit Sales CYA'
+
+		perspectiveMeasure 'BIS Unit Sales IYA'
+
+		perspectiveMeasure 'BIS Unit Sales YA'
+
+		perspectiveMeasure 'BIS Volume Sales'
+
+		perspectiveMeasure 'BIS Volume Sales % Chg'
+
+		perspectiveMeasure 'BIS Volume Sales CYA'
+
+		perspectiveMeasure 'BIS Volume Sales IYA'
+
+		perspectiveMeasure 'BIS Volume Sales YA'
+
+		perspectiveMeasure 'Contribution (50/50)'
+
+		perspectiveMeasure 'Contribution (50/50) % Chg'
+
+		perspectiveMeasure 'Contribution (50/50) CYA'
+
+		perspectiveMeasure 'Contribution (50/50) IYA'
+
+		perspectiveMeasure 'Contribution (50/50) YA'
+
+		perspectiveMeasure 'Days Missing Aisle Location'
+
+		perspectiveMeasure 'Days non Available'
+
+		perspectiveMeasure 'Days non Eligible'
+
+		perspectiveMeasure 'Days non Published'
+
+		perspectiveMeasure 'Days non Transactable'
+
+		perspectiveMeasure 'DC DOH (POS $)'
+
+		perspectiveMeasure 'DC DOH (POS $) YA'
+
+		perspectiveMeasure 'DC DOH (POS units)'
+
+		perspectiveMeasure 'DC DOH (POS units) YA'
+
+		perspectiveMeasure 'DC DOH Avg (POS $)'
+
+		perspectiveMeasure 'DC DOH Avg (POS $) YA'
+
+		perspectiveMeasure 'DC DOH Avg (POS units)'
+
+		perspectiveMeasure 'DC DOH Avg (POS units) YA'
+
+		perspectiveMeasure 'DC DOH Sum (POS $)'
+
+		perspectiveMeasure 'DC DOH Sum (POS $) YA'
+
+		perspectiveMeasure 'DC DOO (POS $)'
+
+		perspectiveMeasure 'DC DOO (POS units)'
+
+		perspectiveMeasure 'DC DOO Avg (POS $)'
+
+		perspectiveMeasure 'DC DOO Avg (POS units)'
+
+		perspectiveMeasure 'DC DOO Sum (POS $)'
+
+		perspectiveMeasure 'DC DOS (POS $)'
+
+		perspectiveMeasure 'DC DOS (POS units)'
+
+		perspectiveMeasure 'DC DOS Avg (POS $)'
+
+		perspectiveMeasure 'DC DOS Avg (POS units)'
+
+		perspectiveMeasure 'DC DOS Sum (POS $)'
+
+		perspectiveMeasure 'Delivery $ Sales'
+
+		perspectiveMeasure 'Delivery $ Sales % Chg'
+
+		perspectiveMeasure 'Delivery $ Sales CYA'
+
+		perspectiveMeasure 'Delivery $ Sales IYA'
+
+		perspectiveMeasure 'Delivery $ Sales YA'
+
+		perspectiveMeasure 'Delivery Unit Sales'
+
+		perspectiveMeasure 'Delivery Unit Sales % Chg'
+
+		perspectiveMeasure 'Delivery Unit Sales CYA'
+
+		perspectiveMeasure 'Delivery Unit Sales IYA'
+
+		perspectiveMeasure 'Delivery Unit Sales YA'
+
+		perspectiveMeasure 'Delivery Volume Sales'
+
+		perspectiveMeasure 'Delivery Volume Sales % Chg'
+
+		perspectiveMeasure 'Delivery Volume Sales CYA'
+
+		perspectiveMeasure 'Delivery Volume Sales IYA'
+
+		perspectiveMeasure 'Delivery Volume Sales YA'
+
+		perspectiveMeasure 'Digital $ Sales'
+
+		perspectiveMeasure 'Digital $ Sales % Chg'
+
+		perspectiveMeasure 'Digital $ Sales CYA'
+
+		perspectiveMeasure 'Digital $ Sales IYA'
+
+		perspectiveMeasure 'Digital $ Sales YA'
+
+		perspectiveMeasure 'Digital %'
+
+		perspectiveMeasure 'Digital % CYA'
+
+		perspectiveMeasure 'Digital % YA'
+
+		perspectiveMeasure 'Digital Unit Sales'
+
+		perspectiveMeasure 'Digital Unit Sales % Chg'
+
+		perspectiveMeasure 'Digital Unit Sales CYA'
+
+		perspectiveMeasure 'Digital Unit Sales IYA'
+
+		perspectiveMeasure 'Digital Unit Sales YA'
+
+		perspectiveMeasure 'Digital Volume Sales'
+
+		perspectiveMeasure 'Digital Volume Sales  % Chg'
+
+		perspectiveMeasure 'Digital Volume Sales CYA'
+
+		perspectiveMeasure 'Digital Volume Sales IYA'
+
+		perspectiveMeasure 'Digital Volume Sales YA'
+
+		perspectiveMeasure ELIG_Clearance
+
+		perspectiveMeasure 'ELIG_Clearance Rate'
+
+		perspectiveMeasure ELIG_Compliance
+
+		perspectiveMeasure 'ELIG_Compliance Rate'
+
+		perspectiveMeasure 'ELIG_Missing Aisle Location'
+
+		perspectiveMeasure 'ELIG_Missing Aisle Location Rate'
+
+		perspectiveMeasure 'ELIG_Other - Not Eligible'
+
+		perspectiveMeasure 'ELIG_Other - Not Eligible Rate'
+
+		perspectiveMeasure ELIG_Seasonal
+
+		perspectiveMeasure 'ELIG_Seasonal Rate'
+
+		perspectiveMeasure 'ELIG_Store Capability'
+
+		perspectiveMeasure 'ELIG_Store Capability Rate'
+
+		perspectiveMeasure Eligible
+
+		perspectiveMeasure 'Eligible Rate'
+
+		perspectiveMeasure 'FC DOH (POS $)'
+
+		perspectiveMeasure 'FC DOH (POS $) YA'
+
+		perspectiveMeasure 'FC DOH (POS SU)'
+
+		perspectiveMeasure 'FC DOH (POS SU) YA'
+
+		perspectiveMeasure 'FC DOH (POS units)'
+
+		perspectiveMeasure 'FC DOH (POS units) YA'
+
+		perspectiveMeasure 'FC DOH Avg (POS $)'
+
+		perspectiveMeasure 'FC DOH Avg (POS $) YA'
+
+		perspectiveMeasure 'FC DOH Avg (POS SU)'
+
+		perspectiveMeasure 'FC DOH Avg (POS SU) YA'
+
+		perspectiveMeasure 'FC DOH Avg (POS units)'
+
+		perspectiveMeasure 'FC DOH Avg (POS units) YA'
+
+		perspectiveMeasure 'FC DOH Sum (POS $)'
+
+		perspectiveMeasure 'FC DOH Sum (POS $) YA'
+
+		perspectiveMeasure 'FC Instock %'
+
+		perspectiveMeasure 'FC Instock Denominator'
+
+		perspectiveMeasure 'FC Instock Forecast Units'
+
+		perspectiveMeasure 'FC Instock Numerator'
+
+		perspectiveMeasure 'FC Instock Units On Hand'
+
+		perspectiveMeasure 'First Time Pick Denominator'
+
+		perspectiveMeasure 'First Time Pick Denominator YA'
+
+		perspectiveMeasure 'First Time Pick Numerator (Qty)'
+
+		perspectiveMeasure 'First Time Pick Numerator (Qty) YA'
+
+		perspectiveMeasure 'First Time Pick Rate'
+
+		perspectiveMeasure 'First Time Pick Rate YA'
+
+		perspectiveMeasure 'Home Office Price'
+
+		perspectiveMeasure 'Nil Pick Denominator'
+
+		perspectiveMeasure 'Nil Pick Denominator YA'
+
+		perspectiveMeasure 'Nil Pick Numerator (Qty)'
+
+		perspectiveMeasure 'Nil Pick Numerator (Qty) YA'
+
+		perspectiveMeasure 'Nil Pick Qty'
+
+		perspectiveMeasure 'Nil Pick Rate'
+
+		perspectiveMeasure 'Nil Pick Rate YA'
+
+		perspectiveMeasure 'Not Available'
+
+		perspectiveMeasure 'Not Available Rate'
+
+		perspectiveMeasure 'Not Eligible'
+
+		perspectiveMeasure 'Not Eligible Rate'
+
+		perspectiveMeasure 'Not Published'
+
+		perspectiveMeasure 'Not Published Rate'
+
+		perspectiveMeasure 'Not Transactable'
+
+		perspectiveMeasure 'Not Transactable Rate'
+
+		perspectiveMeasure 'Pickup $ Sales'
+
+		perspectiveMeasure 'Pickup $ Sales % Chg'
+
+		perspectiveMeasure 'Pickup $ Sales CYA'
+
+		perspectiveMeasure 'Pickup $ Sales IYA'
+
+		perspectiveMeasure 'Pickup $ Sales YA'
+
+		perspectiveMeasure 'Pickup Unit Sales'
+
+		perspectiveMeasure 'Pickup Unit Sales % Chg'
+
+		perspectiveMeasure 'Pickup Unit Sales CYA'
+
+		perspectiveMeasure 'Pickup Unit Sales IYA'
+
+		perspectiveMeasure 'Pickup Unit Sales YA'
+
+		perspectiveMeasure 'Pickup Volume Sales'
+
+		perspectiveMeasure 'Pickup Volume Sales % Chg'
+
+		perspectiveMeasure 'Pickup Volume Sales CYA'
+
+		perspectiveMeasure 'Pickup Volume Sales IYA'
+
+		perspectiveMeasure 'Pickup Volume Sales YA'
+
+		perspectiveMeasure 'POS $ Sales'
+
+		perspectiveMeasure 'POS $ Sales % Chg'
+
+		perspectiveMeasure 'POS $ Sales CYA'
+
+		perspectiveMeasure 'POS $ Sales IYA'
+
+		perspectiveMeasure 'POS $ Sales YA'
+
+		perspectiveMeasure 'POS Unit Sales'
+
+		perspectiveMeasure 'POS Unit Sales % Chg'
+
+		perspectiveMeasure 'POS Unit Sales CYA'
+
+		perspectiveMeasure 'POS Unit Sales IYA'
+
+		perspectiveMeasure 'POS Unit Sales YA'
+
+		perspectiveMeasure 'POS Volume Sales'
+
+		perspectiveMeasure 'POS Volume Sales % Chg'
+
+		perspectiveMeasure 'POS Volume Sales CYA'
+
+		perspectiveMeasure 'POS Volume Sales IYA'
+
+		perspectiveMeasure 'POS Volume Sales YA'
+
+		perspectiveMeasure 'Post Sub Denominator'
+
+		perspectiveMeasure 'Post Sub Denominator YA'
+
+		perspectiveMeasure 'Post Sub Numerator (Qty)'
+
+		perspectiveMeasure 'Post Sub Numerator (Qty) YA'
+
+		perspectiveMeasure 'Post Sub Qty'
+
+		perspectiveMeasure 'Post Sub Rate'
+
+		perspectiveMeasure 'Post Sub Rate YA'
+
+		perspectiveMeasure 'Pre Sub Denominator'
+
+		perspectiveMeasure 'Pre Sub Denominator YA'
+
+		perspectiveMeasure 'Pre Sub Numerator (Qty)'
+
+		perspectiveMeasure 'Pre Sub Numerator (Qty) YA'
+
+		perspectiveMeasure 'Pre Sub Rate'
+
+		perspectiveMeasure 'Pre Sub Rate YA'
+
+		perspectiveMeasure 'PUB_Date Range'
+
+		perspectiveMeasure 'PUB_Date Range Rate'
+
+		perspectiveMeasure 'PUB_Do Not Display'
+
+		perspectiveMeasure 'PUB_Do Not Display Rate'
+
+		perspectiveMeasure 'PUB_Forcibly Unpublished'
+
+		perspectiveMeasure 'PUB_Forcibly Unpublished Rate'
+
+		perspectiveMeasure 'PUB_Item Setup'
+
+		perspectiveMeasure 'PUB_Item Setup Rate'
+
+		perspectiveMeasure 'PUB_Iventory Related'
+
+		perspectiveMeasure 'PUB_Iventory Related Rate'
+
+		perspectiveMeasure 'PUB_Missing Dimension'
+
+		perspectiveMeasure 'PUB_Missing Dimension Rate'
+
+		perspectiveMeasure 'PUB_Missing Image'
+
+		perspectiveMeasure 'PUB_Missing Image Rate'
+
+		perspectiveMeasure 'PUB_No Active Distributor'
+
+		perspectiveMeasure 'PUB_No Active Distributor Rate'
+
+		perspectiveMeasure 'PUB_Other - Not Published'
+
+		perspectiveMeasure 'PUB_Other - Not Published Rate'
+
+		perspectiveMeasure PUB_Prohibited
+
+		perspectiveMeasure 'PUB_Prohibited Rate'
+
+		perspectiveMeasure Published
+
+		perspectiveMeasure 'Published Rate'
+
+		perspectiveMeasure 'Quality Hold Units Avg FC'
+
+		perspectiveMeasure 'Quality Hold Units FC'
+
+		perspectiveMeasure 'Quality Hold Units FC Avg'
+
+		perspectiveMeasure 'Quality Hold Units FC Avg IYA'
+
+		perspectiveMeasure 'Quality Hold Units FC Avg YA'
+
+		perspectiveMeasure 'Quality Hold Units FC IYA'
+
+		perspectiveMeasure 'Quality Hold Units FC YA'
+
+		perspectiveMeasure 'Receipts in Progress Units FC'
+
+		perspectiveMeasure 'Receipts in Progress Units FC Avg'
+
+		perspectiveMeasure 'Receipts in Progress Units FC Avg IYA'
+
+		perspectiveMeasure 'Receipts in Progress Units FC Avg YA'
+
+		perspectiveMeasure 'Receipts in Progress Units FC IYA'
+
+		perspectiveMeasure 'Receipts in Progress Units FC YA'
+
+		perspectiveMeasure 'S2H $ Sales'
+
+		perspectiveMeasure 'S2H $ Sales % Chg'
+
+		perspectiveMeasure 'S2H $ Sales CYA'
+
+		perspectiveMeasure 'S2H $ Sales IYA'
+
+		perspectiveMeasure 'S2H $ Sales YA'
+
+		perspectiveMeasure 'S2H Unit Sales'
+
+		perspectiveMeasure 'S2H Unit Sales % Chg'
+
+		perspectiveMeasure 'S2H Unit Sales CYA'
+
+		perspectiveMeasure 'S2H Unit Sales IYA'
+
+		perspectiveMeasure 'S2H Unit Sales YA'
+
+		perspectiveMeasure 'S2H Volume Sales'
+
+		perspectiveMeasure 'S2H Volume Sales % Chg'
+
+		perspectiveMeasure 'S2H Volume Sales CYA'
+
+		perspectiveMeasure 'S2H Volume Sales IYA'
+
+		perspectiveMeasure 'S2H Volume Sales YA'
+
+		perspectiveMeasure 'S2S $ Sales'
+
+		perspectiveMeasure 'S2S $ Sales % Chg'
+
+		perspectiveMeasure 'S2S $ Sales CYA'
+
+		perspectiveMeasure 'S2S $ Sales IYA'
+
+		perspectiveMeasure 'S2S $ Sales YA'
+
+		perspectiveMeasure 'S2S Unit Sales'
+
+		perspectiveMeasure 'S2S Unit Sales % Chg'
+
+		perspectiveMeasure 'S2S Unit Sales CYA'
+
+		perspectiveMeasure 'S2S Unit Sales IYA'
+
+		perspectiveMeasure 'S2S Unit Sales YA'
+
+		perspectiveMeasure 'S2S Volume Sales'
+
+		perspectiveMeasure 'S2S Volume Sales % Chg'
+
+		perspectiveMeasure 'S2S Volume Sales CYA'
+
+		perspectiveMeasure 'S2S Volume Sales IYA'
+
+		perspectiveMeasure 'S2S Volume Sales YA'
+
+		perspectiveMeasure 'Scheduled Nil Pick Denominator'
+
+		perspectiveMeasure 'Scheduled Nil Pick Denominator YA'
+
+		perspectiveMeasure 'Scheduled Nil Pick Numerator (Qty)'
+
+		perspectiveMeasure 'Scheduled Nil Pick Numerator (Qty) YA'
+
+		perspectiveMeasure 'Scheduled Nil Pick Rate'
+
+		perspectiveMeasure 'Scheduled Nil Pick Rate YA'
+
+		perspectiveMeasure 'Selling Distribution Points'
+
+		perspectiveMeasure 'Selling Distribution Points YA'
+
+		perspectiveMeasure 'SFS $ Sales'
+
+		perspectiveMeasure 'SFS $ Sales % Chg'
+
+		perspectiveMeasure 'SFS $ Sales CYA'
+
+		perspectiveMeasure 'SFS $ Sales IYA'
+
+		perspectiveMeasure 'SFS $ Sales YA'
+
+		perspectiveMeasure 'SFS Unit Sales'
+
+		perspectiveMeasure 'SFS Unit Sales % Chg'
+
+		perspectiveMeasure 'SFS Unit Sales CYA'
+
+		perspectiveMeasure 'SFS Unit Sales IYA'
+
+		perspectiveMeasure 'SFS Unit Sales YA'
+
+		perspectiveMeasure 'SFS Volume Sales'
+
+		perspectiveMeasure 'SFS Volume Sales % Chg'
+
+		perspectiveMeasure 'SFS Volume Sales CYA'
+
+		perspectiveMeasure 'SFS Volume Sales IYA'
+
+		perspectiveMeasure 'SFS Volume Sales YA'
+
+		perspectiveMeasure 'Shipped Based GMV Amount'
+
+		perspectiveMeasure 'Shipped Based GMV Amount % Chg'
+
+		perspectiveMeasure 'Shipped Based GMV Amount CYA'
+
+		perspectiveMeasure 'Shipped Based GMV Amount IYA'
+
+		perspectiveMeasure 'Shipped Based GMV Amount YA'
+
+		perspectiveMeasure 'Shipped Based Net Sales Amount'
+
+		perspectiveMeasure 'Shipped Based Net Sales Amount % Chg'
+
+		perspectiveMeasure 'Shipped Based Net Sales Amount CYA'
+
+		perspectiveMeasure 'Shipped Based Net Sales Amount IYA'
+
+		perspectiveMeasure 'Shipped Based Net Sales Amount YA'
+
+		perspectiveMeasure 'Shipped Based Quantity'
+
+		perspectiveMeasure 'Shipped Based Quantity % Chg'
+
+		perspectiveMeasure 'Shipped Based Quantity CYA'
+
+		perspectiveMeasure 'Shipped Based Quantity IYA'
+
+		perspectiveMeasure 'Shipped Based Quantity YA'
+
+		perspectiveMeasure 'Store $ Allocated In Warehouse'
+
+		perspectiveMeasure 'Store $ Allocated In Warehouse Avg'
+
+		perspectiveMeasure 'Store $ Allocated In Warehouse Avg IYA'
+
+		perspectiveMeasure 'Store $ Allocated In Warehouse Avg YA'
+
+		perspectiveMeasure 'Store $ Allocated In Warehouse Current'
+
+		perspectiveMeasure 'Store $ Allocated In Warehouse IYA'
+
+		perspectiveMeasure 'Store $ Allocated In Warehouse Sum'
+
+		perspectiveMeasure 'Store $ Allocated In Warehouse YA'
+
+		perspectiveMeasure 'Store $ In Transit'
+
+		perspectiveMeasure 'Store $ In Transit Avg'
+
+		perspectiveMeasure 'Store $ In Transit Avg IYA'
+
+		perspectiveMeasure 'Store $ In Transit Avg YA'
+
+		perspectiveMeasure 'Store $ In Transit Current'
+
+		perspectiveMeasure 'Store $ In Transit IYA'
+
+		perspectiveMeasure 'Store $ In Transit Sum'
+
+		perspectiveMeasure 'Store $ In Transit YA'
+
+		perspectiveMeasure 'Store $ On Hand'
+
+		perspectiveMeasure 'Store $ On Hand Avg'
+
+		perspectiveMeasure 'Store $ On Hand Avg IYA'
+
+		perspectiveMeasure 'Store $ On Hand Avg YA'
+
+		perspectiveMeasure 'Store $ On Hand Current'
+
+		perspectiveMeasure 'Store $ On Hand IYA'
+
+		perspectiveMeasure 'Store $ On Hand Sum'
+
+		perspectiveMeasure 'Store $ On Hand YA'
+
+		perspectiveMeasure 'Store $ On Order'
+
+		perspectiveMeasure 'Store $ On Order Avg'
+
+		perspectiveMeasure 'Store $ On Order Avg IYA'
+
+		perspectiveMeasure 'Store $ On Order Avg YA'
+
+		perspectiveMeasure 'Store $ On Order Current'
+
+		perspectiveMeasure 'Store $ On Order IYA'
+
+		perspectiveMeasure 'Store $ On Order Sum'
+
+		perspectiveMeasure 'Store $ On Order YA'
+
+		perspectiveMeasure 'Store $ Received'
+
+		perspectiveMeasure 'Store $ Received IYA'
+
+		perspectiveMeasure 'Store $ Received YA'
+
+		perspectiveMeasure 'Store Turns (POS $)'
+
+		perspectiveMeasure 'Store Turns (POS $) YA'
+
+		perspectiveMeasure 'Store Turns (POS Units)'
+
+		perspectiveMeasure 'Store Turns (POS Units) YA'
+
+		perspectiveMeasure 'Store Turns Avg (POS $)'
+
+		perspectiveMeasure 'Store Turns Avg (POS $) YA'
+
+		perspectiveMeasure 'Store Turns Avg (POS Units)'
+
+		perspectiveMeasure 'Store Turns Avg (POS Units) YA'
+
+		perspectiveMeasure 'Store Units Allocated In Warehouse'
+
+		perspectiveMeasure 'Store Units Allocated In Warehouse Avg'
+
+		perspectiveMeasure 'Store Units Allocated In Warehouse Avg IYA'
+
+		perspectiveMeasure 'Store Units Allocated In Warehouse Avg YA'
+
+		perspectiveMeasure 'Store Units Allocated In Warehouse Current'
+
+		perspectiveMeasure 'Store Units Allocated In Warehouse IYA'
+
+		perspectiveMeasure 'Store Units Allocated In Warehouse YA'
+
+		perspectiveMeasure 'Store Units In Transit'
+
+		perspectiveMeasure 'Store Units In Transit Avg'
+
+		perspectiveMeasure 'Store Units In Transit Avg IYA'
+
+		perspectiveMeasure 'Store Units In Transit Avg YA'
+
+		perspectiveMeasure 'Store Units In Transit Current'
+
+		perspectiveMeasure 'Store Units In Transit IYA'
+
+		perspectiveMeasure 'Store Units In Transit YA'
+
+		perspectiveMeasure 'Store Units On Hand'
+
+		perspectiveMeasure 'Store Units On Hand Avg'
+
+		perspectiveMeasure 'Store Units On Hand Avg IYA'
+
+		perspectiveMeasure 'Store Units On Hand Avg YA'
+
+		perspectiveMeasure 'Store Units On Hand Current'
+
+		perspectiveMeasure 'Store Units On Hand IYA'
+
+		perspectiveMeasure 'Store Units On Hand Max'
+
+		perspectiveMeasure 'Store Units On Hand Max IYA'
+
+		perspectiveMeasure 'Store Units On Hand Max YA'
+
+		perspectiveMeasure 'Store Units On Hand Min'
+
+		perspectiveMeasure 'Store Units On Hand Min IYA'
+
+		perspectiveMeasure 'Store Units On Hand Min YA'
+
+		perspectiveMeasure 'Store Units On Hand YA'
+
+		perspectiveMeasure 'Store Units On Order'
+
+		perspectiveMeasure 'Store Units On Order Avg'
+
+		perspectiveMeasure 'Store Units On Order Avg IYA'
+
+		perspectiveMeasure 'Store Units On Order Avg YA'
+
+		perspectiveMeasure 'Store Units On Order Current'
+
+		perspectiveMeasure 'Store Units On Order IYA'
+
+		perspectiveMeasure 'Store Units On Order YA'
+
+		perspectiveMeasure 'Store Units Pipeline'
+
+		perspectiveMeasure 'Store Units Pipeline % Chg'
+
+		perspectiveMeasure 'Store Units Pipeline Avg'
+
+		perspectiveMeasure 'Store Units Pipeline Avg % Chg'
+
+		perspectiveMeasure 'Store Units Pipeline Avg CYA'
+
+		perspectiveMeasure 'Store Units Pipeline Avg IYA'
+
+		perspectiveMeasure 'Store Units Pipeline Avg YA'
+
+		perspectiveMeasure 'Store Units Pipeline Current'
+
+		perspectiveMeasure 'Store Units Pipeline CYA'
+
+		perspectiveMeasure 'Store Units Pipeline IYA'
+
+		perspectiveMeasure 'Store Units Pipeline YA'
+
+		perspectiveMeasure 'Store Units Received'
+
+		perspectiveMeasure 'Store Units Received IYA'
+
+		perspectiveMeasure 'Store Units Received YA'
+
+		perspectiveMeasure 'Store Volume Allocated In Warehouse'
+
+		perspectiveMeasure 'Store Volume Allocated In Warehouse Avg'
+
+		perspectiveMeasure 'Store Volume Allocated In Warehouse Avg IYA'
+
+		perspectiveMeasure 'Store Volume Allocated In Warehouse Avg YA'
+
+		perspectiveMeasure 'Store Volume Allocated In Warehouse Current'
+
+		perspectiveMeasure 'Store Volume Allocated In Warehouse IYA'
+
+		perspectiveMeasure 'Store Volume Allocated In Warehouse YA'
+
+		perspectiveMeasure 'Store Volume In Transit'
+
+		perspectiveMeasure 'Store Volume In Transit Avg'
+
+		perspectiveMeasure 'Store Volume In Transit Avg IYA'
+
+		perspectiveMeasure 'Store Volume In Transit Avg YA'
+
+		perspectiveMeasure 'Store Volume In Transit Current'
+
+		perspectiveMeasure 'Store Volume In Transit IYA'
+
+		perspectiveMeasure 'Store Volume In Transit YA'
+
+		perspectiveMeasure 'Store Volume On Hand'
+
+		perspectiveMeasure 'Store Volume On Hand Avg'
+
+		perspectiveMeasure 'Store Volume On Hand Avg IYA'
+
+		perspectiveMeasure 'Store Volume On Hand Avg YA'
+
+		perspectiveMeasure 'Store Volume On Hand Current'
+
+		perspectiveMeasure 'Store Volume On Hand IYA'
+
+		perspectiveMeasure 'Store Volume On Hand YA'
+
+		perspectiveMeasure 'Store Volume On Order'
+
+		perspectiveMeasure 'Store Volume On Order Avg'
+
+		perspectiveMeasure 'Store Volume On Order Avg IYA'
+
+		perspectiveMeasure 'Store Volume On Order Avg YA'
+
+		perspectiveMeasure 'Store Volume On Order Current'
+
+		perspectiveMeasure 'Store Volume On Order IYA'
+
+		perspectiveMeasure 'Store Volume On Order YA'
+
+		perspectiveMeasure 'Store Volume Pipeline'
+
+		perspectiveMeasure 'Store Volume Pipeline Avg'
+
+		perspectiveMeasure 'Store Volume Pipeline Avg IYA'
+
+		perspectiveMeasure 'Store Volume Pipeline Avg YA'
+
+		perspectiveMeasure 'Store Volume Pipeline Current'
+
+		perspectiveMeasure 'Store Volume Pipeline IYA'
+
+		perspectiveMeasure 'Store Volume Pipeline YA'
+
+		perspectiveMeasure 'Str DOH (POS $)'
+
+		perspectiveMeasure 'Str DOH (POS $) YA'
+
+		perspectiveMeasure 'Str DOH (POS units)'
+
+		perspectiveMeasure 'Str DOH (POS units) YA'
+
+		perspectiveMeasure 'Str DOH Avg (POS $)'
+
+		perspectiveMeasure 'Str DOH Avg (POS $) YA'
+
+		perspectiveMeasure 'Str DOH Avg (POS units)'
+
+		perspectiveMeasure 'Str DOH Avg (POS units) YA'
+
+		perspectiveMeasure 'Str DOH Sum (POS $)'
+
+		perspectiveMeasure 'Str DOH Sum (POS $) YA'
+
+		perspectiveMeasure 'Str DOO (POS $)'
+
+		perspectiveMeasure 'Str DOO (POS units)'
+
+		perspectiveMeasure 'Str DOO Avg (POS $)'
+
+		perspectiveMeasure 'Str DOO Avg (POS units)'
+
+		perspectiveMeasure 'Str DOO Sum (POS $)'
+
+		perspectiveMeasure 'Str DOS (POS $)'
+
+		perspectiveMeasure 'Str DOS (POS units)'
+
+		perspectiveMeasure 'Str DOS Avg (POS $)'
+
+		perspectiveMeasure 'Str DOS Avg (POS units)'
+
+		perspectiveMeasure 'Str DOS Sum (POS $)'
+
+		perspectiveMeasure 'Supply Chain $ On Hand'
+
+		perspectiveMeasure 'Supply Chain $ On Hand (inc Transit and Alloc)'
+
+		perspectiveMeasure 'Supply Chain $ On Hand (inc Transit and Alloc) IYA'
+
+		perspectiveMeasure 'Supply Chain $ On Hand (inc Transit and Alloc) YA'
+
+		perspectiveMeasure 'Supply Chain $ On Hand Avg'
+
+		perspectiveMeasure 'Supply Chain $ On Hand Avg (inc Transit and Alloc)'
+
+		perspectiveMeasure 'Supply Chain $ On Hand Avg (inc Transit and Alloc) IYA'
+
+		perspectiveMeasure 'Supply Chain $ On Hand Avg (inc Transit and Alloc) YA'
+
+		perspectiveMeasure 'Supply Chain $ On Hand Avg IYA'
+
+		perspectiveMeasure 'Supply Chain $ On Hand Avg YA'
+
+		perspectiveMeasure 'Supply Chain $ On Hand IYA'
+
+		perspectiveMeasure 'Supply Chain $ On Hand Sum'
+
+		perspectiveMeasure 'Supply Chain $ On Hand Sum YA'
+
+		perspectiveMeasure 'Supply Chain $ On Hand YA'
+
+		perspectiveMeasure 'Supply Chain $ Total Inventory'
+
+		perspectiveMeasure 'Supply Chain $ Total Inventory Avg'
+
+		perspectiveMeasure 'Supply Chain $ Total Inventory Sum'
+
+		perspectiveMeasure 'Supply Chain $ Total Inventory Sum IYA'
+
+		perspectiveMeasure 'Supply Chain $ Total Inventory Sum YA'
+
+		perspectiveMeasure 'Supply Chain $ Total Pipeline (excl On Order)'
+
+		perspectiveMeasure 'Supply Chain $ Total Pipeline (excl On Order) IYA'
+
+		perspectiveMeasure 'Supply Chain $ Total Pipeline (excl On Order) YA'
+
+		perspectiveMeasure 'Supply Chain $ Total Pipeline Avg (excl On Order)'
+
+		perspectiveMeasure 'Supply Chain $ Total Pipeline Avg (excl On Order) IYA'
+
+		perspectiveMeasure 'Supply Chain $ Total Pipeline Avg (excl On Order) YA'
+
+		perspectiveMeasure 'Supply Chain $ Total Pipeline Sum (excl On Order)'
+
+		perspectiveMeasure 'Supply Chain $ Total Pipeline Sum (excl On Order) IYA'
+
+		perspectiveMeasure 'Supply Chain $ Total Pipeline Sum (excl On Order) YA'
+
+		perspectiveMeasure 'Supply Chain SU On Hand'
+
+		perspectiveMeasure 'Supply Chain SU On Hand (inc Transit and Alloc)'
+
+		perspectiveMeasure 'Supply Chain SU On Hand (inc Transit and Alloc) IYA'
+
+		perspectiveMeasure 'Supply Chain SU On Hand (inc Transit and Alloc) YA'
+
+		perspectiveMeasure 'Supply Chain SU On Hand IYA'
+
+		perspectiveMeasure 'Supply Chain SU On Hand YA'
+
+		perspectiveMeasure 'Supply Chain SU Total Inventory'
+
+		perspectiveMeasure 'Supply Chain SU Total Pipeline (excl On Order)'
+
+		perspectiveMeasure 'Supply Chain SU Total Pipeline (excl On Order) IYA'
+
+		perspectiveMeasure 'Supply Chain SU Total Pipeline (excl On Order) YA'
+
+		perspectiveMeasure 'Supply Chain SU Total Pipeline Avg (excl On Order)'
+
+		perspectiveMeasure 'Supply Chain SU Total Pipeline Avg (excl On Order) IYA'
+
+		perspectiveMeasure 'Supply Chain SU Total Pipeline Avg (excl On Order) YA'
+
+		perspectiveMeasure 'Supply Chain Units On Hand'
+
+		perspectiveMeasure 'Supply Chain Units On Hand (inc Transit and Alloc)'
+
+		perspectiveMeasure 'Supply Chain Units On Hand (inc Transit and Alloc) IYA'
+
+		perspectiveMeasure 'Supply Chain Units On Hand (inc Transit and Alloc) YA'
+
+		perspectiveMeasure 'Supply Chain Units On Hand Avg'
+
+		perspectiveMeasure 'Supply Chain Units On Hand Avg (inc Transit and Alloc)'
+
+		perspectiveMeasure 'Supply Chain Units On Hand Avg (inc Transit and Alloc) IYA'
+
+		perspectiveMeasure 'Supply Chain Units On Hand Avg (inc Transit and Alloc) YA'
+
+		perspectiveMeasure 'Supply Chain Units On Hand Avg IYA'
+
+		perspectiveMeasure 'Supply Chain Units On Hand Avg YA'
+
+		perspectiveMeasure 'Supply Chain Units On Hand IYA'
+
+		perspectiveMeasure 'Supply Chain Units On Hand YA'
+
+		perspectiveMeasure 'Supply Chain Units Total Inventory'
+
+		perspectiveMeasure 'Supply Chain Units Total Inventory Avg'
+
+		perspectiveMeasure 'Supply Chain Units Total Inventory Avg IYA'
+
+		perspectiveMeasure 'Supply Chain Units Total Inventory Avg YA'
+
+		perspectiveMeasure 'Supply Chain Units Total Pipeline (excl On Order)'
+
+		perspectiveMeasure 'Supply Chain Units Total Pipeline (excl On Order) IYA'
+
+		perspectiveMeasure 'Supply Chain Units Total Pipeline (excl On Order) YA'
+
+		perspectiveMeasure 'Supply Chain Units Total Pipeline Avg (excl On Order)'
+
+		perspectiveMeasure 'Supply Chain Units Total Pipeline Avg (excl On Order) IYA'
+
+		perspectiveMeasure 'Supply Chain Units Total Pipeline Avg (excl On Order) YA'
+
+		perspectiveMeasure 'Supply Chain Volume On Hand'
+
+		perspectiveMeasure 'Supply Chain Volume On Hand Avg'
+
+		perspectiveMeasure 'Supply Chain Volume On Hand Avg IYA'
+
+		perspectiveMeasure 'Supply Chain Volume On Hand Avg YA'
+
+		perspectiveMeasure 'Supply Chain Volume On Hand IYA'
+
+		perspectiveMeasure 'Supply Chain Volume On Hand YA'
+
+		perspectiveMeasure 'Total DOH (POS $)'
+
+		perspectiveMeasure 'Total DOH (POS $) YA'
+
+		perspectiveMeasure 'Total DOH (POS units)'
+
+		perspectiveMeasure 'Total DOH (POS units) YA'
+
+		perspectiveMeasure 'Total DOH Avg (POS $)'
+
+		perspectiveMeasure 'Total DOH Avg (POS $) YA'
+
+		perspectiveMeasure 'Total DOH Avg (POS units)'
+
+		perspectiveMeasure 'Total DOH Avg (POS units) YA'
+
+		perspectiveMeasure 'Total DOH Sum (POS $)'
+
+		perspectiveMeasure 'Total DOH Sum (POS $) YA'
+
+		perspectiveMeasure 'Total DOS (POS $)'
+
+		perspectiveMeasure 'Total DOS (POS $) YA'
+
+		perspectiveMeasure 'Total DOS (POS units)'
+
+		perspectiveMeasure 'Total DOS (POS units) YA'
+
+		perspectiveMeasure 'Total DOS Avg (POS $)'
+
+		perspectiveMeasure 'Total DOS Avg (POS $) YA'
+
+		perspectiveMeasure 'Total DOS Avg (POS units)'
+
+		perspectiveMeasure 'Total DOS Avg (POS units) YA'
+
+		perspectiveMeasure 'Total DOS Sum (POS $)'
+
+		perspectiveMeasure 'Total DOS w/o OO (POS $)'
+
+		perspectiveMeasure 'Total DOS w/o OO (POS $) YA'
+
+		perspectiveMeasure 'Total DOS w/o OO (POS units)'
+
+		perspectiveMeasure 'Total DOS w/o OO (POS units) YA'
+
+		perspectiveMeasure 'Total DOS w/o OO (POS Volume)'
+
+		perspectiveMeasure 'Total DOS w/o OO Avg (POS $)'
+
+		perspectiveMeasure 'Total DOS w/o OO Avg (POS $) YA'
+
+		perspectiveMeasure 'Total DOS w/o OO Avg (POS units)'
+
+		perspectiveMeasure 'Total DOS w/o OO Avg (POS units) YA'
+
+		perspectiveMeasure 'Total DOS w/o OO Sum (POS $)'
+
+		perspectiveMeasure 'Total FC $ On Hand'
+
+		perspectiveMeasure 'Total FC $ On Hand Avg'
+
+		perspectiveMeasure 'Total FC $ On Hand Avg IYA'
+
+		perspectiveMeasure 'Total FC $ On Hand Avg YA'
+
+		perspectiveMeasure 'Total FC $ On Hand Current'
+
+		perspectiveMeasure 'Total FC $ On Hand IYA'
+
+		perspectiveMeasure 'Total FC $ On Hand Sum'
+
+		perspectiveMeasure 'Total FC $ On Hand Sum IYA'
+
+		perspectiveMeasure 'Total FC $ On Hand Sum YA'
+
+		perspectiveMeasure 'Total FC $ On Hand YA'
+
+		perspectiveMeasure 'Total FC SU On Hand'
+
+		perspectiveMeasure 'Total FC SU On Hand Avg'
+
+		perspectiveMeasure 'Total FC SU On Hand Avg IYA'
+
+		perspectiveMeasure 'Total FC SU On Hand Avg YA'
+
+		perspectiveMeasure 'Total FC SU On Hand YA'
+
+		perspectiveMeasure 'Total FC Units On Hand'
+
+		perspectiveMeasure 'Total FC Units On Hand Avg'
+
+		perspectiveMeasure 'Total FC Units On Hand Avg IYA'
+
+		perspectiveMeasure 'Total FC Units On Hand Avg YA'
+
+		perspectiveMeasure 'Total FC Units On Hand Current'
+
+		perspectiveMeasure 'Total FC Units On Hand IYA'
+
+		perspectiveMeasure 'Total FC Units On Hand YA'
+
+		perspectiveMeasure 'Total Placed $'
+
+		perspectiveMeasure 'Total Placed $ IYA'
+
+		perspectiveMeasure 'Total Placed $ YA'
+
+		perspectiveMeasure 'Total Placed Units'
+
+		perspectiveMeasure 'Total Placed Units IYA'
+
+		perspectiveMeasure 'Total Placed Units YA'
+
+		perspectiveMeasure 'Traited Distribution Points'
+
+		perspectiveMeasure 'Traited Distribution Points % Chg'
+
+		perspectiveMeasure 'Traited Distribution Points Current'
+
+		perspectiveMeasure 'Traited Distribution Points IYA'
+
+		perspectiveMeasure 'Traited Distribution Points YA'
+
+		perspectiveMeasure 'Traited&Valid Distribution Points'
+
+		perspectiveMeasure 'Traited&Valid Distribution Points Current'
+
+		perspectiveMeasure 'Traited&Valid Distribution Points IYA'
+
+		perspectiveMeasure 'Traited&Valid Distribution Points YA'
+
+		perspectiveMeasure Transactable
+
+		perspectiveMeasure 'Transactable Rate'
+
+		perspectiveMeasure 'Unscheduled Nil Pick Denominator'
+
+		perspectiveMeasure 'Unscheduled Nil Pick Denominator YA'
+
+		perspectiveMeasure 'Unscheduled Nil Pick Numerator (Qty)'
+
+		perspectiveMeasure 'Unscheduled Nil Pick Numerator (Qty) YA'
+
+		perspectiveMeasure 'Unscheduled Nil Pick Rate'
+
+		perspectiveMeasure 'Unscheduled Nil Pick Rate YA'
+
+		perspectiveMeasure 'Valid Distribution Points'
+
+		perspectiveMeasure 'Valid Distribution Points Current'
+
+		perspectiveMeasure 'Valid Distribution Points IYA'
+
+		perspectiveMeasure 'Valid Distribution Points YA'
+
+		perspectiveMeasure 'Warehouse $ On Hand'
+
+		perspectiveMeasure 'Warehouse $ On Hand Avg'
+
+		perspectiveMeasure 'Warehouse $ On Hand Avg IYA'
+
+		perspectiveMeasure 'Warehouse $ On Hand Avg YA'
+
+		perspectiveMeasure 'Warehouse $ On Hand Current'
+
+		perspectiveMeasure 'Warehouse $ On Hand IYA'
+
+		perspectiveMeasure 'Warehouse $ On Hand Sum'
+
+		perspectiveMeasure 'Warehouse $ On Hand Sum IYA'
+
+		perspectiveMeasure 'Warehouse $ On Hand Sum YA'
+
+		perspectiveMeasure 'Warehouse $ On Hand YA'
+
+		perspectiveMeasure 'Warehouse $ Store On Order'
+
+		perspectiveMeasure 'Warehouse $ Store On Order Avg'
+
+		perspectiveMeasure 'Warehouse $ Store On Order Avg IYA'
+
+		perspectiveMeasure 'Warehouse $ Store On Order Avg YA'
+
+		perspectiveMeasure 'Warehouse $ Store On Order Current'
+
+		perspectiveMeasure 'Warehouse $ Store On Order IYA'
+
+		perspectiveMeasure 'Warehouse $ Store On Order YA'
+
+		perspectiveMeasure 'Warehouse $ Supplier On Order'
+
+		perspectiveMeasure 'Warehouse $ Supplier On Order Avg'
+
+		perspectiveMeasure 'Warehouse $ Supplier On Order Avg IYA'
+
+		perspectiveMeasure 'Warehouse $ Supplier On Order Avg YA'
+
+		perspectiveMeasure 'Warehouse $ Supplier On Order Current'
+
+		perspectiveMeasure 'Warehouse $ Supplier On Order IYA'
+
+		perspectiveMeasure 'Warehouse $ Supplier On Order YA'
+
+		perspectiveMeasure 'Warehouse Units On Hand'
+
+		perspectiveMeasure 'Warehouse Units On Hand Avg'
+
+		perspectiveMeasure 'Warehouse Units On Hand Avg IYA'
+
+		perspectiveMeasure 'Warehouse Units On Hand Avg YA'
+
+		perspectiveMeasure 'Warehouse Units On Hand Current'
+
+		perspectiveMeasure 'Warehouse Units On Hand IYA'
+
+		perspectiveMeasure 'Warehouse Units On Hand YA'
+
+		perspectiveMeasure 'Warehouse Units Out of Stock'
+
+		perspectiveMeasure 'Warehouse Units Out of Stock IYA'
+
+		perspectiveMeasure 'Warehouse Units Out of Stock YA'
+
+		perspectiveMeasure 'Warehouse Units Received'
+
+		perspectiveMeasure 'Warehouse Units Shipped to Store'
+
+		perspectiveMeasure 'Warehouse Units Shipped to Store IYA'
+
+		perspectiveMeasure 'Warehouse Units Shipped to Store YA'
+
+		perspectiveMeasure 'Warehouse Units Store On Order'
+
+		perspectiveMeasure 'Warehouse Units Store On Order Avg'
+
+		perspectiveMeasure 'Warehouse Units Store On Order Avg IYA'
+
+		perspectiveMeasure 'Warehouse Units Store On Order Avg YA'
+
+		perspectiveMeasure 'Warehouse Units Store On Order Current'
+
+		perspectiveMeasure 'Warehouse Units Store On Order IYA'
+
+		perspectiveMeasure 'Warehouse Units Store On Order YA'
+
+		perspectiveMeasure 'Warehouse Units Supplier On Order'
+
+		perspectiveMeasure 'Warehouse Units Supplier On Order Avg'
+
+		perspectiveMeasure 'Warehouse Units Supplier On Order Avg IYA'
+
+		perspectiveMeasure 'Warehouse Units Supplier On Order Avg YA'
+
+		perspectiveMeasure 'Warehouse Units Supplier On Order Current'
+
+		perspectiveMeasure 'Warehouse Units Supplier On Order IYA'
+
+		perspectiveMeasure 'Warehouse Units Supplier On Order YA'
+
+		perspectiveMeasure 'Warehouse Volume On Hand'
+
+		perspectiveMeasure 'Warehouse Volume On Hand Avg'
+
+		perspectiveMeasure 'Warehouse Volume On Hand Avg IYA'
+
+		perspectiveMeasure 'Warehouse Volume On Hand Avg YA'
+
+		perspectiveMeasure 'Warehouse Volume On Hand Current'
+
+		perspectiveMeasure 'Warehouse Volume On Hand IYA'
+
+		perspectiveMeasure 'Warehouse Volume On Hand YA'
+
+		perspectiveMeasure 'Warehouse Volume Store On Order Avg'
+
+		perspectiveMeasure 'Warehouse Volume Store On Order Avg IYA'
+
+		perspectiveMeasure 'Warehouse Volume Store On Order Avg YA'
+
+		perspectiveMeasure 'Warehouse Volume Supplier On Order Avg'
+
+		perspectiveMeasure 'Warehouse Volume Supplier On Order Avg IYA'
+
+		perspectiveMeasure 'Warehouse Volume Supplier On Order Avg YA'
+
+		perspectiveMeasure 'Warehouse Volume Supplier On Order Current'
+
+		perspectiveMeasure 'WM Mark Up and Mark Down %'
+
+		perspectiveMeasure 'WM Mark Up and Mark Down % CYA'
+
+		perspectiveMeasure 'WM Mark Up and Mark Down % IYA'
+
+		perspectiveMeasure 'WM Mark Up and Mark Down % YA'
+
+		perspectiveMeasure 'WM Mark Up Mark Down $'
+
+		perspectiveMeasure 'WM Mark Up Mark Down $ % Chg'
+
+		perspectiveMeasure 'WM Mark Up Mark Down $ CYA'
+
+		perspectiveMeasure 'WM Mark Up Mark Down $ IYA'
+
+		perspectiveMeasure 'WM Mark Up Mark Down $ YA'
+
+		perspectiveMeasure 'WM Mark Up Mark Down Unit Qty'
+
+		perspectiveMeasure 'WM Mark Up Mark Down Unit Qty % Chg'
+
+		perspectiveMeasure 'WM Mark Up Mark Down Unit Qty CYA'
+
+		perspectiveMeasure 'WM Mark Up Mark Down Unit Qty IYA'
+
+		perspectiveMeasure 'WM Mark Up Mark Down Unit Qty YA'
+
+		perspectiveMeasure 'WM Replen Distribution Points'
+
+		perspectiveMeasure 'WM Replen In Stock %'
+
+		perspectiveMeasure 'WM Replen In Stock % YA'
+
+		perspectiveMeasure 'WM Replen In Stock Count'
+
+		perspectiveMeasure 'WM Replen In Stock Count YA'
+
+		perspectiveMeasure 'WM Replen Out Of Stock %'
+
+		perspectiveMeasure 'WM Replen Out Of Stock % YA'
+
+		perspectiveMeasure 'WM Replen Out Of Stock Count'
+
+		perspectiveMeasure 'WM Replen Out Of Stock Count IYA'
+
+		perspectiveMeasure 'WM Replen Out Of Stock Count YA'
+
+		perspectiveMeasure 'WM Replen Total Store Item Count'
+
+		perspectiveMeasure 'WM Replen Total Store Item Count IYA'
+
+		perspectiveMeasure 'WM Replen Total Store Item Count YA'
+
+	perspectiveTable '00 Measures Custom'
+
+		perspectiveMeasure 'Digital AUR'
+
+		perspectiveMeasure 'Digital AUR % Chg'
+
+		perspectiveMeasure 'Digital AUR IYA'
+
+		perspectiveMeasure 'Digital AUR YA'
+
+	perspectiveTable '10 Data Provider'
+
+		perspectiveColumn 'Anti Trust Exclusion Rationale'
+
+		perspectiveColumn 'Anti Trust Flag'
+
+		perspectiveColumn 'Competitive Data Flag'
+
+		perspectiveColumn 'Customer Abbreviation'
+
+		perspectiveColumn 'Customer Icon URL'
+
+		perspectiveColumn 'Customer Last Complete Month'
+
+		perspectiveColumn 'Customer Last Complete Month End Date'
+
+		perspectiveColumn 'Customer Last Complete Week'
+
+		perspectiveColumn 'Customer Last Complete Week End Date'
+
+		perspectiveColumn 'Customer Last Partial Month'
+
+		perspectiveColumn 'Customer Last Partial Month End Date'
+
+		perspectiveColumn 'Customer Last Partial Week'
+
+		perspectiveColumn 'Customer Last Partial Week End Date'
+
+		perspectiveColumn 'Customer Logo URL'
+
+		perspectiveColumn 'Customer Name'
+
+		perspectiveColumn 'Customer Retailer Name'
+
+		perspectiveColumn data_provider_key
+
+		perspectiveColumn 'Date of most recent Data'
+
+		perspectiveColumn 'Date of most recent Store Inv Data'
+
+		perspectiveColumn 'Date of most recent Whse Inv Data'
+
+		perspectiveColumn 'Day Name of most recent Data'
+
+		perspectiveColumn 'Day Name of most recent Store Inv Data'
+
+		perspectiveColumn 'Day Name of most recent Whse Inv Data'
+
+		perspectiveColumn 'ISO Country Code'
+
+		perspectiveColumn 'ISO Country Number'
+
+		perspectiveColumn 'Market Last Complete Month'
+
+		perspectiveColumn 'Market Last Complete Month End Date'
+
+		perspectiveColumn 'Market Last Complete Week'
+
+		perspectiveColumn 'Market Last Complete Week End Date'
+
+		perspectiveColumn 'Market Last Partial Month'
+
+		perspectiveColumn 'Market Last Partial Month End Date'
+
+		perspectiveColumn 'Market Last Partial Week'
+
+		perspectiveColumn 'Market Last Partial Week End Date'
+
+		perspectiveColumn 'PG Std Area'
+
+		perspectiveColumn 'PG Std Country Group'
+
+		perspectiveColumn 'PG Std Country Name'
+
+		perspectiveColumn 'PG Std Region'
+
+		perspectiveColumn 'PG Std Reporting Group'
+
+		perspectiveColumn 'Product Completeness Type'
+
+		perspectiveColumn 'Purchase Order information available Flag'
+
+		perspectiveColumn 'Real Month Last Complete Month'
+
+		perspectiveColumn 'Real Month Last Complete Month End Date'
+
+		perspectiveColumn 'Real Month Last Partial Month'
+
+		perspectiveColumn 'Real Month Last Partial Month End Date'
+
+		perspectiveColumn 'Source System ID'
+
+		perspectiveColumn 'Standard Last Complete Month'
+
+		perspectiveColumn 'Standard Last Complete Month End Date'
+
+		perspectiveColumn 'Standard Last Complete Week'
+
+		perspectiveColumn 'Standard Last Complete Week End Date'
+
+		perspectiveColumn 'Standard Last Partial Month'
+
+		perspectiveColumn 'Standard Last Partial Month End Date'
+
+		perspectiveColumn 'Standard Last Partial Week'
+
+		perspectiveColumn 'Standard Last Partial Week End Date'
+
+		perspectiveColumn 'Store Inventory Available Flag'
+
+		perspectiveColumn 'Store-Warehouse Linking Strategy'
+
+		perspectiveColumn 'Values Include Sales Tax Flag'
+
+		perspectiveColumn 'Warehouse Inventory Available Flag'
+
+	perspectiveTable '20 Time'
+
+		perspectiveColumn '# of days in Month (445)'
+
+		perspectiveColumn '# of days in Month (Cust)'
+
+		perspectiveColumn '# of days in Month (Mkt)'
+
+		perspectiveColumn '# of days in Month (Real)'
+
+		perspectiveColumn '# of days in Quarter (445)'
+
+		perspectiveColumn '# of days in Quarter (Cust)'
+
+		perspectiveColumn '# of days in Quarter (Mkt)'
+
+		perspectiveColumn '# of days in Quarter (Real)'
+
+		perspectiveColumn '# of days in Week (445)'
+
+		perspectiveColumn '# of days in Week (Cust)'
+
+		perspectiveColumn '# of days in Week (Mkt)'
+
+		perspectiveColumn '# of days in Year (445)'
+
+		perspectiveColumn '# of days in Year (Cust)'
+
+		perspectiveColumn '# of days in Year (Mkt)'
+
+		perspectiveColumn '# of days in Year (Real)'
+
+		perspectiveColumn 'Cal Month (Cust)'
+
+		perspectiveColumn 'Cal Month (Mkt)'
+
+		perspectiveColumn 'Cal Quarter (Cust)'
+
+		perspectiveColumn 'Cal Quarter (Mkt)'
+
+		perspectiveColumn 'Cal Week (Cust)'
+
+		perspectiveColumn 'Cal Week (Mkt)'
+
+		perspectiveColumn 'Cal Year (Cust)'
+
+		perspectiveColumn 'Cal Year (Mkt)'
+
+		perspectiveColumn 'Cal Year Order Name (Cust)'
+
+		perspectiveColumn 'Cal Year Order Name (Mkt)'
+
+		perspectiveColumn 'Customer Name (Time)'
+
+		perspectiveColumn 'Day (445)'
+
+		perspectiveColumn 'Day (Cust)'
+
+		perspectiveColumn 'Day (Mkt)'
+
+		perspectiveColumn 'Day (Real)'
+
+		perspectiveColumn 'Day Date (445)'
+
+		perspectiveColumn 'Day Date (Cust)'
+
+		perspectiveColumn 'Day Date (Mkt)'
+
+		perspectiveColumn 'Day Date (Real)'
+
+		perspectiveColumn 'Day of Month (445)'
+
+		perspectiveColumn 'Day of Month (Cust)'
+
+		perspectiveColumn 'Day of Month (Mkt)'
+
+		perspectiveColumn 'Day of Month (Real)'
+
+		perspectiveColumn 'Day of Quarter (445)'
+
+		perspectiveColumn 'Day of Quarter (Cust)'
+
+		perspectiveColumn 'Day of Quarter (Mkt)'
+
+		perspectiveColumn 'Day of Quarter (Real)'
+
+		perspectiveColumn 'Day of Week (445)'
+
+		perspectiveColumn 'Day of Week (Cust)'
+
+		perspectiveColumn 'Day of Week (Mkt)'
+
+		perspectiveColumn 'Day of Year (445)'
+
+		perspectiveColumn 'Day of Year (Cust)'
+
+		perspectiveColumn 'Day of Year (Mkt)'
+
+		perspectiveColumn 'Day of Year (Real)'
+
+		perspectiveColumn 'Day Order (445)'
+
+		perspectiveColumn 'Day Order (Cust)'
+
+		perspectiveColumn 'Day Order (Mkt)'
+
+		perspectiveColumn 'Day Order (Real)'
+
+		perspectiveColumn day_date
+
+		perspectiveColumn day_date_364
+
+		perspectiveColumn day_date_365
+
+		perspectiveColumn dp_time_key
+
+		perspectiveColumn dp_time_key_364
+
+		perspectiveColumn dp_time_key_365
+
+		perspectiveColumn 'Month (445)'
+
+		perspectiveColumn 'Month (Cust)'
+
+		perspectiveColumn 'Month (Mkt)'
+
+		perspectiveColumn 'Month (Real)'
+
+		perspectiveColumn 'Month Abbr (445)'
+
+		perspectiveColumn 'Month Abbr (Cust)'
+
+		perspectiveColumn 'Month Abbr (Mkt)'
+
+		perspectiveColumn 'Month Abbr (Real)'
+
+		perspectiveColumn 'Month End Date (445)'
+
+		perspectiveColumn 'Month End Date (Cust)'
+
+		perspectiveColumn 'Month End Date (Mkt)'
+
+		perspectiveColumn 'Month End Date (Real)'
+
+		perspectiveColumn 'Month Name (445)'
+
+		perspectiveColumn 'Month Name (Cust)'
+
+		perspectiveColumn 'Month Name (Mkt)'
+
+		perspectiveColumn 'Month Name (Real)'
+
+		perspectiveColumn 'Month of Quarter (445)'
+
+		perspectiveColumn 'Month of Quarter (Cust)'
+
+		perspectiveColumn 'Month of Quarter (Mkt)'
+
+		perspectiveColumn 'Month of Quarter (Real)'
+
+		perspectiveColumn 'Month of Year (445)'
+
+		perspectiveColumn 'Month of Year (Cust)'
+
+		perspectiveColumn 'Month of Year (Mkt)'
+
+		perspectiveColumn 'Month of Year (Real)'
+
+		perspectiveColumn 'Month Order (445)'
+
+		perspectiveColumn 'Month Order (Cust)'
+
+		perspectiveColumn 'Month Order (Mkt)'
+
+		perspectiveColumn 'Month Order (Real)'
+
+		perspectiveColumn 'Month Start Date (445)'
+
+		perspectiveColumn 'Month Start Date (Cust)'
+
+		perspectiveColumn 'Month Start Date (Mkt)'
+
+		perspectiveColumn 'Month Start Date (Real)'
+
+		perspectiveColumn 'PG Month (445)'
+
+		perspectiveColumn 'PG Month (Cust)'
+
+		perspectiveColumn 'PG Month (Mkt)'
+
+		perspectiveColumn 'PG Month (Real)'
+
+		perspectiveColumn 'PG Quarter (445)'
+
+		perspectiveColumn 'PG Quarter (Cust)'
+
+		perspectiveColumn 'PG Quarter (Mkt)'
+
+		perspectiveColumn 'PG Quarter (Real)'
+
+		perspectiveColumn 'PG Week (445)'
+
+		perspectiveColumn 'PG Week (Cust)'
+
+		perspectiveColumn 'PG Week (Mkt)'
+
+		perspectiveColumn 'PG Week of Year (445)'
+
+		perspectiveColumn 'PG Week of Year (Cust)'
+
+		perspectiveColumn 'PG Week of Year (Mkt)'
+
+		perspectiveColumn 'PG Year (445)'
+
+		perspectiveColumn 'PG Year (Cust)'
+
+		perspectiveColumn 'PG Year (Mkt)'
+
+		perspectiveColumn 'PG Year (Real)'
+
+		perspectiveColumn 'PG Year Order Name (445)'
+
+		perspectiveColumn 'PG Year Order Name (Cust)'
+
+		perspectiveColumn 'PG Year Order Name (Mkt)'
+
+		perspectiveColumn 'PG Year Order Name (Real)'
+
+		perspectiveColumn 'Quarter (445)'
+
+		perspectiveColumn 'Quarter (Cust)'
+
+		perspectiveColumn 'Quarter (Mkt)'
+
+		perspectiveColumn 'Quarter (Real)'
+
+		perspectiveColumn 'Quarter Abbr (445)'
+
+		perspectiveColumn 'Quarter Abbr (Cust)'
+
+		perspectiveColumn 'Quarter Abbr (Mkt)'
+
+		perspectiveColumn 'Quarter Abbr (Real)'
+
+		perspectiveColumn 'Quarter End Date (445)'
+
+		perspectiveColumn 'Quarter End Date (Cust)'
+
+		perspectiveColumn 'Quarter End Date (Mkt)'
+
+		perspectiveColumn 'Quarter End Date (Real)'
+
+		perspectiveColumn 'Quarter Start Date (445)'
+
+		perspectiveColumn 'Quarter Start Date (Cust)'
+
+		perspectiveColumn 'Quarter Start Date (Mkt)'
+
+		perspectiveColumn 'Quarter Start Date (Real)'
+
+		perspectiveColumn 'Source System ID (Time)'
+
+		perspectiveColumn 'Store Inv Day Order (445)'
+
+		perspectiveColumn 'Store Inv Day Order (Cust)'
+
+		perspectiveColumn 'Store Inv Day Order (Mkt)'
+
+		perspectiveColumn 'Store Inv Day Order (Real)'
+
+		perspectiveColumn 'Store Inv Week Order (445)'
+
+		perspectiveColumn 'Store Inv Week Order (Cust)'
+
+		perspectiveColumn 'Store Inv Week Order (Mkt)'
+
+		perspectiveColumn 'Week (445)'
+
+		perspectiveColumn 'Week (Cust)'
+
+		perspectiveColumn 'Week (Mkt)'
+
+		perspectiveColumn 'Week Abbr (445)'
+
+		perspectiveColumn 'Week Abbr (Cust)'
+
+		perspectiveColumn 'Week Abbr (Mkt)'
+
+		perspectiveColumn 'Week End Date (445)'
+
+		perspectiveColumn 'Week End Date (Cust)'
+
+		perspectiveColumn 'Week End Date (Mkt)'
+
+		perspectiveColumn 'Week ending Fri (445)'
+
+		perspectiveColumn 'Week ending Mon (445)'
+
+		perspectiveColumn 'Week ending Sat (445)'
+
+		perspectiveColumn 'Week ending Sun (445)'
+
+		perspectiveColumn 'Week ending Thu (445)'
+
+		perspectiveColumn 'Week ending Tue (445)'
+
+		perspectiveColumn 'Week ending Wed (445)'
+
+		perspectiveColumn 'Week of Month (445)'
+
+		perspectiveColumn 'Week of Month (Cust)'
+
+		perspectiveColumn 'Week of Month (Mkt)'
+
+		perspectiveColumn 'Week of Quarter (445)'
+
+		perspectiveColumn 'Week of Quarter (Cust)'
+
+		perspectiveColumn 'Week of Quarter (Mkt)'
+
+		perspectiveColumn 'Week of Year (445)'
+
+		perspectiveColumn 'Week of Year (Cust)'
+
+		perspectiveColumn 'Week of Year (Mkt)'
+
+		perspectiveColumn 'Week Order (445)'
+
+		perspectiveColumn 'Week Order (Cust)'
+
+		perspectiveColumn 'Week Order (Mkt)'
+
+		perspectiveColumn 'Week Start Date (445)'
+
+		perspectiveColumn 'Week Start Date (Cust)'
+
+		perspectiveColumn 'Week Start Date (Mkt)'
+
+		perspectiveColumn 'Weekday Long Name (445)'
+
+		perspectiveColumn 'Weekday Long Name (Cust)'
+
+		perspectiveColumn 'Weekday Long Name (Mkt)'
+
+		perspectiveColumn 'Weekday Long Name (Real)'
+
+		perspectiveColumn 'Weekday Name (445)'
+
+		perspectiveColumn 'Weekday Name (Cust)'
+
+		perspectiveColumn 'Weekday Name (Mkt)'
+
+		perspectiveColumn 'Weekday Name (Real)'
+
+		perspectiveColumn 'Whse Inv Day Order (445)'
+
+		perspectiveColumn 'Whse Inv Day Order (Cust)'
+
+		perspectiveColumn 'Whse Inv Day Order (Mkt)'
+
+		perspectiveColumn 'Whse Inv Day Order (Real)'
+
+		perspectiveColumn 'Whse Inv Week Order (445)'
+
+		perspectiveColumn 'Whse Inv Week Order (Cust)'
+
+		perspectiveColumn 'Whse Inv Week Order (Mkt)'
+
+		perspectiveColumn 'Year (445)'
+
+		perspectiveColumn 'Year (Cust)'
+
+		perspectiveColumn 'Year (Mkt)'
+
+		perspectiveColumn 'Year (Real)'
+
+		perspectiveColumn 'Year Abbr (445)'
+
+		perspectiveColumn 'Year Abbr (Cust)'
+
+		perspectiveColumn 'Year Abbr (Mkt)'
+
+		perspectiveColumn 'Year Abbr (Real)'
+
+		perspectiveColumn 'Year End Date (445)'
+
+		perspectiveColumn 'Year End Date (Cust)'
+
+		perspectiveColumn 'Year End Date (Mkt)'
+
+		perspectiveColumn 'Year End Date (Real)'
+
+		perspectiveColumn 'Year Name (Cust)'
+
+		perspectiveColumn 'Year Order Name (445)'
+
+		perspectiveColumn 'Year Order Name (Cust)'
+
+		perspectiveColumn 'Year Order Name (Mkt)'
+
+		perspectiveColumn 'Year Order Name (Real)'
+
+		perspectiveColumn 'Year Start Date (445)'
+
+		perspectiveColumn 'Year Start Date (Cust)'
+
+		perspectiveColumn 'Year Start Date (Mkt)'
+
+		perspectiveColumn 'Year Start Date (Real)'
+
+	perspectiveTable '21 Time Rolling (445)'
+
+		perspectiveColumn '# of days in period (445)'
+
+		perspectiveColumn 'Customer Name (Time Rolling (445))'
+
+		perspectiveColumn day_date
+
+		perspectiveColumn dp_time_key
+
+		perspectiveColumn dp_time_key_ya
+
+		perspectiveColumn 'End Date (445)'
+
+		perspectiveColumn 'Order (445)'
+
+		perspectiveColumn 'Period Name (445)'
+
+		perspectiveColumn 'Period Name for YA (445)'
+
+		perspectiveColumn 'Period Type (445)'
+
+		perspectiveColumn 'Sort (445)'
+
+		perspectiveColumn 'Sort Period Name for YA (445)'
+
+		perspectiveColumn 'Source System ID (Time Rolling (445))'
+
+		perspectiveColumn 'Start Date (445)'
+
+		perspectiveColumn 'Year Indicator (445)'
+
+	perspectiveTable '21 Time Rolling (Cust)'
+
+		perspectiveColumn '# of days in period (Cust)'
+
+		perspectiveColumn 'Customer Name (Time Rolling (Cust))'
+
+		perspectiveColumn day_date
+
+		perspectiveColumn dp_time_key
+
+		perspectiveColumn dp_time_key_ya
+
+		perspectiveColumn 'End Date (Cust)'
+
+		perspectiveColumn 'Order (Cust)'
+
+		perspectiveColumn 'Period Name (Cust)'
+
+		perspectiveColumn 'Period Name for YA (Cust)'
+
+		perspectiveColumn 'Period Type (Cust)'
+
+		perspectiveColumn 'Sort (Cust)'
+
+		perspectiveColumn 'Sort Period Name for YA (Cust)'
+
+		perspectiveColumn 'Source System ID (Time Rolling (Cust))'
+
+		perspectiveColumn 'Start Date (Cust)'
+
+		perspectiveColumn 'Year Indicator (Cust)'
+
+	perspectiveTable '21 Time Rolling (Mkt)'
+
+		perspectiveColumn '# of days in period (Mkt)'
+
+		perspectiveColumn 'Customer Name (Time Rolling (Mkt))'
+
+		perspectiveColumn day_date
+
+		perspectiveColumn dp_time_key
+
+		perspectiveColumn dp_time_key_ya
+
+		perspectiveColumn 'End Date (Mkt)'
+
+		perspectiveColumn 'Order (Mkt)'
+
+		perspectiveColumn 'Period Name (Mkt)'
+
+		perspectiveColumn 'Period Name for YA (Mkt)'
+
+		perspectiveColumn 'Period Type (Mkt)'
+
+		perspectiveColumn 'Sort (Mkt)'
+
+		perspectiveColumn 'Sort Period Name for YA (Mkt)'
+
+		perspectiveColumn 'Source System ID (Time Rolling (Mkt))'
+
+		perspectiveColumn 'Start Date (Mkt)'
+
+		perspectiveColumn 'Year Indicator (Mkt)'
+
+	perspectiveTable '21 Time Rolling (Real)'
+
+		perspectiveColumn '# of days in period (Real)'
+
+		perspectiveColumn 'Customer Name (Time Rolling (Real))'
+
+		perspectiveColumn day_date
+
+		perspectiveColumn dp_time_key
+
+		perspectiveColumn dp_time_key_ya
+
+		perspectiveColumn 'End Date (Real)'
+
+		perspectiveColumn 'Order (Real)'
+
+		perspectiveColumn 'Period Name (Real)'
+
+		perspectiveColumn 'Period Name for YA (Real)'
+
+		perspectiveColumn 'Period Type (Real)'
+
+		perspectiveColumn 'Sort (Real)'
+
+		perspectiveColumn 'Sort Period Name for YA (Real)'
+
+		perspectiveColumn 'Source System ID (Time Rolling (Real))'
+
+		perspectiveColumn 'Start Date (Real)'
+
+		perspectiveColumn 'Year Indicator (Real)'
+
+	perspectiveTable '31 Product'
+
+		perspectiveColumn Absorbency
+
+		perspectiveColumn Additive
+
+		perspectiveColumn Audience
+
+		perspectiveColumn 'Base Size'
+
+		perspectiveColumn 'Blade Head Size'
+
+		perspectiveColumn Brand
+
+		perspectiveColumn Buyer
+
+		perspectiveColumn 'Cancel When Out Flag'
+
+		perspectiveColumn 'CaseTotalNbr (51)'
+
+		perspectiveColumn Category
+
+		perspectiveColumn Catg_MiscAttr_1
+
+		perspectiveColumn Catg_Supplier
+
+		perspectiveColumn 'CKB CID'
+
+		perspectiveColumn Concentration
+
+		perspectiveColumn 'Consumer Benefit'
+
+		perspectiveColumn 'Consumer ID'
+
+		perspectiveColumn Coverage
+
+		perspectiveColumn 'Current Display Status'
+
+		perspectiveColumn 'Current Lowest Ship Method'
+
+		perspectiveColumn 'Current Price Display Code'
+
+		perspectiveColumn 'Current Replenishment Flag'
+
+		perspectiveColumn 'Current S2H Ship Charge'
+
+		perspectiveColumn 'Cust Creation Date'
+
+		perspectiveColumn 'Cust Department'
+
+		perspectiveColumn 'Cust Department #'
+
+		perspectiveColumn 'Cust Department Category'
+
+		perspectiveColumn 'Cust Department Category Group'
+
+		perspectiveColumn 'Cust Department Sub Category'
+
+		perspectiveColumn 'Cust Effective Date'
+
+		perspectiveColumn 'Cust Fineline #'
+
+		perspectiveColumn 'Cust Fineline Name'
+
+		perspectiveColumn 'Cust GTIN'
+
+		perspectiveColumn 'Cust Item Description'
+
+		perspectiveColumn 'Cust Item ID'
+
+		perspectiveColumn 'Cust Item Number'
+
+		perspectiveColumn 'Cust Minimum Order Qty'
+
+		perspectiveColumn 'Cust Omni Item Description'
+
+		perspectiveColumn 'Cust Parent Item Number'
+
+		perspectiveColumn 'Cust Prime Item Description'
+
+		perspectiveColumn 'Cust Segment'
+
+		perspectiveColumn 'Cust Supplier Dept Nbr'
+
+		perspectiveColumn 'Cust Supplier Nbr'
+
+		perspectiveColumn 'Cust Supplier Nbr Long'
+
+		perspectiveColumn 'Cust Supplier Sequence Nbr'
+
+		perspectiveColumn 'Cust Supplier Stock Nbr'
+
+		perspectiveColumn 'Cust UPC Barcode'
+
+		perspectiveColumn 'Cust Vendor Name'
+
+		perspectiveColumn 'Cust Vendor Number'
+
+		perspectiveColumn 'Custom Product Attribute Text 09'
+
+		perspectiveColumn 'Custom Product Attribute Text 10'
+
+		perspectiveColumn 'Custom Product Attribute Text 12'
+
+		perspectiveColumn 'Custom Product Attribute Text 13'
+
+		perspectiveColumn 'Custom Product Attribute Text 25'
+
+		perspectiveColumn 'Customer Name (Product)'
+
+		perspectiveColumn 'Customer Product Attribute Text 101'
+
+		perspectiveColumn 'Customer Product Attribute Text 102'
+
+		perspectiveColumn 'Customer Product Attribute Text 103'
+
+		perspectiveColumn 'Customer Product Attribute Text 104'
+
+		perspectiveColumn 'Customer Product Attribute Text 105'
+
+		perspectiveColumn 'Customer Product Attribute Text 106'
+
+		perspectiveColumn 'Customer Product Attribute Text 107'
+
+		perspectiveColumn 'Customer Product Attribute Text 108'
+
+		perspectiveColumn 'Customer Product Attribute Text 109'
+
+		perspectiveColumn 'Customer Product Attribute Text 110'
+
+		perspectiveColumn 'CVI Have It Indicator'
+
+		perspectiveColumn Duration
+
+		perspectiveColumn 'Fineline Name'
+
+		perspectiveColumn 'Fineline Number'
+
+		perspectiveColumn Flavor
+
+		perspectiveColumn Form
+
+		perspectiveColumn 'Future (Cost) Effective Date'
+
+		perspectiveColumn 'Future VNPK Cost'
+
+		perspectiveColumn Gender
+
+		perspectiveColumn GTIN
+
+		perspectiveColumn Ingredient
+
+		perspectiveColumn Innovation
+
+		perspectiveColumn 'Item Status Cust'
+
+		perspectiveColumn 'Item Sub Type'
+
+		perspectiveColumn 'Item Type'
+
+		perspectiveColumn 'Item Type Desc'
+
+		perspectiveColumn Lotion
+
+		perspectiveColumn Manufacturer
+
+		perspectiveColumn 'Mapping Override (49)'
+
+		perspectiveColumn 'Market Brand'
+
+		perspectiveColumn 'Market Brand Detail'
+
+		perspectiveColumn 'Market Category'
+
+		perspectiveColumn 'Market Form'
+
+		perspectiveColumn 'Market GTIN'
+
+		perspectiveColumn 'Market Manufacturer'
+
+		perspectiveColumn 'Market Product Name'
+
+		perspectiveColumn 'Market Sector'
+
+		perspectiveColumn 'Market Stat Unit Factor'
+
+		perspectiveColumn 'Market Sub Brand'
+
+		perspectiveColumn 'Market Sub Category'
+
+		perspectiveColumn 'Market Sub Sector'
+
+		perspectiveColumn 'MasterMinder Create Date'
+
+		perspectiveColumn 'MasterMinder Last Updated Date'
+
+		perspectiveColumn 'MasterMinder Product ID'
+
+		perspectiveColumn 'MasterMinder Product ID CSV'
+
+		perspectiveColumn 'MegaCategory CKB 5'
+
+		perspectiveColumn 'Mod Week'
+
+		perspectiveColumn 'Modular Based Merch Desc'
+
+		perspectiveColumn Natural
+
+		perspectiveColumn 'Never Out Flag'
+
+		perspectiveColumn 'Offer End Date'
+
+		perspectiveColumn 'Offer Start Date'
+
+		perspectiveColumn 'Pallet Hi'
+
+		perspectiveColumn 'Pallet Ti'
+
+		perspectiveColumn 'Pallet UPC'
+
+		perspectiveColumn 'Parent Item Number'
+
+		perspectiveColumn 'Parent UPC Barcode'
+
+		perspectiveColumn Parent/Child
+
+		perspectiveColumn 'Part of Bundle (Y/N)'
+
+		perspectiveColumn 'Price Tier'
+
+		perspectiveColumn 'Primary Shelf ID'
+
+		perspectiveColumn Print
+
+		perspectiveColumn 'Product Name'
+
+		perspectiveColumn 'Product Warehouse Alignment'
+
+		perspectiveColumn 'Promoted Product Group (PPG)'
+
+		perspectiveColumn 'PUT Eligibility Indicator'
+
+		perspectiveColumn 'Report Exclude Flag'
+
+		perspectiveColumn 'Retail Price'
+
+		perspectiveColumn 'S2H Eligibility Indicator'
+
+		perspectiveColumn Scent
+
+		perspectiveColumn Sector
+
+		perspectiveColumn Segment
+
+		perspectiveColumn 'Sheet Type'
+
+		perspectiveColumn 'Signing Desc'
+
+		perspectiveColumn 'Size Group'
+
+		perspectiveColumn 'Size Tier Value'
+
+		perspectiveColumn Source
+
+		perspectiveColumn 'Source System ID (Product)'
+
+		perspectiveColumn 'Stat Unit Factor'
+
+		perspectiveColumn 'Store Warehouse Alignment Code'
+
+		perspectiveColumn 'Street Date'
+
+		perspectiveColumn 'Sub Brand'
+
+		perspectiveColumn 'Sub Brand Detail'
+
+		perspectiveColumn 'Sub Category'
+
+		perspectiveColumn 'Sub Sector'
+
+		perspectiveColumn 'Sub Segment'
+
+		perspectiveColumn Suds
+
+		perspectiveColumn 'Supplier to Whs Outer Case Barcode'
+
+		perspectiveColumn 'Supplier to Whs Outer Case Quantity'
+
+		perspectiveColumn 'Supplier to Whs Outer Case Weight'
+
+		perspectiveColumn System
+
+		perspectiveColumn 'System MegaCategory (50)'
+
+		perspectiveColumn 'Team Org'
+
+		perspectiveColumn Thickness
+
+		perspectiveColumn Type
+
+		perspectiveColumn Use
+
+		perspectiveColumn Variety
+
+		perspectiveColumn 'Warehouse Alignment Code'
+
+		perspectiveColumn 'Whs to Store Inner Case Barcode'
+
+		perspectiveColumn 'Whs to Store Inner Case Quantity'
+
+		perspectiveColumn 'Whs to Store Inner Case Weight'
+
+		perspectiveColumn 'WM Brand'
+
+		perspectiveColumn 'WM Item Size UOM'
+
+		perspectiveColumn 'WM Sell Qty'
+
+		perspectiveColumn 'WM Size Desc'
+
+	perspectiveTable '32 Product Group'
+
+		perspectiveColumn 'Customer Name (Product Group)'
+
+		perspectiveColumn 'Product Group Action'
+
+		perspectiveColumn 'Product Group Detail'
+
+		perspectiveColumn 'Product Group Event End Date'
+
+		perspectiveColumn 'Product Group Event Start Date'
+
+		perspectiveColumn 'Product Group Expire Date'
+
+		perspectiveColumn 'Product Group Level'
+
+		perspectiveColumn 'Product Group Measure 1'
+
+		perspectiveColumn 'Product Group Measure 2'
+
+		perspectiveColumn 'Product Group Measure 3'
+
+		perspectiveColumn 'Product Group Name'
+
+		perspectiveColumn 'Product Group Notes'
+
+		perspectiveColumn 'Product Group Owner'
+
+		perspectiveColumn 'Product Group Post-Event End Date'
+
+		perspectiveColumn 'Product Group Post-Event Start Date'
+
+		perspectiveColumn 'Product Group Pre-Event End Date'
+
+		perspectiveColumn 'Product Group Pre-Event Start Date'
+
+		perspectiveColumn 'Product Group Text01'
+
+		perspectiveColumn 'Product Group Text02'
+
+		perspectiveColumn 'Product Group Text03'
+
+		perspectiveColumn 'Product Group Type'
+
+		perspectiveColumn Sector
+
+		perspectiveColumn 'Source System ID (Product Group)'
+
+	perspectiveTable '51 Warehouse'
+
+		perspectiveColumn City
+
+		perspectiveColumn 'Custom Warehouse Attribute Text 01'
+
+		perspectiveColumn 'Custom Warehouse Attribute Text 02'
+
+		perspectiveColumn 'Custom Warehouse Attribute Text 03'
+
+		perspectiveColumn 'Custom Warehouse Attribute Text 04'
+
+		perspectiveColumn 'Custom Warehouse Attribute Text 05'
+
+		perspectiveColumn 'Customer Banner Name'
+
+		perspectiveColumn 'Customer Name (Warehouse)'
+
+		perspectiveColumn Latitude
+
+		perspectiveColumn Longitude
+
+		perspectiveColumn 'MasterMinder Create Date'
+
+		perspectiveColumn 'MasterMinder Last Updated Date'
+
+		perspectiveColumn 'MasterMinder Warehouse ID'
+
+		perspectiveColumn 'MasterMinder Warehouse ID CSV'
+
+		perspectiveColumn 'Source System ID (Warehouse)'
+
+		perspectiveColumn State
+
+		perspectiveColumn Street
+
+		perspectiveColumn 'Warehouse Close Date'
+
+		perspectiveColumn 'Warehouse Name'
+
+		perspectiveColumn 'Warehouse Number'
+
+		perspectiveColumn 'Warehouse Number (Int)'
+
+		perspectiveColumn 'Warehouse Open Date'
+
+		perspectiveColumn 'Warehouse Type'
+
+		perspectiveColumn 'Zip Code'
+
+	perspectiveTable '61 Store'
+
+		perspectiveColumn City
+
+		perspectiveColumn 'Custom Store Attribute Text 20'
+
+		perspectiveColumn 'Custom Store Attribute Text 21'
+
+		perspectiveColumn 'Custom Store Attribute Text 22'
+
+		perspectiveColumn 'Custom Store Attribute Text 23'
+
+		perspectiveColumn 'Custom Store Attribute Text 24'
+
+		perspectiveColumn 'Custom Store Attribute Text 25'
+
+		perspectiveColumn 'Custom Store Attribute Text 26'
+
+		perspectiveColumn 'Customer Banner Name'
+
+		perspectiveColumn 'Customer Name (Store)'
+
+		perspectiveColumn 'DMA Name'
+
+		perspectiveColumn DryWarehouse
+
+		perspectiveColumn 'Financial Reporting Code'
+
+		perspectiveColumn 'Global Location Number'
+
+		perspectiveColumn 'Market ID'
+
+		perspectiveColumn 'MasterMinder Create Date'
+
+		perspectiveColumn 'MasterMinder Last Updated Date'
+
+		perspectiveColumn 'MasterMinder Store ID'
+
+		perspectiveColumn 'MasterMinder Store ID CSV'
+
+		perspectiveColumn MDSEMajorZone
+
+		perspectiveColumn MDSESubZone
+
+		perspectiveColumn RegularWarehouse
+
+		perspectiveColumn 'Source System ID (Store)'
+
+		perspectiveColumn State
+
+		perspectiveColumn 'Store Active Status'
+
+		perspectiveColumn 'Store Close Date'
+
+		perspectiveColumn 'Store Comp Code'
+
+		perspectiveColumn 'Store Comp Desc'
+
+		perspectiveColumn 'Store Expansion Open Date'
+
+		perspectiveColumn 'Store Latitude'
+
+		perspectiveColumn 'Store Longitude'
+
+		perspectiveColumn 'Store Name'
+
+		perspectiveColumn 'Store Number'
+
+		perspectiveColumn 'Store Number (Int)'
+
+		perspectiveColumn 'Store Open Date'
+
+		perspectiveColumn 'Store Type'
+
+		perspectiveColumn Street
+
+		perspectiveColumn 'WM Business Unit'
+
+		perspectiveColumn 'WM Market ID'
+
+		perspectiveColumn 'WM Open Status'
+
+		perspectiveColumn 'WM Region ID'
+
+		perspectiveColumn 'WM Region Name'
+
+		perspectiveColumn 'WM Subdivision ID'
+
+		perspectiveColumn 'WM Subdivision Name'
+
+		perspectiveColumn 'Zip Code'
+
+	perspectiveTable '62 Store Group'
+
+		perspectiveColumn 'Customer Name (Store Group)'
+
+		perspectiveColumn 'Source System ID (Store Group)'
+
+		perspectiveColumn 'Store Group Action'
+
+		perspectiveColumn 'Store Group Detail'
+
+		perspectiveColumn 'Store Group Event End Date'
+
+		perspectiveColumn 'Store Group Event Start Date'
+
+		perspectiveColumn 'Store Group Level'
+
+		perspectiveColumn 'Store Group Measure 1'
+
+		perspectiveColumn 'Store Group Measure 2'
+
+		perspectiveColumn 'Store Group Measure 3'
+
+		perspectiveColumn 'Store Group Name'
+
+		perspectiveColumn 'Store Group Notes'
+
+		perspectiveColumn 'Store Group Owner'
+
+		perspectiveColumn 'Store Group Post-Event End Date'
+
+		perspectiveColumn 'Store Group Post-Event Start Date'
+
+		perspectiveColumn 'Store Group Pre-Event End Date'
+
+		perspectiveColumn 'Store Group Pre-Event Start Date'
+
+		perspectiveColumn 'Store Group Type'
+
+	perspectiveTable '63 Store Product Group'
+
+		perspectiveColumn 'Customer Name (Store Product Group)'
+
+		perspectiveColumn 'Source System ID (Store Product Group)'
+
+		perspectiveColumn 'Store-Product Group Action'
+
+		perspectiveColumn 'Store-Product Group Detail'
+
+		perspectiveColumn 'Store-Product Group Event End Date'
+
+		perspectiveColumn 'Store-Product Group Event Start Date'
+
+		perspectiveColumn 'Store-Product Group Expire Date'
+
+		perspectiveColumn 'Store-Product Group Level'
+
+		perspectiveColumn 'Store-Product Group Name'
+
+		perspectiveColumn 'Store-Product Group Notes'
+
+		perspectiveColumn 'Store-Product Group Owner'
+
+		perspectiveColumn 'Store-Product Group Post-Event End Date'
+
+		perspectiveColumn 'Store-Product Group Post-Event Start Date'
+
+		perspectiveColumn 'Store-Product Group Pre-Event End Date'
+
+		perspectiveColumn 'Store-Product Group Pre-Event Start Date'
+
+		perspectiveColumn 'Store-Product Group Text01'
+
+		perspectiveColumn 'Store-Product Group Text02'
+
+		perspectiveColumn 'Store-Product Group Text03'
+
+		perspectiveColumn 'Store-Product Group Type'
+
+	perspectiveTable '71 Event'
+
+		perspectiveColumn Channel
+
+		perspectiveColumn 'Channel Name'
+
+		perspectiveColumn 'Inventory Adj Reason'
+
+		perspectiveColumn 'Parent Channel'
+
+		perspectiveColumn 'Sales Type'
+
+	perspectiveTable '95 Cancel When Out Date'
+
+		perspectiveColumn 'Cancel When Out Date'
+
+	perspectiveTable '95 Cancel When Out Indicator'
+
+		perspectiveColumn 'Cancel When Out Indicator'
+
+	perspectiveTable '95 Inventory Required Indicator'
+
+		perspectiveColumn 'Inventory Required Indicator'
+
+	annotation associated_ssids =
+			cds_4056
+			cds_4057
+			cds_4122
+
+	annotation code = P02
+

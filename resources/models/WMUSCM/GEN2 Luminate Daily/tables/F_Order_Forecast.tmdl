@@ -1,0 +1,141 @@
+﻿table F_Order_Forecast
+	isHidden
+
+	column 'Augmented Forecast Delivery Date'
+		dataType: dateTime
+		isHidden
+		displayFolder: 000 Dim Keys
+
+		annotation sourceColumn = Augmented_Forecast_Delivery_Date
+
+	column 'Augmented Forecast Order Date'
+		dataType: dateTime
+		isHidden
+		displayFolder: 000 Dim Keys
+
+		annotation sourceColumn = Augmented_Forecast_Order_Date
+
+	column Augmented_Forecast_Units
+		dataType: decimal
+		isHidden
+		formatString: #,##0.0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Augmented Forecast Units
+
+		annotation sourceColumn = Augmented_Forecast_Units
+
+	column Custom_Store_Forecast_Measure_Value_-_01
+		dataType: decimal
+		isHidden
+		formatString: #,##0.0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Custom Store Forecast Measure Value - 01
+
+		annotation sourceColumn = Custom_Store_Forecast_Measure_Value_-_01
+
+	column Custom_Store_Forecast_Measure_Value_-_02
+		dataType: decimal
+		isHidden
+		formatString: #,##0.0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Custom Store Forecast Measure Value - 02
+
+		annotation sourceColumn = Custom_Store_Forecast_Measure_Value_-_02
+
+	column Custom_Store_Forecast_Measure_Value_-_03
+		dataType: decimal
+		isHidden
+		formatString: #,##0.0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Custom Store Forecast Measure Value - 03
+
+		annotation sourceColumn = Custom_Store_Forecast_Measure_Value_-_03
+
+	column data_provider_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		displayFolder: 000 Dim Keys
+		summarizeBy: none
+
+		annotation sourceColumn = data_provider_key
+
+	column dp_time_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		displayFolder: 000 Dim Keys
+		summarizeBy: none
+
+		annotation sourceColumn = dp_time_key
+
+	column forecast_key
+		dataType: string
+		isHidden
+		formatString: 0
+		displayFolder: 000 Dim Keys
+		summarizeBy: none
+
+		annotation sourceColumn = forecast_key
+
+	column 'Order Forecast Order Date'
+		dataType: dateTime
+		isHidden
+		displayFolder: 000 Dim Keys
+
+		annotation sourceColumn = Order_Forecast_Order_Date
+
+	column 'Order Forecast Version Date'
+		dataType: dateTime
+		isHidden
+		displayFolder: 000 Dim Keys
+
+		annotation sourceColumn = Order_Forecast_Version_Date
+
+	column Order_Forecast_Units
+		dataType: decimal
+		isHidden
+		formatString: #,##0.0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Order Forecast Units
+
+		annotation sourceColumn = Order_Forecast_Units
+
+	column prod_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		displayFolder: 000 Dim Keys
+		summarizeBy: none
+
+		annotation sourceColumn = prod_key
+
+	column store_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		displayFolder: 000 Dim Keys
+		summarizeBy: none
+
+		annotation sourceColumn = store_key
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = vf_order_forecast
+
+	annotation mode = import
+
+	annotation partCount = many
+
+	annotation schema = lum
+

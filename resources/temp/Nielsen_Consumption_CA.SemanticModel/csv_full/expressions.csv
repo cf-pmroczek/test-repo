@@ -1,0 +1,5 @@
+CSV,key,row_num,model_name,D,W,Connection,Server,Httppath,ClusterName,DB,model,expression,lineageTag
+--,nn_HTTP Path,1,nn,n,n,HTTP Path,,,,,,"""#{TmdlPath}#"" meta [IsParameterQuery=true, Type=""Text"", IsParameterQueryRequired=true]",25290ebc-b3fc-438c-93b8-62d6534420e4
+--,nn_Server Hostname,2,nn,n,n,Server Hostname,,,,,,"""#{TmdlHostname}#"" meta [IsParameterQuery=true, Type=""Text"", IsParameterQueryRequired=true]",1c146a49-8bbe-4232-a839-4a1ffa5aecfc
+--,nn_ADBC enable,3,nn,n,n,ADBC enable,,,,,,null,8765d568-8467-497b-8132-3ab6dd569ed5
+--,nn_Catalog Name,4,nn,n,n,Catalog Name,,,,,,"""dap_na_43_dev"" meta [IsParameterQuery=true, Type=""Text"", IsParameterQueryRequired=true]",2299fb12-8555-4893-bb27-b4a3db06b420

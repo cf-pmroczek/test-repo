@@ -1,0 +1,21 @@
+﻿table '81 Store Calls Call Recorded Date'
+
+	column 'Call Recorded Date'
+		dataType: dateTime
+
+		annotation 'Business Description' = Date that call is recorded onto system
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Call_Recorded_Date
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V81_Store_Calls_Call_Recorded_Date
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = fmnadaily
+

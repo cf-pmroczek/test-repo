@@ -1,0 +1,225 @@
+CSV,key,row_num,model_name,D,W,table,name,mode,dataView,type,expression
+--,nn_30 Customer[market_dim],1,nn,n,n,30 Customer,market_dim,dual,,m,"let
+    Source = Value.NativeQuery(Databricks.Catalogs(#""Server Hostname"", #""HTTP Path"", [Catalog=#""Catalog Name"", Database=null, EnableAutomaticProxyDiscovery=null, Implementation=#""ADBC enable""]){[Name=#""Catalog Name"",Kind=""Database""]}[Data], 
+    ""
+        tp2_gold.tp_mkt_dim_us_wk
+    ""
+    , null, [EnableFolding=true])
+in 
+    Source"
+--,nn_00 Measures[m0_year_0_0],2,nn,n,n,00 Measures,m0_year_0_0,import,full,m,"let
+    Source = Value.NativeQuery(Databricks.Catalogs(#""Server Hostname"", #""HTTP Path"", [Catalog=#""Catalog Name"", Database=null, EnableAutomaticProxyDiscovery=null, Implementation=#""ADBC enable""]){[Name=#""Catalog Name"",Kind=""Database""]}[Data], 
+    ""
+        SELECT * FROM "" & #""Catalog Name"" & "".tp2_gold.tp_wk_fct_us
+        WHERE YEAR(mm_time_perd_end_date) = YEAR(current_date()) 
+        AND MONTH(mm_time_perd_end_date) IN (1,2,3)
+    ""
+    , null, [EnableFolding=true])
+in 
+    Source"
+--,nn_00 Measures[m1_year_0_0],3,nn,n,n,00 Measures,m1_year_0_0,import,full,m,"let
+    Source = Value.NativeQuery(Databricks.Catalogs(#""Server Hostname"", #""HTTP Path"", [Catalog=#""Catalog Name"", Database=null, EnableAutomaticProxyDiscovery=null, Implementation=#""ADBC enable""]){[Name=#""Catalog Name"",Kind=""Database""]}[Data], 
+    ""
+        SELECT * FROM "" & #""Catalog Name"" & "".tp2_gold.tp_wk_fct_us
+        WHERE YEAR(mm_time_perd_end_date) = YEAR(current_date()) - 1
+        AND MONTH(mm_time_perd_end_date) IN (1,2,3)
+    ""
+    , null, [EnableFolding=true])
+in 
+    Source"
+--,nn_00 Measures[m2_year_0_0],4,nn,n,n,00 Measures,m2_year_0_0,import,full,m,"let
+    Source = Value.NativeQuery(Databricks.Catalogs(#""Server Hostname"", #""HTTP Path"", [Catalog=#""Catalog Name"", Database=null, EnableAutomaticProxyDiscovery=null, Implementation=#""ADBC enable""]){[Name=#""Catalog Name"",Kind=""Database""]}[Data], 
+    ""
+        SELECT * FROM "" & #""Catalog Name"" & "".tp2_gold.tp_wk_fct_us
+        WHERE YEAR(mm_time_perd_end_date) = YEAR(current_date()) - 2
+        AND MONTH(mm_time_perd_end_date) IN (1,2,3)
+    ""
+    , null, [EnableFolding=true])
+in 
+    Source"
+--,nn_00 Measures[m3_year_0_0],5,nn,n,n,00 Measures,m3_year_0_0,import,full,m,"let
+    Source = Value.NativeQuery(Databricks.Catalogs(#""Server Hostname"", #""HTTP Path"", [Catalog=#""Catalog Name"", Database=null, EnableAutomaticProxyDiscovery=null, Implementation=#""ADBC enable""]){[Name=#""Catalog Name"",Kind=""Database""]}[Data], 
+    ""
+        SELECT * FROM "" & #""Catalog Name"" & "".tp2_gold.tp_wk_fct_us
+        WHERE YEAR(mm_time_perd_end_date) = YEAR(current_date()) - 3
+        AND MONTH(mm_time_perd_end_date) IN (1,2,3)
+    ""
+    , null, [EnableFolding=true])
+in 
+    Source"
+--,nn_00 Measures[m0_year_1_0],6,nn,n,n,00 Measures,m0_year_1_0,import,full,m,"let
+    Source = Value.NativeQuery(Databricks.Catalogs(#""Server Hostname"", #""HTTP Path"", [Catalog=#""Catalog Name"", Database=null, EnableAutomaticProxyDiscovery=null, Implementation=#""ADBC enable""]){[Name=#""Catalog Name"",Kind=""Database""]}[Data], 
+    ""
+        SELECT * FROM "" & #""Catalog Name"" & "".tp2_gold.tp_wk_fct_us
+        WHERE YEAR(mm_time_perd_end_date) = YEAR(current_date()) 
+        AND MONTH(mm_time_perd_end_date) IN (7,8,9)
+    ""
+    , null, [EnableFolding=true])
+in 
+    Source"
+--,nn_00 Measures[m1_year_1_0],7,nn,n,n,00 Measures,m1_year_1_0,import,full,m,"let
+    Source = Value.NativeQuery(Databricks.Catalogs(#""Server Hostname"", #""HTTP Path"", [Catalog=#""Catalog Name"", Database=null, EnableAutomaticProxyDiscovery=null, Implementation=#""ADBC enable""]){[Name=#""Catalog Name"",Kind=""Database""]}[Data], 
+    ""
+        SELECT * FROM "" & #""Catalog Name"" & "".tp2_gold.tp_wk_fct_us
+        WHERE YEAR(mm_time_perd_end_date) = YEAR(current_date()) - 1
+        AND MONTH(mm_time_perd_end_date) IN (7,8,9)
+    ""
+    , null, [EnableFolding=true])
+in 
+    Source"
+--,nn_00 Measures[m2_year_1_0],8,nn,n,n,00 Measures,m2_year_1_0,import,full,m,"let
+    Source = Value.NativeQuery(Databricks.Catalogs(#""Server Hostname"", #""HTTP Path"", [Catalog=#""Catalog Name"", Database=null, EnableAutomaticProxyDiscovery=null, Implementation=#""ADBC enable""]){[Name=#""Catalog Name"",Kind=""Database""]}[Data], 
+    ""
+        SELECT * FROM "" & #""Catalog Name"" & "".tp2_gold.tp_wk_fct_us
+        WHERE YEAR(mm_time_perd_end_date) = YEAR(current_date()) - 2
+        AND MONTH(mm_time_perd_end_date) IN (7,8,9)
+    ""
+    , null, [EnableFolding=true])
+in 
+    Source"
+--,nn_00 Measures[m3_year_1_0],9,nn,n,n,00 Measures,m3_year_1_0,import,full,m,"let
+    Source = Value.NativeQuery(Databricks.Catalogs(#""Server Hostname"", #""HTTP Path"", [Catalog=#""Catalog Name"", Database=null, EnableAutomaticProxyDiscovery=null, Implementation=#""ADBC enable""]){[Name=#""Catalog Name"",Kind=""Database""]}[Data], 
+    ""
+        SELECT * FROM "" & #""Catalog Name"" & "".tp2_gold.tp_wk_fct_us
+        WHERE YEAR(mm_time_perd_end_date) = YEAR(current_date()) - 3
+        AND MONTH(mm_time_perd_end_date) IN (7,8,9)
+    ""
+    , null, [EnableFolding=true])
+in 
+    Source"
+--,nn_00 Measures[m3_year_1_1],10,nn,n,n,00 Measures,m3_year_1_1,import,full,m,"let
+    Source = Value.NativeQuery(Databricks.Catalogs(#""Server Hostname"", #""HTTP Path"", [Catalog=#""Catalog Name"", Database=null, EnableAutomaticProxyDiscovery=null, Implementation=#""ADBC enable""]){[Name=#""Catalog Name"",Kind=""Database""]}[Data], 
+    ""
+        SELECT * FROM "" & #""Catalog Name"" & "".tp2_gold.tp_wk_fct_us
+        WHERE YEAR(mm_time_perd_end_date) = YEAR(current_date()) - 3
+        AND MONTH(mm_time_perd_end_date) IN (10,11,12)
+    ""
+    , null, [EnableFolding=true])
+in 
+    Source"
+--,nn_00 Measures[m2_year_1_1],11,nn,n,n,00 Measures,m2_year_1_1,import,full,m,"let
+    Source = Value.NativeQuery(Databricks.Catalogs(#""Server Hostname"", #""HTTP Path"", [Catalog=#""Catalog Name"", Database=null, EnableAutomaticProxyDiscovery=null, Implementation=#""ADBC enable""]){[Name=#""Catalog Name"",Kind=""Database""]}[Data], 
+    ""
+        SELECT * FROM "" & #""Catalog Name"" & "".tp2_gold.tp_wk_fct_us
+        WHERE YEAR(mm_time_perd_end_date) = YEAR(current_date()) - 2
+        AND MONTH(mm_time_perd_end_date) IN (10,11,12)
+    ""
+    , null, [EnableFolding=true])
+in 
+    Source"
+--,nn_00 Measures[m1_year_1_1],12,nn,n,n,00 Measures,m1_year_1_1,import,full,m,"let
+    Source = Value.NativeQuery(Databricks.Catalogs(#""Server Hostname"", #""HTTP Path"", [Catalog=#""Catalog Name"", Database=null, EnableAutomaticProxyDiscovery=null, Implementation=#""ADBC enable""]){[Name=#""Catalog Name"",Kind=""Database""]}[Data], 
+    ""
+        SELECT * FROM "" & #""Catalog Name"" & "".tp2_gold.tp_wk_fct_us
+        WHERE YEAR(mm_time_perd_end_date) = YEAR(current_date()) - 1
+        AND MONTH(mm_time_perd_end_date) IN (10,11,12)
+    ""
+    , null, [EnableFolding=true])
+in 
+    Source"
+--,nn_00 Measures[m0_year_1_1],13,nn,n,n,00 Measures,m0_year_1_1,import,full,m,"let
+    Source = Value.NativeQuery(Databricks.Catalogs(#""Server Hostname"", #""HTTP Path"", [Catalog=#""Catalog Name"", Database=null, EnableAutomaticProxyDiscovery=null, Implementation=#""ADBC enable""]){[Name=#""Catalog Name"",Kind=""Database""]}[Data], 
+    ""
+        SELECT * FROM "" & #""Catalog Name"" & "".tp2_gold.tp_wk_fct_us
+        WHERE YEAR(mm_time_perd_end_date) = YEAR(current_date()) 
+        AND MONTH(mm_time_perd_end_date) IN (10,11,12)
+    ""
+    , null, [EnableFolding=true])
+in 
+    Source"
+--,nn_00 Measures[m3_year_0_1],14,nn,n,n,00 Measures,m3_year_0_1,import,full,m,"let
+    Source = Value.NativeQuery(Databricks.Catalogs(#""Server Hostname"", #""HTTP Path"", [Catalog=#""Catalog Name"", Database=null, EnableAutomaticProxyDiscovery=null, Implementation=#""ADBC enable""]){[Name=#""Catalog Name"",Kind=""Database""]}[Data], 
+    ""
+        SELECT * FROM "" & #""Catalog Name"" & "".tp2_gold.tp_wk_fct_us
+        WHERE YEAR(mm_time_perd_end_date) = YEAR(current_date()) - 3
+        AND MONTH(mm_time_perd_end_date) IN (4,5,6)
+    ""
+    , null, [EnableFolding=true])
+in 
+    Source"
+--,nn_00 Measures[m2_year_0_1],15,nn,n,n,00 Measures,m2_year_0_1,import,full,m,"let
+    Source = Value.NativeQuery(Databricks.Catalogs(#""Server Hostname"", #""HTTP Path"", [Catalog=#""Catalog Name"", Database=null, EnableAutomaticProxyDiscovery=null, Implementation=#""ADBC enable""]){[Name=#""Catalog Name"",Kind=""Database""]}[Data], 
+    ""
+        SELECT * FROM "" & #""Catalog Name"" & "".tp2_gold.tp_wk_fct_us
+        WHERE YEAR(mm_time_perd_end_date) = YEAR(current_date()) - 2
+        AND MONTH(mm_time_perd_end_date) IN (4,5,6)
+    ""
+    , null, [EnableFolding=true])
+in 
+    Source"
+--,nn_00 Measures[m1_year_0_1],16,nn,n,n,00 Measures,m1_year_0_1,import,full,m,"let
+    Source = Value.NativeQuery(Databricks.Catalogs(#""Server Hostname"", #""HTTP Path"", [Catalog=#""Catalog Name"", Database=null, EnableAutomaticProxyDiscovery=null, Implementation=#""ADBC enable""]){[Name=#""Catalog Name"",Kind=""Database""]}[Data], 
+    ""
+        SELECT * FROM "" & #""Catalog Name"" & "".tp2_gold.tp_wk_fct_us
+        WHERE YEAR(mm_time_perd_end_date) = YEAR(current_date()) - 1
+        AND MONTH(mm_time_perd_end_date) IN (4,5,6)
+    ""
+    , null, [EnableFolding=true])
+in 
+    Source"
+--,nn_00 Measures[m0_year_0_1],17,nn,n,n,00 Measures,m0_year_0_1,import,full,m,"let
+    Source = Value.NativeQuery(Databricks.Catalogs(#""Server Hostname"", #""HTTP Path"", [Catalog=#""Catalog Name"", Database=null, EnableAutomaticProxyDiscovery=null, Implementation=#""ADBC enable""]){[Name=#""Catalog Name"",Kind=""Database""]}[Data], 
+    ""
+        SELECT * FROM "" & #""Catalog Name"" & "".tp2_gold.tp_wk_fct_us
+        WHERE YEAR(mm_time_perd_end_date) = YEAR(current_date()) 
+        AND MONTH(mm_time_perd_end_date) IN (4,5,6)
+    ""
+    , null, [EnableFolding=true])
+in 
+    Source"
+--,nn_20 Product[prod_dim],18,nn,n,n,20 Product,prod_dim,dual,full,m,"let
+    Source = Value.NativeQuery(Databricks.Catalogs(#""Server Hostname"", #""HTTP Path"", [Catalog=#""Catalog Name"", Database=null, EnableAutomaticProxyDiscovery=null, Implementation=#""ADBC enable""]){[Name=#""Catalog Name"",Kind=""Database""]}[Data], 
+    ""
+        tp2_gold.tp_prod_dim_us_wk
+    ""
+    , null, [EnableFolding=true])
+in 
+    Source"
+--,nn_10 Time Nielsen Rolling Periods[time_rolling_nielsen],19,nn,n,n,10 Time Nielsen Rolling Periods,time_rolling_nielsen,dual,,m,"let
+    Source = Value.NativeQuery(Databricks.Catalogs(#""Server Hostname"", #""HTTP Path"", [Catalog=#""Catalog Name"", Database=null, EnableAutomaticProxyDiscovery=null, Implementation=#""ADBC enable""]){[Name=#""Catalog Name"",Kind=""Database""]}[Data], 
+    ""
+        tp2_gold.nielsen_rolling_periods_us_wk
+    ""
+    , null, [EnableFolding=true])
+in 
+    Source"
+--,nn_11 Time Nielsen Calendar[nielsen_calendar],20,nn,n,n,11 Time Nielsen Calendar,nielsen_calendar,dual,,m,"let
+    Source = Value.NativeQuery(Databricks.Catalogs(#""Server Hostname"", #""HTTP Path"", [Catalog=#""Catalog Name"", Database=null, EnableAutomaticProxyDiscovery=null, Implementation=#""ADBC enable""]){[Name=#""Catalog Name"",Kind=""Database""]}[Data], 
+    ""
+        tp2_gold.nielsen_calendar_us_wk
+    ""
+    , null, [EnableFolding=true])
+in 
+    Source"
+--,nn_21 Product Custom Agg[product_agg_dim],21,nn,n,n,21 Product Custom Agg,product_agg_dim,dual,,m,"let
+    Source = Value.NativeQuery(Databricks.Catalogs(#""Server Hostname"", #""HTTP Path"", [Catalog=#""Catalog Name"", Database=null, EnableAutomaticProxyDiscovery=null, Implementation=#""ADBC enable""]){[Name=#""Catalog Name"",Kind=""Database""]}[Data], 
+    ""
+        tp2_gold.tp_prod_cstm_agg_dim_us
+    ""
+    , null, [EnableFolding=true])
+in 
+    Source"
+--,nn_31 Customer Custom Agg[market_agg_dim],22,nn,n,n,31 Customer Custom Agg,market_agg_dim,dual,,m,"let
+    Source = Value.NativeQuery(Databricks.Catalogs(#""Server Hostname"", #""HTTP Path"", [Catalog=#""Catalog Name"", Database=null, EnableAutomaticProxyDiscovery=null, Implementation=#""ADBC enable""]){[Name=#""Catalog Name"",Kind=""Database""]}[Data], 
+    ""
+        tp2_gold.tp_mkt_cstm_agg_dim_us
+    ""
+    , null, [EnableFolding=true])
+in 
+    Source"
+--,nn_Custom Agg Bridge[mkt_bridge],23,nn,n,n,Custom Agg Bridge,mkt_bridge,dual,,m,"let
+    Source = Value.NativeQuery(Databricks.Catalogs(#""Server Hostname"", #""HTTP Path"", [Catalog=#""Catalog Name"", Database=null, EnableAutomaticProxyDiscovery=null, Implementation=#""ADBC enable""]){[Name=#""Catalog Name"",Kind=""Database""]}[Data], 
+    ""
+        tp2_gold.tp_mkt_cstm_agg_bridge_us
+    ""
+    , null, [EnableFolding=true])
+in 
+    Source"
+--,nn_Product Agg Bridge[prod_bridge],24,nn,n,n,Product Agg Bridge,prod_bridge,dual,,m,"let
+    Source = Value.NativeQuery(Databricks.Catalogs(#""Server Hostname"", #""HTTP Path"", [Catalog=#""Catalog Name"", Database=null, EnableAutomaticProxyDiscovery=null, Implementation=#""ADBC enable""]){[Name=#""Catalog Name"",Kind=""Database""]}[Data], 
+    ""
+        tp2_gold.tp_prod_cstm_agg_bridge_us
+    ""
+    , null, [EnableFolding=true])
+in 
+    Source"

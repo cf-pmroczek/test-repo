@@ -1,0 +1,1100 @@
+﻿perspective Albertsons
+
+	perspectiveTable '00 Measures'
+
+		perspectiveMeasure '# Stores Selling'
+
+		perspectiveMeasure '# Stores Selling anything in selected time'
+
+		perspectiveMeasure '# Stores Selling anything in selected time IYA'
+
+		perspectiveMeasure '# Stores Selling anything in selected time YA'
+
+		perspectiveMeasure '# Stores Selling Ever'
+
+		perspectiveMeasure '# Stores Selling IYA'
+
+		perspectiveMeasure '# Stores Selling YA'
+
+		perspectiveMeasure 'Aggregated Store Demand Forecast Units For Week'
+
+		perspectiveMeasure 'Aggregated Store Demand Forecast WH_PK For Week'
+
+		perspectiveMeasure 'Aggregated Store Demand Unit Conversion Inner'
+
+		perspectiveMeasure 'Custom Store Forecast Measure $ - 01'
+
+		perspectiveMeasure 'Gross Amount'
+
+		perspectiveMeasure 'Gross Amount IYA'
+
+		perspectiveMeasure 'Gross Amount YA'
+
+		perspectiveMeasure 'InStock Indicator'
+
+		perspectiveMeasure 'Mark Up Mark Down $'
+
+		perspectiveMeasure 'Mark Up Mark Down $ % Chg'
+
+		perspectiveMeasure 'Mark Up Mark Down $ CYA'
+
+		perspectiveMeasure 'Mark Up Mark Down $ IYA'
+
+		perspectiveMeasure 'Mark Up Mark Down $ YA'
+
+		perspectiveMeasure 'Order Forecast Cases For Week'
+
+		perspectiveMeasure 'Order Forecast Whse Pack'
+
+		perspectiveMeasure 'PO Line Cases Delivered'
+
+		perspectiveMeasure 'PO Line Cases Ordered'
+
+		perspectiveMeasure 'PO Line Units Delivered'
+
+		perspectiveMeasure 'PO Line Units Delivered %'
+
+		perspectiveMeasure 'PO Line Units Ordered'
+
+		perspectiveMeasure 'PO Line WH_PK Delivered'
+
+		perspectiveMeasure 'PO Line WH_PK Ordered'
+
+		perspectiveMeasure 'POS $ Sales'
+
+		perspectiveMeasure 'POS $ Sales % Chg'
+
+		perspectiveMeasure 'POS $ Sales CYA'
+
+		perspectiveMeasure 'POS $ Sales IYA'
+
+		perspectiveMeasure 'POS $ Sales L364D'
+
+		perspectiveMeasure 'POS $ Sales YA'
+
+		perspectiveMeasure 'POS Cases Sales'
+
+		perspectiveMeasure 'POS Cases Sales % Chg'
+
+		perspectiveMeasure 'POS Cases Sales CYA'
+
+		perspectiveMeasure 'POS Cases Sales IYA'
+
+		perspectiveMeasure 'POS Cases Sales YA'
+
+		perspectiveMeasure 'POS Unit Sales'
+
+		perspectiveMeasure 'POS Unit Sales % Chg'
+
+		perspectiveMeasure 'POS Unit Sales CYA'
+
+		perspectiveMeasure 'POS Unit Sales IYA'
+
+		perspectiveMeasure 'POS Unit Sales L364D'
+
+		perspectiveMeasure 'POS Unit Sales YA'
+
+		perspectiveMeasure 'POS WH_PK Sales'
+
+		perspectiveMeasure 'POS WH_PK Sales % Chg'
+
+		perspectiveMeasure 'POS WH_PK Sales CYA'
+
+		perspectiveMeasure 'POS WH_PK Sales IYA'
+
+		perspectiveMeasure 'POS WH_PK Sales L364D'
+
+		perspectiveMeasure 'POS WH_PK Sales YA'
+
+		perspectiveMeasure 'Presentation InStock Indicator'
+
+		perspectiveMeasure 'Presentation Stock Units'
+
+		perspectiveMeasure 'Shelf Minimum Units'
+
+		perspectiveMeasure 'Shelf Price'
+
+		perspectiveMeasure 'Store Case Received'
+
+		perspectiveMeasure 'Store Cases On Hand'
+
+		perspectiveMeasure 'Store Cases On Hand YA'
+
+		perspectiveMeasure 'Store Cases On Order'
+
+		perspectiveMeasure 'Store Cases On Order Sum'
+
+		perspectiveMeasure 'Store Cases On Order Sum YA'
+
+		perspectiveMeasure 'Store Cases On Order YA'
+
+		perspectiveMeasure 'Store Cases Received'
+
+		perspectiveMeasure 'Store Cases Received YA'
+
+		perspectiveMeasure 'Store DaysOnHand (POS Units)'
+
+		perspectiveMeasure 'Store DaysOnHand (POS Units) YA'
+
+		perspectiveMeasure 'Store DaysOnHand Avg (POS Units)'
+
+		perspectiveMeasure 'Store DaysOnHand Avg (POS Units) YA'
+
+		perspectiveMeasure 'Store DaysOnOrder (POS Units)'
+
+		perspectiveMeasure 'Store DaysOnOrder Avg (POS Units)'
+
+		perspectiveMeasure 'Store DaysOnOrder Sum (POS $)'
+
+		perspectiveMeasure 'Store DaysOnOrder Sum (POS Units)'
+
+		perspectiveMeasure 'Store Units On Hand'
+
+		perspectiveMeasure 'Store Units On Hand Avg'
+
+		perspectiveMeasure 'Store Units On Hand Avg IYA'
+
+		perspectiveMeasure 'Store Units On Hand Avg YA'
+
+		perspectiveMeasure 'Store Units On Hand Current'
+
+		perspectiveMeasure 'Store Units On Hand IYA'
+
+		perspectiveMeasure 'Store Units On Hand Max'
+
+		perspectiveMeasure 'Store Units On Hand Max IYA'
+
+		perspectiveMeasure 'Store Units On Hand Max YA'
+
+		perspectiveMeasure 'Store Units On Hand Min'
+
+		perspectiveMeasure 'Store Units On Hand Min IYA'
+
+		perspectiveMeasure 'Store Units On Hand Min YA'
+
+		perspectiveMeasure 'Store Units On Hand Sum'
+
+		perspectiveMeasure 'Store Units On Hand Sum IYA'
+
+		perspectiveMeasure 'Store Units On Hand Sum YA'
+
+		perspectiveMeasure 'Store Units On Hand YA'
+
+		perspectiveMeasure 'Store Units On Order'
+
+		perspectiveMeasure 'Store Units On Order Avg'
+
+		perspectiveMeasure 'Store Units On Order Avg IYA'
+
+		perspectiveMeasure 'Store Units On Order Avg YA'
+
+		perspectiveMeasure 'Store Units On Order Current'
+
+		perspectiveMeasure 'Store Units On Order IYA'
+
+		perspectiveMeasure 'Store Units On Order Max'
+
+		perspectiveMeasure 'Store Units On Order Sum'
+
+		perspectiveMeasure 'Store Units On Order Sum IYA'
+
+		perspectiveMeasure 'Store Units On Order Sum YA'
+
+		perspectiveMeasure 'Store Units On Order YA'
+
+		perspectiveMeasure 'Store Units Received'
+
+		perspectiveMeasure 'Store Units Received IYA'
+
+		perspectiveMeasure 'Store Units Received YA'
+
+		perspectiveMeasure 'Store WH_PK On Hand'
+
+		perspectiveMeasure 'Store WH_PK On Hand YA'
+
+		perspectiveMeasure 'Store WH_PK On Order'
+
+		perspectiveMeasure 'Store WH_PK On Order Sum'
+
+		perspectiveMeasure 'Store WH_PK On Order Sum YA'
+
+		perspectiveMeasure 'Store WH_PK On Order YA'
+
+		perspectiveMeasure 'Store WH_PK Received'
+
+		perspectiveMeasure 'Store WH_PK Received YA'
+
+		perspectiveMeasure 'Warehouse $ On Hand'
+
+		perspectiveMeasure 'Warehouse $ On Hand IYA'
+
+		perspectiveMeasure 'Warehouse $ On Hand YA'
+
+		perspectiveMeasure 'Warehouse Store Order Cost'
+
+		perspectiveMeasure 'Warehouse Store Order Cost IYA'
+
+		perspectiveMeasure 'Warehouse Store Order Cost Sum'
+
+		perspectiveMeasure 'Warehouse Store Order Cost Sum IYA'
+
+		perspectiveMeasure 'Warehouse Store Order Cost Sum YA'
+
+		perspectiveMeasure 'Warehouse Store Order Cost YA'
+
+		perspectiveMeasure 'Warehouse Store Order Units Sum'
+
+		perspectiveMeasure 'Warehouse Store Order Units Sum IYA'
+
+		perspectiveMeasure 'Warehouse Store Order Units Sum YA'
+
+		perspectiveMeasure 'Warehouse Supplier Order Cost Sum'
+
+		perspectiveMeasure 'Warehouse Supplier Order Cost Sum IYA'
+
+		perspectiveMeasure 'Warehouse Supplier Order Cost Sum YA'
+
+		perspectiveMeasure 'Whse Case On Hand'
+
+		perspectiveMeasure 'Whse Case On Hand YA'
+
+		perspectiveMeasure 'Whse Cases On Hand'
+
+		perspectiveMeasure 'Whse Cases On Hand YA'
+
+		perspectiveMeasure 'Whse Cases Shipped to Store'
+
+		perspectiveMeasure 'Whse Cases Shipped to Store YA'
+
+		perspectiveMeasure 'Whse Store Order Cases'
+
+		perspectiveMeasure 'Whse Store Order Cases Sum'
+
+		perspectiveMeasure 'Whse Store Order Cases Sum YA'
+
+		perspectiveMeasure 'Whse Store Order Cases YA'
+
+		perspectiveMeasure 'Whse Store Order Units Sum'
+
+		perspectiveMeasure 'Whse Store Order Units Sum IYA'
+
+		perspectiveMeasure 'Whse Store Order Units Sum YA'
+
+		perspectiveMeasure 'Whse Store Order WH_PK'
+
+		perspectiveMeasure 'Whse Store Order WH_PK Sum'
+
+		perspectiveMeasure 'Whse Store Order WH_PK Sum YA'
+
+		perspectiveMeasure 'Whse Store Order WH_PK YA'
+
+		perspectiveMeasure 'Whse Units On Hand'
+
+		perspectiveMeasure 'Whse Units On Hand Avg'
+
+		perspectiveMeasure 'Whse Units On Hand Avg IYA'
+
+		perspectiveMeasure 'Whse Units On Hand Avg YA'
+
+		perspectiveMeasure 'Whse Units On Hand Current'
+
+		perspectiveMeasure 'Whse Units On Hand IYA'
+
+		perspectiveMeasure 'Whse Units On Hand Sum'
+
+		perspectiveMeasure 'Whse Units On Hand Sum IYA'
+
+		perspectiveMeasure 'Whse Units On Hand Sum YA'
+
+		perspectiveMeasure 'Whse Units On Hand YA'
+
+		perspectiveMeasure 'Whse Units Shipped to Store'
+
+		perspectiveMeasure 'Whse Units Shipped to Store IYA'
+
+		perspectiveMeasure 'Whse Units Shipped to Store YA'
+
+		perspectiveMeasure 'Whse WH_PK On Hand'
+
+		perspectiveMeasure 'Whse WH_PK On Hand YA'
+
+		perspectiveMeasure 'Whse WH_PK Shipped to Store'
+
+		perspectiveMeasure 'Whse WH_PK Shipped to Store YA'
+
+	perspectiveTable '00 Measures Custom'
+
+		perspectiveMeasure 'L13W Run Rate'
+
+		perspectiveMeasure 'Store Shorts WH_PK'
+
+	perspectiveTable '10 Data Provider'
+
+		perspectiveColumn 'Anti Trust Exclusion Rationale'
+
+		perspectiveColumn 'Anti Trust Flag'
+
+		perspectiveColumn 'Competitive Data Flag'
+
+		perspectiveColumn 'Customer Abbreviation'
+
+		perspectiveColumn 'Customer Icon URL'
+
+		perspectiveColumn 'Customer Last Complete Month'
+
+		perspectiveColumn 'Customer Last Complete Month End Date'
+
+		perspectiveColumn 'Customer Last Complete Week'
+
+		perspectiveColumn 'Customer Last Complete Week End Date'
+
+		perspectiveColumn 'Customer Last Partial Month'
+
+		perspectiveColumn 'Customer Last Partial Month End Date'
+
+		perspectiveColumn 'Customer Last Partial Week'
+
+		perspectiveColumn 'Customer Last Partial Week End Date'
+
+		perspectiveColumn 'Customer Logo URL'
+
+		perspectiveColumn 'Customer Name'
+
+		perspectiveColumn 'Customer Retailer Name'
+
+		perspectiveColumn data_provider_key
+
+		perspectiveColumn 'Date of most recent Data'
+
+		perspectiveColumn 'Date of most recent Store Inv Data'
+
+		perspectiveColumn 'Date of most recent Whse Inv Data'
+
+		perspectiveColumn 'Day Name of most recent Data'
+
+		perspectiveColumn 'Day Name of most recent Store Inv Data'
+
+		perspectiveColumn 'Day Name of most recent Whse Inv Data'
+
+		perspectiveColumn 'ISO Country Code'
+
+		perspectiveColumn 'ISO Country Number'
+
+		perspectiveColumn 'Market Last Complete Month'
+
+		perspectiveColumn 'Market Last Complete Month End Date'
+
+		perspectiveColumn 'Market Last Complete Week'
+
+		perspectiveColumn 'Market Last Complete Week End Date'
+
+		perspectiveColumn 'Market Last Partial Month'
+
+		perspectiveColumn 'Market Last Partial Month End Date'
+
+		perspectiveColumn 'Market Last Partial Week'
+
+		perspectiveColumn 'Market Last Partial Week End Date'
+
+		perspectiveColumn 'PG Std Area'
+
+		perspectiveColumn 'PG Std Country Group'
+
+		perspectiveColumn 'PG Std Country Name'
+
+		perspectiveColumn 'PG Std Region'
+
+		perspectiveColumn 'PG Std Reporting Group'
+
+		perspectiveColumn 'Product Completeness Type'
+
+		perspectiveColumn 'Purchase Order information available Flag'
+
+		perspectiveColumn 'Real Month Last Complete Month'
+
+		perspectiveColumn 'Real Month Last Complete Month End Date'
+
+		perspectiveColumn 'Real Month Last Partial Month'
+
+		perspectiveColumn 'Real Month Last Partial Month End Date'
+
+		perspectiveColumn 'Source System ID'
+
+		perspectiveColumn 'Standard Last Complete Month'
+
+		perspectiveColumn 'Standard Last Complete Month End Date'
+
+		perspectiveColumn 'Standard Last Complete Week'
+
+		perspectiveColumn 'Standard Last Complete Week End Date'
+
+		perspectiveColumn 'Standard Last Partial Month'
+
+		perspectiveColumn 'Standard Last Partial Month End Date'
+
+		perspectiveColumn 'Standard Last Partial Week'
+
+		perspectiveColumn 'Standard Last Partial Week End Date'
+
+		perspectiveColumn 'Store Inventory Available Flag'
+
+		perspectiveColumn 'Store-Warehouse Linking Strategy'
+
+		perspectiveColumn 'Values Include Sales Tax Flag'
+
+		perspectiveColumn 'Warehouse Inventory Available Flag'
+
+	perspectiveTable '20 Time'
+
+		perspectiveColumn '# of days in Month (445)'
+
+		perspectiveColumn '# of days in Month (Cust)'
+
+		perspectiveColumn '# of days in Month (Real)'
+
+		perspectiveColumn '# of days in Quarter (445)'
+
+		perspectiveColumn '# of days in Quarter (Cust)'
+
+		perspectiveColumn '# of days in Quarter (Real)'
+
+		perspectiveColumn '# of days in Week (445)'
+
+		perspectiveColumn '# of days in Week (Cust)'
+
+		perspectiveColumn '# of days in Year (445)'
+
+		perspectiveColumn '# of days in Year (Cust)'
+
+		perspectiveColumn '# of days in Year (Real)'
+
+		perspectiveColumn 'Cal Month (Cust)'
+
+		perspectiveColumn 'Cal Quarter (Cust)'
+
+		perspectiveColumn 'Cal Week (Cust)'
+
+		perspectiveColumn 'Cal Year (Cust)'
+
+		perspectiveColumn 'Cal Year Order Name (Cust)'
+
+		perspectiveColumn 'Customer Name (Time)'
+
+		perspectiveColumn data_provider_key
+
+		perspectiveColumn 'Day (445)'
+
+		perspectiveColumn 'Day (Cust)'
+
+		perspectiveColumn 'Day (Real)'
+
+		perspectiveColumn 'Day Date (445)'
+
+		perspectiveColumn 'Day Date (Cust)'
+
+		perspectiveColumn 'Day Date (Real)'
+
+		perspectiveColumn 'Day of Month (445)'
+
+		perspectiveColumn 'Day of Month (Cust)'
+
+		perspectiveColumn 'Day of Month (Real)'
+
+		perspectiveColumn 'Day of Quarter (445)'
+
+		perspectiveColumn 'Day of Quarter (Cust)'
+
+		perspectiveColumn 'Day of Quarter (Real)'
+
+		perspectiveColumn 'Day of Week (445)'
+
+		perspectiveColumn 'Day of Week (Cust)'
+
+		perspectiveColumn 'Day of Year (445)'
+
+		perspectiveColumn 'Day of Year (Cust)'
+
+		perspectiveColumn 'Day of Year (Real)'
+
+		perspectiveColumn 'Day Order (445)'
+
+		perspectiveColumn 'Day Order (Cust)'
+
+		perspectiveColumn 'Day Order (Real)'
+
+		perspectiveColumn dp_time_key
+
+		perspectiveColumn 'Month (445)'
+
+		perspectiveColumn 'Month (Cust)'
+
+		perspectiveColumn 'Month (Real)'
+
+		perspectiveColumn 'Month Abbr (445)'
+
+		perspectiveColumn 'Month Abbr (Cust)'
+
+		perspectiveColumn 'Month Abbr (Real)'
+
+		perspectiveColumn 'Month End Date (445)'
+
+		perspectiveColumn 'Month End Date (Cust)'
+
+		perspectiveColumn 'Month End Date (Real)'
+
+		perspectiveColumn 'Month Name (445)'
+
+		perspectiveColumn 'Month Name (Cust)'
+
+		perspectiveColumn 'Month Name (Real)'
+
+		perspectiveColumn 'Month of Quarter (445)'
+
+		perspectiveColumn 'Month of Quarter (Cust)'
+
+		perspectiveColumn 'Month of Quarter (Mkt)'
+
+		perspectiveColumn 'Month of Quarter (Real)'
+
+		perspectiveColumn 'Month of Year (445)'
+
+		perspectiveColumn 'Month of Year (Cust)'
+
+		perspectiveColumn 'Month of Year (Mkt)'
+
+		perspectiveColumn 'Month of Year (Real)'
+
+		perspectiveColumn 'Month Order (445)'
+
+		perspectiveColumn 'Month Order (Cust)'
+
+		perspectiveColumn 'Month Order (Real)'
+
+		perspectiveColumn 'Month Start Date (445)'
+
+		perspectiveColumn 'Month Start Date (Cust)'
+
+		perspectiveColumn 'Month Start Date (Real)'
+
+		perspectiveColumn 'PG Month (445)'
+
+		perspectiveColumn 'PG Month (Cust)'
+
+		perspectiveColumn 'PG Month (Real)'
+
+		perspectiveColumn 'PG Quarter (445)'
+
+		perspectiveColumn 'PG Quarter (Cust)'
+
+		perspectiveColumn 'PG Quarter (Real)'
+
+		perspectiveColumn 'PG Week (445)'
+
+		perspectiveColumn 'PG Week (Cust)'
+
+		perspectiveColumn 'PG Year (445)'
+
+		perspectiveColumn 'PG Year (Cust)'
+
+		perspectiveColumn 'PG Year (Real)'
+
+		perspectiveColumn 'PG Year Order Name (445)'
+
+		perspectiveColumn 'PG Year Order Name (Cust)'
+
+		perspectiveColumn 'PG Year Order Name (Real)'
+
+		perspectiveColumn 'Quarter (445)'
+
+		perspectiveColumn 'Quarter (Cust)'
+
+		perspectiveColumn 'Quarter (Real)'
+
+		perspectiveColumn 'Quarter Abbr (445)'
+
+		perspectiveColumn 'Quarter Abbr (Cust)'
+
+		perspectiveColumn 'Quarter Abbr (Real)'
+
+		perspectiveColumn 'Quarter End Date (445)'
+
+		perspectiveColumn 'Quarter End Date (Cust)'
+
+		perspectiveColumn 'Quarter End Date (Real)'
+
+		perspectiveColumn 'Quarter Start Date (445)'
+
+		perspectiveColumn 'Quarter Start Date (Cust)'
+
+		perspectiveColumn 'Quarter Start Date (Real)'
+
+		perspectiveColumn 'Source System ID (Time)'
+
+		perspectiveColumn 'Store Inv Day Order (445)'
+
+		perspectiveColumn 'Store Inv Day Order (Cust)'
+
+		perspectiveColumn 'Store Inv Day Order (Real)'
+
+		perspectiveColumn 'Store Inv Week Order (445)'
+
+		perspectiveColumn 'Store Inv Week Order (Cust)'
+
+		perspectiveColumn 'Week (445)'
+
+		perspectiveColumn 'Week (Cust)'
+
+		perspectiveColumn 'Week Abbr (445)'
+
+		perspectiveColumn 'Week Abbr (Cust)'
+
+		perspectiveColumn 'Week End Date (445)'
+
+		perspectiveColumn 'Week End Date (Cust)'
+
+		perspectiveColumn 'Week ending Fri (445)'
+
+		perspectiveColumn 'Week ending Mon (445)'
+
+		perspectiveColumn 'Week ending Sat (445)'
+
+		perspectiveColumn 'Week ending Sun (445)'
+
+		perspectiveColumn 'Week ending Thu (445)'
+
+		perspectiveColumn 'Week ending Tue (445)'
+
+		perspectiveColumn 'Week ending Wed (445)'
+
+		perspectiveColumn 'Week of Month (445)'
+
+		perspectiveColumn 'Week of Month (Cust)'
+
+		perspectiveColumn 'Week of Month (Mkt)'
+
+		perspectiveColumn 'Week of Quarter (445)'
+
+		perspectiveColumn 'Week of Quarter (Cust)'
+
+		perspectiveColumn 'Week of Quarter (Mkt)'
+
+		perspectiveColumn 'Week of Year (445)'
+
+		perspectiveColumn 'Week of Year (Cust)'
+
+		perspectiveColumn 'Week Order (445)'
+
+		perspectiveColumn 'Week Order (Cust)'
+
+		perspectiveColumn 'Week Start Date (445)'
+
+		perspectiveColumn 'Week Start Date (Cust)'
+
+		perspectiveColumn 'Weekday Long Name (445)'
+
+		perspectiveColumn 'Weekday Long Name (Cust)'
+
+		perspectiveColumn 'Weekday Long Name (Real)'
+
+		perspectiveColumn 'Weekday Name (445)'
+
+		perspectiveColumn 'Weekday Name (Cust)'
+
+		perspectiveColumn 'Weekday Name (Real)'
+
+		perspectiveColumn 'Whse Inv Day Order (Real)'
+
+		perspectiveColumn 'Whse Inv Week Order (445)'
+
+		perspectiveColumn 'Year (445)'
+
+		perspectiveColumn 'Year (Cust)'
+
+		perspectiveColumn 'Year (Real)'
+
+		perspectiveColumn 'Year Abbr (445)'
+
+		perspectiveColumn 'Year Abbr (Cust)'
+
+		perspectiveColumn 'Year Abbr (Real)'
+
+		perspectiveColumn 'Year End Date (445)'
+
+		perspectiveColumn 'Year End Date (Cust)'
+
+		perspectiveColumn 'Year End Date (Real)'
+
+		perspectiveColumn 'Year Order Name (445)'
+
+		perspectiveColumn 'Year Order Name (Cust)'
+
+		perspectiveColumn 'Year Order Name (Real)'
+
+		perspectiveColumn 'Year Start Date (445)'
+
+		perspectiveColumn 'Year Start Date (Cust)'
+
+		perspectiveColumn 'Year Start Date (Real)'
+
+	perspectiveTable '21 Time Rolling (445)'
+
+		perspectiveColumn '# of days in period (445)'
+
+		perspectiveColumn 'Customer Name (Time Rolling (445))'
+
+		perspectiveColumn 'End Date (445)'
+
+		perspectiveColumn 'Order (445)'
+
+		perspectiveColumn 'Period Name (445)'
+
+		perspectiveColumn 'Period Name for YA (445)'
+
+		perspectiveColumn 'Period Type (445)'
+
+		perspectiveColumn 'Source System ID (Time Rolling (445))'
+
+		perspectiveColumn 'Start Date (445)'
+
+		perspectiveColumn 'Year Indicator (445)'
+
+	perspectiveTable '21 Time Rolling (Cust)'
+
+		perspectiveColumn '# of days in period (Cust)'
+
+		perspectiveColumn 'Customer Name (Time Rolling (Cust))'
+
+		perspectiveColumn 'End Date (Cust)'
+
+		perspectiveColumn 'Order (Cust)'
+
+		perspectiveColumn 'Period Name (Cust)'
+
+		perspectiveColumn 'Period Name for YA (Cust)'
+
+		perspectiveColumn 'Period Type (Cust)'
+
+		perspectiveColumn 'Source System ID (Time Rolling (Cust))'
+
+		perspectiveColumn 'Start Date (Cust)'
+
+		perspectiveColumn 'Year Indicator (Cust)'
+
+	perspectiveTable '21 Time Rolling (Real)'
+
+		perspectiveColumn '# of days in period (Real)'
+
+		perspectiveColumn 'Customer Name (Time Rolling (Real))'
+
+		perspectiveColumn 'End Date (Real)'
+
+		perspectiveColumn 'Order (Real)'
+
+		perspectiveColumn 'Period Name (Real)'
+
+		perspectiveColumn 'Period Name for YA (Real)'
+
+		perspectiveColumn 'Period Type (Real)'
+
+		perspectiveColumn 'Source System ID (Time Rolling (Real))'
+
+		perspectiveColumn 'Start Date (Real)'
+
+		perspectiveColumn 'Year Indicator (Real)'
+
+	perspectiveTable '22 Time Order Forecast'
+
+		perspectiveColumn 'Aggregated Store Demand Forecast Version'
+
+		perspectiveColumn 'Aggregated Store Demand Forecast Week End Date'
+
+		perspectiveColumn 'Customer Name (Time Order Forecast)'
+
+		perspectiveColumn 'Forecast Version Rank'
+
+		perspectiveColumn 'Order Forecast Lag'
+
+		perspectiveColumn 'Order Forecast Latest Flag'
+
+		perspectiveColumn 'Order Forecast Version Week (445)'
+
+		perspectiveColumn 'Order Forecast Version Week (Cust)'
+
+		perspectiveColumn 'Order Forecasted Week Version Order'
+
+		perspectiveColumn 'Source System ID (Time Order Forecast)'
+
+	perspectiveTable '31 Product'
+
+		perspectiveColumn 'Category Desc'
+
+		perspectiveColumn CIC
+
+		perspectiveColumn CICUPC
+
+		perspectiveColumn CSC
+
+		perspectiveColumn 'CSC Description'
+
+		perspectiveColumn 'Cust Category ID'
+
+		perspectiveColumn 'Cust Class'
+
+		perspectiveColumn 'Cust Class ID'
+
+		perspectiveColumn 'Cust Item Number'
+
+		perspectiveColumn 'Cust Product Group ID'
+
+		perspectiveColumn 'Cust Product Name'
+
+		perspectiveColumn 'Cust Sub Class'
+
+		perspectiveColumn 'Cust Sub Class ID'
+
+		perspectiveColumn 'Cust Sub Sub Class'
+
+		perspectiveColumn 'Cust Sub Sub Class ID'
+
+		perspectiveColumn 'Cust Vendor Number'
+
+		perspectiveColumn Department
+
+		perspectiveColumn 'Group Category'
+
+		perspectiveColumn 'Group Desc'
+
+		perspectiveColumn 'Item UPC'
+
+		perspectiveColumn 'Market GTIN'
+
+		perspectiveColumn 'MasterMinder Product ID'
+
+		perspectiveColumn 'PG Std Brand'
+
+		perspectiveColumn 'PG Std Brand (Hier)'
+
+		perspectiveColumn 'PG Std Brand Detail (Hier)'
+
+		perspectiveColumn 'PG Std Brand Element (Hier)'
+
+		perspectiveColumn 'PG Std Case GTIN Code'
+
+		perspectiveColumn 'PG Std Category'
+
+		perspectiveColumn 'PG Std Category (Hier)'
+
+		perspectiveColumn 'PG Std Form'
+
+		perspectiveColumn 'PG Std Form (Hier)'
+
+		perspectiveColumn 'PG Std FPC'
+
+		perspectiveColumn 'PG Std Freq of Use'
+
+		perspectiveColumn 'PG Std Gender'
+
+		perspectiveColumn 'PG Std GTIN'
+
+		perspectiveColumn 'PG Std Life Cycle Stage'
+
+		perspectiveColumn 'PG Std Manufacturer'
+
+		perspectiveColumn 'PG Std Price Tier'
+
+		perspectiveColumn 'PG Std Product Form Detail'
+
+		perspectiveColumn 'PG Std Product Form Group'
+
+		perspectiveColumn 'PG Std Product Name'
+
+		perspectiveColumn 'PG Std Product Size'
+
+		perspectiveColumn 'PG Std Product Tier'
+
+		perspectiveColumn 'PG Std Product Usage'
+
+		perspectiveColumn 'PG Std Scent Detail'
+
+		perspectiveColumn 'PG Std Scent Group'
+
+		perspectiveColumn 'PG Std Sector'
+
+		perspectiveColumn 'PG Std Sector (Hier)'
+
+		perspectiveColumn 'PG Std Segment'
+
+		perspectiveColumn 'PG Std Segment (Hier)'
+
+		perspectiveColumn 'PG Std Stat Factor'
+
+		perspectiveColumn 'PG Std Sub Brand'
+
+		perspectiveColumn 'PG Std Sub Sector'
+
+		perspectiveColumn 'PG Std Sub Sector (Hier)'
+
+		perspectiveColumn 'PG Std Total Products (Hier)'
+
+		perspectiveColumn 'Promoted Product Group (PPG)'
+
+		perspectiveColumn SMIC
+
+		perspectiveColumn 'Source System ID (Product)'
+
+		perspectiveColumn 'Supplier to Whs Outer Case Quantity'
+
+		perspectiveColumn 'Vendor UPC Number'
+
+		perspectiveColumn 'Whs to Store Inner Case Quantity'
+
+	perspectiveTable '51 Warehouse'
+
+		perspectiveColumn City
+
+		perspectiveColumn 'Distribution Center ID'
+
+		perspectiveColumn 'Source System ID (Warehouse)'
+
+		perspectiveColumn State
+
+		perspectiveColumn Street
+
+		perspectiveColumn 'Warehouse Name'
+
+		perspectiveColumn 'Warehouse Number'
+
+		perspectiveColumn wh_key
+
+		perspectiveColumn 'Whse Division ID'
+
+		perspectiveColumn 'Whse Division Name'
+
+		perspectiveColumn 'Zip Code'
+
+	perspectiveTable '61 Store'
+
+		perspectiveColumn City
+
+		perspectiveColumn 'Customer Banner Name'
+
+		perspectiveColumn 'MasterMinder Store ID'
+
+		perspectiveColumn 'PG Std Area'
+
+		perspectiveColumn 'PG Std Country Group'
+
+		perspectiveColumn 'PG Std Country Name'
+
+		perspectiveColumn 'PG Std Region'
+
+		perspectiveColumn 'PG Std Reporting Group'
+
+		perspectiveColumn 'Source System ID (Store)'
+
+		perspectiveColumn State
+
+		perspectiveColumn 'Store Division ID'
+
+		perspectiveColumn 'Store Division Name'
+
+		perspectiveColumn 'Store Latitude'
+
+		perspectiveColumn 'Store Longitude'
+
+		perspectiveColumn 'Store Number'
+
+		perspectiveColumn Street
+
+		perspectiveColumn 'Zip Code'
+
+	perspectiveTable '80 PO Create Date'
+
+		perspectiveColumn 'PO Create Date'
+
+	perspectiveTable '80 PO Current Delivery Deadline'
+
+		perspectiveColumn 'PO Current Delivery Deadline'
+
+	perspectiveTable '80 PO Delivered Date'
+
+		perspectiveColumn 'PO Delivered Date'
+
+	perspectiveTable '80 PO Line Number'
+
+		perspectiveColumn 'PO Line Number'
+
+	perspectiveTable '80 PO Number'
+
+		perspectiveColumn 'PO Number'
+
+	perspectiveTable '80 PO Status'
+
+		perspectiveColumn 'PO Status'
+
+	perspectiveTable '90 Corp CIC Status Code'
+
+		perspectiveColumn 'Corp CIC Status Code'
+
+	perspectiveTable '90 Display Item Indicator'
+
+		perspectiveColumn 'Display Item Indicator'
+
+	perspectiveTable '90 Presentation Stock Last Update'
+
+		perspectiveColumn 'Presentation Stock Last Update'
+
+	perspectiveTable '90 Presentation Type Desc'
+
+		perspectiveColumn 'Presentation Type Desc'
+
+	perspectiveTable '90 Retail Status Active Indicator'
+
+		perspectiveColumn 'Retail Status Active Indicator'
+
+	perspectiveTable '90 ROG CIC Status Code'
+
+		perspectiveColumn 'ROG CIC Status Code'
+
+	perspectiveTable '90 ROG ID'
+
+		perspectiveColumn 'ROG ID'
+
+	perspectiveTable '90 ROG UPC Status Code'
+
+		perspectiveColumn 'ROG UPC Status Code'
+
+	perspectiveTable '90 Store Auth First Date'
+
+		perspectiveColumn 'Store Auth First Date'
+
+	perspectiveTable '90 Store Auth Last Date'
+
+		perspectiveColumn 'Store Auth Last Date'
+
+	perspectiveTable '90 Store Auth Status Code'
+
+		perspectiveColumn 'Store Auth Status Code'
+
+	perspectiveTable '95 Buyer ID'
+
+		perspectiveColumn 'Buyer ID'
+
+	perspectiveTable '95 Buyer Name'
+
+		perspectiveColumn 'Buyer Name'
+
+	perspectiveTable '95 On Order Ind'
+
+		perspectiveColumn 'On Order Ind'
+
+	perspectiveTable '95 Whse Item Status Code'
+
+		perspectiveColumn 'Whse Item Status Code'
+
+	annotation associated_ssids =
+			cds_3995
+			cds_4089
+
+	annotation code = P21
+

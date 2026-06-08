@@ -1,0 +1,636 @@
+﻿table '10 Data Provider'
+
+	column 'Anti Trust Exclusion Rationale'
+		dataType: string
+		displayFolder: 10 Customer Details\40 Technical Data
+		summarizeBy: none
+
+		annotation 'Business Description' = Description of why the Anti Trust Falg is set to 0 if outside of USA eg Only Category Managers/Captains have access.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = ANTI_TRUST_EXCL_RATIONALE
+
+	column 'Anti Trust Flag'
+		dataType: int64
+		formatString: 0
+		displayFolder: 10 Customer Details\40 Technical Data
+		summarizeBy: none
+
+		annotation 'Business Description' = Is this SSID in scope for the antitrust filters; USA = 0 ie not anti-trust filtered, Rest of world = 1 ie anti-trust filtered. If the customer has an exception ie there is a reason why not filtered then flag = 0. Exceptions must be write down why and who authorised in the "Anti Trust Exclusion Rationale" field eg Only Category Managers/Captains have access.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = ANTI_TRUST_FLAG
+
+	column 'Competitive Data Flag'
+		dataType: int64
+		formatString: 0
+		displayFolder: 10 Customer Details\40 Technical Data
+		summarizeBy: none
+
+		annotation 'Business Description' = 0=does not contain comptetitor data, 1= does contain competitior data. Note that P&G data with Category Totals should be =0
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = COMP_DATA_FLAG
+
+	column 'Customer Abbreviation'
+		dataType: string
+		displayFolder: 10 Customer Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Abreviation of the Customer Name eg "WM" for WalMart
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = CUST_ABBR
+
+	column 'Customer Icon URL'
+		dataType: string
+		displayFolder: 10 Customer Details\40 Technical Data
+		summarizeBy: none
+
+		annotation 'Business Description' = URL to picture of Retailer Icon (same as Logo butsmall standard size)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = Cust_Icon_URL
+
+	column 'Customer Last Complete Month'
+		dataType: string
+		displayFolder: 10 Customer Details\20 Data Refresh Dates
+		summarizeBy: none
+
+		annotation 'Business Description' = Month Name of the Last COMPLETE Month using the Customer Calendar. Where a retailer sends full months ie no summarisation from days, this will be the same as the Partial Month
+
+		annotation 'Calculation Explanation' = Meta Data - Data is stored in Fastmart Table. Contact Operations to change
+
+		annotation sourceColumnDbr = cust_lm_name
+
+	column 'Customer Last Complete Month End Date'
+		dataType: dateTime
+		displayFolder: 10 Customer Details\20 Data Refresh Dates
+		summarizeBy: none
+
+		annotation 'Business Description' = Month End Date of the Last COMPLETE Month using the Customer Calendar. Where a retailer sends full months ie no summarisation from days, this will be the same as the Partial Month
+
+		annotation 'Calculation Explanation' = Meta Data - Data is stored in Fastmart Table. Contact Operations to change
+
+		annotation sourceColumnDbr = cust_lm_end_date
+
+	column 'Customer Last Complete Week'
+		dataType: string
+		displayFolder: 10 Customer Details\20 Data Refresh Dates
+		summarizeBy: none
+
+		annotation 'Business Description' = Week Name of the Last COMPLETE Week using the Customer Calendar. Where a retailer sends full weeks ie no summarisation from days, this will be the same as the Partial Week.
+
+		annotation 'Calculation Explanation' = Meta Data - Data is stored in Fastmart Table. Contact Operations to change
+
+		annotation sourceColumnDbr = cust_lw_name
+
+	column 'Customer Last Complete Week End Date'
+		dataType: dateTime
+		displayFolder: 10 Customer Details\20 Data Refresh Dates
+		summarizeBy: none
+
+		annotation 'Business Description' = Week End Date of the Last COMPLETE Week using the Customer Calendar. Where a retailer sends full weeks ie no summarisation from days, this will be the same as the Partial Week.
+
+		annotation 'Calculation Explanation' = Meta Data - Data is stored in Fastmart Table. Contact Operations to change
+
+		annotation sourceColumnDbr = cust_lw_end_date
+
+	column 'Customer Last Partial Month'
+		dataType: string
+		displayFolder: 10 Customer Details\20 Data Refresh Dates
+		summarizeBy: none
+
+		annotation 'Business Description' = Month Name of most recent data sent using the Customer Calendar. Where a retailer sends full months ie no summarisation from days, this will be the same as the Last Complete Month
+
+		annotation 'Calculation Explanation' = Meta Data - Data is stored in Fastmart Table. Contact Operations to change
+
+		annotation sourceColumnDbr = cust_cm_name
+
+	column 'Customer Last Partial Month End Date'
+		dataType: dateTime
+		displayFolder: 10 Customer Details\20 Data Refresh Dates
+		summarizeBy: none
+
+		annotation 'Business Description' = Month End Date of most recent data sent using the Customer Calendar. Where a retailer sends full months ie no summarisation from days, this will be the same as the Last Complete Month
+
+		annotation 'Calculation Explanation' = Meta Data - Data is stored in Fastmart Table. Contact Operations to change
+
+		annotation sourceColumnDbr = cust_cm_end_date
+
+	column 'Customer Last Partial Week'
+		dataType: string
+		displayFolder: 10 Customer Details\20 Data Refresh Dates
+		summarizeBy: none
+
+		annotation 'Business Description' = Week Name of most recent data sent using the Customer Calendar. Where a retailer sends full weeks ie no summarisation from days, this will be the same as the Last Complete Week
+
+		annotation 'Calculation Explanation' = Meta Data - Data is stored in Fastmart Table. Contact Operations to change
+
+		annotation sourceColumnDbr = cust_cw_name
+
+	column 'Customer Last Partial Week End Date'
+		dataType: dateTime
+		displayFolder: 10 Customer Details\20 Data Refresh Dates
+		summarizeBy: none
+
+		annotation 'Business Description' = Week End Date of most recent data sent using the Customer Calendar. Where a retailer sends full weeks ie no summarisation from days, this will be the same as the Last Complete Week
+
+		annotation 'Calculation Explanation' = Meta Data - Data is stored in Fastmart Table. Contact Operations to change
+
+		annotation sourceColumnDbr = cust_cw_end_date
+
+	column 'Customer Logo URL'
+		dataType: string
+		displayFolder: 10 Customer Details\40 Technical Data
+		summarizeBy: none
+
+		annotation 'Business Description' = URL to picture of Retailer Logo
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = Cust_Logo_URL
+
+	column 'Customer Name'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = Name of Customer and Country eg "Walmart US". Assigned once during implementation setup. Can be changed by Operations via ticket.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = CUST_NAME
+
+	column 'Customer Retailer Name'
+		dataType: string
+		displayFolder: 10 Customer Details
+		summarizeBy: none
+
+		annotation 'Business Description' = Name of Customer. This is the Holding Company or Group Name and is not country specific e.g. "Walmart" rather than "Walmart US" or "Carrefour" rather than Carrefour FR". Assigned once during implementation setup. Can be changed by Operations via ticket.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = RETLR
+
+	column data_provider_key
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+
+		annotation 'Business Description' = Name of Customer and Country eg "Walmart US". Assigned once during implementation setup. Can be changed by Operations via ticket.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = data_provider_key
+
+	column 'Date of most recent Data'
+		dataType: dateTime
+		displayFolder: 10 Customer Details\20 Data Refresh Dates
+		summarizeBy: none
+
+		annotation 'Business Description' = Date for most recent data sent. Usually the end Date for weeks or Months but may be the start or mid date of a period of days
+
+		annotation 'Calculation Explanation' = Meta Data - Data is stored in Fastmart Table. Contact Operations to change
+
+		annotation sourceColumnDbr = last_day_date
+
+	column 'Date of most recent Store Inv Data'
+		dataType: dateTime
+		displayFolder: 10 Customer Details\20 Data Refresh Dates
+		summarizeBy: none
+
+		annotation 'Business Description' = Date for most recent data sent. Usually the end Date for weeks or Months but may be the start or mid date of a period of days
+
+		annotation 'Calculation Explanation' = Meta Data - Data is stored in Fastmart Table. Contact Operations to change
+
+		annotation sourceColumnDbr = last_inv_pos_date
+
+	column 'Date of most recent Whse Inv Data'
+		dataType: dateTime
+		displayFolder: 10 Customer Details\20 Data Refresh Dates
+		summarizeBy: none
+
+		annotation 'Business Description' = Date for most recent data sent. Usually the end Date for weeks or Months but may be the start or mid date of a period of days
+
+		annotation 'Calculation Explanation' = Meta Data - Data is stored in Fastmart Table. Contact Operations to change
+
+		annotation sourceColumnDbr = last_inv_wh_date
+
+	column 'Day Name of most recent Data'
+		dataType: string
+		displayFolder: 10 Customer Details\20 Data Refresh Dates
+		summarizeBy: none
+
+		annotation 'Business Description' = Day Name e.g. Sun for the most recent data sent. Usually the end Date for weeks or Months but may be the start or mid date of a period of days
+
+		annotation 'Calculation Explanation' = Meta Data - Data is stored in Fastmart Table. Contact Operations to change
+
+		annotation sourceColumnDbr = last_day_name
+
+	column 'Day Name of most recent Store Inv Data'
+		dataType: string
+		displayFolder: 10 Customer Details\20 Data Refresh Dates
+		summarizeBy: none
+
+		annotation 'Business Description' = Day Name e.g. Sun for the most recent data sent. Usually the end Date for weeks or Months but may be the start or mid date of a period of days
+
+		annotation 'Calculation Explanation' = Meta Data - Data is stored in Fastmart Table. Contact Operations to change
+
+		annotation sourceColumnDbr = last_inv_pos_day_name
+
+	column 'Day Name of most recent Whse Inv Data'
+		dataType: string
+		displayFolder: 10 Customer Details\20 Data Refresh Dates
+		summarizeBy: none
+
+		annotation 'Business Description' = Day Name e.g. Sun for the most recent data sent. Usually the end Date for weeks or Months but may be the start or mid date of a period of days
+
+		annotation 'Calculation Explanation' = Meta Data - Data is stored in Fastmart Table. Contact Operations to change
+
+		annotation sourceColumnDbr = last_inv_wh_day_name
+
+	column 'ISO Country Code'
+		dataType: string
+		displayFolder: 10 Customer Details\10 Country
+		summarizeBy: none
+
+		annotation 'Business Description' = 2 letter ISO code eg DE = Germany, US = USA, ES=Spain, CN=China
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = iso_country_alpha_code
+
+	column 'ISO Country Number'
+		dataType: string
+		displayFolder: 10 Customer Details\10 Country
+		summarizeBy: none
+
+		annotation 'Business Description' = 3 Number ISO code for the country e.g USA = 840
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = iso_country_numeric_code
+
+	column 'Market Last Complete Month'
+		dataType: string
+		displayFolder: 10 Customer Details\20 Data Refresh Dates
+		summarizeBy: none
+
+		annotation 'Business Description' = Month Name of the Last COMPLETE Month using the Market Calendar. Where a retailer sends full months ie no summarisation from days, this will be the same as the Partial Month
+
+		annotation 'Calculation Explanation' = Meta Data - Data is stored in Fastmart Table. Contact Operations to change
+
+		annotation sourceColumnDbr = mkt_lm_name
+
+	column 'Market Last Complete Month End Date'
+		dataType: dateTime
+		displayFolder: 10 Customer Details\20 Data Refresh Dates
+		summarizeBy: none
+
+		annotation 'Business Description' = Month End Date of the Last COMPLETE Month using the Market Calendar. Where a retailer sends full months ie no summarisation from days, this will be the same as the Partial Month
+
+		annotation 'Calculation Explanation' = Meta Data - Data is stored in Fastmart Table. Contact Operations to change
+
+		annotation sourceColumnDbr = mkt_lm_end_date
+
+	column 'Market Last Complete Week'
+		dataType: string
+		displayFolder: 10 Customer Details\20 Data Refresh Dates
+		summarizeBy: none
+
+		annotation 'Business Description' = Week Name of the Last COMPLETE Week using the Market Calendar. Where a retailer sends full weeks ie no summarisation from days, this will be the same as the Partial Week.
+
+		annotation 'Calculation Explanation' = Meta Data - Data is stored in Fastmart Table. Contact Operations to change
+
+		annotation sourceColumnDbr = mkt_lw_name
+
+	column 'Market Last Complete Week End Date'
+		dataType: dateTime
+		displayFolder: 10 Customer Details\20 Data Refresh Dates
+		summarizeBy: none
+
+		annotation 'Business Description' = Week End Date of the Last COMPLETE Week using the Market Calendar. Where a retailer sends full weeks ie no summarisation from days, this will be the same as the Partial Week.
+
+		annotation 'Calculation Explanation' = Meta Data - Data is stored in Fastmart Table. Contact Operations to change
+
+		annotation sourceColumnDbr = mkt_lw_end_date
+
+	column 'Market Last Partial Month'
+		dataType: string
+		displayFolder: 10 Customer Details\20 Data Refresh Dates
+		summarizeBy: none
+
+		annotation 'Business Description' = Month Name of most recent data sent using the Market Calendar. Where a retailer sends full months ie no summarisation from days, this will be the same as the Last Complete Month
+
+		annotation 'Calculation Explanation' = Meta Data - Data is stored in Fastmart Table. Contact Operations to change
+
+		annotation sourceColumnDbr = mkt_cm_name
+
+	column 'Market Last Partial Month End Date'
+		dataType: dateTime
+		displayFolder: 10 Customer Details\20 Data Refresh Dates
+		summarizeBy: none
+
+		annotation 'Business Description' = Month End Date of most recent data sent using the Market Calendar. Where a retailer sends full months ie no summarisation from days, this will be the same as the Last Complete Month
+
+		annotation 'Calculation Explanation' = Meta Data - Data is stored in Fastmart Table. Contact Operations to change
+
+		annotation sourceColumnDbr = mkt_cm_end_date
+
+	column 'Market Last Partial Week'
+		dataType: string
+		displayFolder: 10 Customer Details\20 Data Refresh Dates
+		summarizeBy: none
+
+		annotation 'Business Description' = Week Name of most recent data sent using the Market Calendar. Where a retailer sends full weeks ie no summarisation from days, this will be the same as the Last Complete Week
+
+		annotation 'Calculation Explanation' = Meta Data - Data is stored in Fastmart Table. Contact Operations to change
+
+		annotation sourceColumnDbr = mkt_cw_name
+
+	column 'Market Last Partial Week End Date'
+		dataType: dateTime
+		displayFolder: 10 Customer Details\20 Data Refresh Dates
+		summarizeBy: none
+
+		annotation 'Business Description' = Week End Date of most recent data sent using the Market Calendar. Where a retailer sends full weeks ie no summarisation from days, this will be the same as the Last Complete Week
+
+		annotation 'Calculation Explanation' = Meta Data - Data is stored in Fastmart Table. Contact Operations to change
+
+		annotation sourceColumnDbr = mkt_cw_end_date
+
+	column 'PG Std Area'
+		dataType: string
+		displayFolder: 10 Customer Details\10 Country
+		summarizeBy: none
+
+		annotation sourceColumnDbr = geo_lvl_3_name
+
+	column 'PG Std Country Group'
+		dataType: string
+		displayFolder: 10 Customer Details\10 Country
+		summarizeBy: none
+
+		annotation 'Business Description' = Country Clusters eg. DACH is Germany (D), (A)ustria, Swizerland (CH) or Northern Europe is UK + Nordics
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = geo_lvl_4_name
+
+	column 'PG Std Country Name'
+		dataType: string
+		displayFolder: 10 Customer Details\10 Country
+		summarizeBy: none
+
+		annotation sourceColumnDbr = geo_lvl_6_name
+
+	column 'PG Std Region'
+		dataType: string
+		displayFolder: 10 Customer Details\10 Country
+		summarizeBy: none
+
+		annotation 'Business Description' = Region Name eg. NA, LA, IMEA, Europe, Asia
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = geo_lvl_2_name
+
+	column 'PG Std Reporting Group'
+		dataType: string
+		displayFolder: 10 Customer Details\10 Country
+		summarizeBy: none
+
+		annotation sourceColumnDbr = geo_lvl_5_name
+
+	column 'Product Completeness Type'
+		dataType: string
+		displayFolder: 10 Customer Details\40 Technical Data
+		summarizeBy: none
+
+		annotation 'Business Description' = Description: Does this SSID include Competitor Data - values; "PG Only", "PG and Total of all other manufacturers", "P&G and other Manufacturers Product Detail", "P&G and other Manufacturers sub-Brand or Brand details"
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = PROD_COMPL_TYPE
+
+	column 'Purchase Order information available Flag'
+		dataType: int64
+		formatString: 0
+		displayFolder: 10 Customer Details\40 Technical Data
+		summarizeBy: none
+
+		annotation 'Business Description' = Does the SSID include Purchase Order Data  1= Yes, 0 = No
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = PURCH_ORDR_INF_AVAIL_FLAG
+
+	column 'Real Month Last Complete Month'
+		dataType: string
+		displayFolder: 10 Customer Details\20 Data Refresh Dates
+		summarizeBy: none
+
+		annotation 'Business Description' = Month Name of the Last COMPLETE Month using the Real Month Calendar. Where a retailer sends full months ie no summarisation from days, this will be the same as the Partial Month
+
+		annotation 'Calculation Explanation' = Meta Data - Data is stored in Fastmart Table. Contact Operations to change
+
+		annotation sourceColumnDbr = real_lm_name
+
+	column 'Real Month Last Complete Month End Date'
+		dataType: dateTime
+		displayFolder: 10 Customer Details\20 Data Refresh Dates
+		summarizeBy: none
+
+		annotation 'Business Description' = Month End Date of the Last COMPLETE Month using the Real Month Calendar. Where a retailer sends full months ie no summarisation from days, this will be the same as the Partial Month
+
+		annotation 'Calculation Explanation' = Meta Data - Data is stored in Fastmart Table. Contact Operations to change
+
+		annotation sourceColumnDbr = real_lm_end_date
+
+	column 'Real Month Last Partial Month'
+		dataType: string
+		displayFolder: 10 Customer Details\20 Data Refresh Dates
+		summarizeBy: none
+
+		annotation 'Business Description' = Month Name of most recent data sent using the Real Month Calendar. Where a retailer sends full months ie no summarisation from days, this will be the same as the Last Complete Month
+
+		annotation 'Calculation Explanation' = Meta Data - Data is stored in Fastmart Table. Contact Operations to change
+
+		annotation sourceColumnDbr = real_cm_name
+
+	column 'Real Month Last Partial Month End Date'
+		dataType: dateTime
+		displayFolder: 10 Customer Details\20 Data Refresh Dates
+		summarizeBy: none
+
+		annotation 'Business Description' = Month End Date of most recent data sent using the Real Month Calendar. Where a retailer sends full months ie no summarisation from days, this will be the same as the Last Complete Month
+
+		annotation 'Calculation Explanation' = Meta Data - Data is stored in Fastmart Table. Contact Operations to change
+
+		annotation sourceColumnDbr = real_cm_end_date
+
+	column 'Source System ID'
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+
+		annotation 'Business Description' = Customer Unique ID - used for access control. Sssigned to each during implementation. It is unique identification number of retailer and cannot be changed without complete re-implementation.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = SRCE_SYS_ID
+
+	column 'Standard Last Complete Month'
+		dataType: string
+		displayFolder: 10 Customer Details\20 Data Refresh Dates
+		summarizeBy: none
+
+		annotation 'Business Description' = Month Name of the Last COMPLETE Month using the Standard 445 Calendar. Where a retailer sends full months ie no summarisation from days, this will be the same as the Partial Month
+
+		annotation 'Calculation Explanation' = Meta Data - Data is stored in Fastmart Table. Contact Operations to change
+
+		annotation sourceColumnDbr = cal_lm_name
+
+	column 'Standard Last Complete Month End Date'
+		dataType: dateTime
+		displayFolder: 10 Customer Details\20 Data Refresh Dates
+		summarizeBy: none
+
+		annotation 'Business Description' = Month End Date of the Last COMPLETE Month using the Standard 445 Calendar. Where a retailer sends full months ie no summarisation from days, this will be the same as the Partial Month
+
+		annotation 'Calculation Explanation' = Meta Data - Data is stored in Fastmart Table. Contact Operations to change
+
+		annotation sourceColumnDbr = cal_lm_end_date
+
+	column 'Standard Last Complete Week'
+		dataType: string
+		displayFolder: 10 Customer Details\20 Data Refresh Dates
+		summarizeBy: none
+
+		annotation 'Business Description' = Week Name of the Last COMPLETE Week using the Standard 445 Calendar. Where a retailer sends full weeks ie no summarisation from days, this will be the same as the Partial Week.
+
+		annotation 'Calculation Explanation' = Meta Data - Data is stored in Fastmart Table. Contact Operations to change
+
+		annotation sourceColumnDbr = cal_lw_name
+
+	column 'Standard Last Complete Week End Date'
+		dataType: dateTime
+		displayFolder: 10 Customer Details\20 Data Refresh Dates
+		summarizeBy: none
+
+		annotation 'Business Description' = Week End Date of the Last COMPLETE Week using the Standard 445 Calendar. Where a retailer sends full weeks ie no summarisation from days, this will be the same as the Partial Week.
+
+		annotation 'Calculation Explanation' = Meta Data - Data is stored in Fastmart Table. Contact Operations to change
+
+		annotation sourceColumnDbr = cal_lw_end_date
+
+	column 'Standard Last Partial Month'
+		dataType: string
+		displayFolder: 10 Customer Details\20 Data Refresh Dates
+		summarizeBy: none
+
+		annotation 'Business Description' = Month Name of most recent data sent using the Standard 445 Calendar. Where a retailer sends full months ie no summarisation from days, this will be the same as the Last Complete Month
+
+		annotation 'Calculation Explanation' = Meta Data - Data is stored in Fastmart Table. Contact Operations to change
+
+		annotation sourceColumnDbr = cal_cm_name
+
+	column 'Standard Last Partial Month End Date'
+		dataType: dateTime
+		displayFolder: 10 Customer Details\20 Data Refresh Dates
+		summarizeBy: none
+
+		annotation 'Business Description' = Month End Date of most recent data sent using the Standard 445 Calendar. Where a retailer sends full months ie no summarisation from days, this will be the same as the Last Complete Month
+
+		annotation 'Calculation Explanation' = Meta Data - Data is stored in Fastmart Table. Contact Operations to change
+
+		annotation sourceColumnDbr = cal_cm_end_date
+
+	column 'Standard Last Partial Week'
+		dataType: string
+		displayFolder: 10 Customer Details\20 Data Refresh Dates
+		summarizeBy: none
+
+		annotation 'Business Description' = Week Name of most recent data sent using the Standard 445 Calendar. Where a retailer sends full weeks ie no summarisation from days, this will be the same as the Last Complete Week
+
+		annotation 'Calculation Explanation' = Meta Data - Data is stored in Fastmart Table. Contact Operations to change
+
+		annotation sourceColumnDbr = cal_cw_name
+
+	column 'Standard Last Partial Week End Date'
+		dataType: dateTime
+		displayFolder: 10 Customer Details\20 Data Refresh Dates
+		summarizeBy: none
+
+		annotation 'Business Description' = Week End Date of most recent data sent using the Standard 445 Calendar. Where a retailer sends full weeks ie no summarisation from days, this will be the same as the Last Complete Week
+
+		annotation 'Calculation Explanation' = Meta Data - Data is stored in Fastmart Table. Contact Operations to change
+
+		annotation sourceColumnDbr = cal_cw_end_date
+
+	column 'Store Inventory Available Flag'
+		dataType: int64
+		formatString: 0
+		displayFolder: 10 Customer Details\40 Technical Data
+		summarizeBy: none
+
+		annotation 'Business Description' = Does the SSID include Inventory Data  1= Yes, 0 = No
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = STORE_INV_AVAIL_FLAG
+
+	column 'Store-Warehouse Linking Strategy'
+		dataType: string
+		displayFolder: 10 Customer Details\40 Technical Data
+		summarizeBy: none
+
+		annotation 'Business Description' = Store Warehouse Linking Strategy is given by a letter (S,A,P)for each linkage strategy, where;  S = [Store ID - Warhouse ID] table which uses the column "X" to link one store to one warehouse for all products, A = [Store ID - Warehouse ID - Warehouse Alignment Code] table linked to [Warehouse Alignment Code - Product ID] table which uses a code to group of products that have the same linkage, P = [Store ID - Warehouse ID - Product ID] table where the relationship for the linkage is given for all products. No letter for a customer means no linkage.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = STORE_WHSE_LINK_STRAT
+
+	column 'Values Include Sales Tax Flag'
+		dataType: int64
+		formatString: 0
+		displayFolder: 10 Customer Details\40 Technical Data
+		summarizeBy: none
+
+		annotation 'Business Description' = Does the SSID include Sales Tax in the Values  1= Yes, 0 = No
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = VALUES_INCL_SALES_TAX_FLAG
+
+	column 'Warehouse Inventory Available Flag'
+		dataType: int64
+		formatString: 0
+		displayFolder: 10 Customer Details\40 Technical Data
+		summarizeBy: none
+
+		annotation 'Business Description' = Does the SSID include Warehouse Inventory Data  1= Yes, 0 = No
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = WHSE_INV_AVAIL_FLAG
+
+	annotation connection = OLE_IMP
+
+	annotation dataStudioEditable = y
+
+	annotation fastTable = V10_Data_Provider
+
+	annotation fromClause = wmcaweekly.W_fm_cust_dim_vw fm_cust_dim_vw
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = wmcaweekly
+

@@ -1,0 +1,164 @@
+﻿table '22 Time Order Forecast'
+
+	column 'Aggregated Store Demand Forecast Version'
+		dataType: dateTime
+		summarizeBy: none
+
+		annotation 'Business Description' = The date that the warehouse Order Forecast was was first created or updated. There may be more than one version date for each Order Date as the order get updated and modified.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = forecast_ver_period_end_date
+
+	column 'Aggregated Store Demand Forecast Week End Date'
+		dataType: dateTime
+		summarizeBy: none
+
+		annotation 'Business Description' = The date the warehouse Order Forecast was created
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = forecast_order_end_date
+
+	column 'Customer Name (Time Order Forecast)'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = Name of Customer and Country eg "Walmart US". Assigned once during implementation setup. Can be changed by Operations via ticket.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = CUST_NAME
+
+	column 'Forecast Version Rank'
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+
+		annotation 'Business Description' = The order of forecast versions.  1 is the most recent forecast version.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = ORDR_VERS_DATE
+
+	column forecast_key
+		dataType: string
+		isHidden
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumnDbr = forecast_key
+
+	column 'Order Forecast Delivery Date'
+		dataType: dateTime
+		summarizeBy: none
+
+		annotation 'Business Description' = The date the warehouse Order Forecast is due for delivery
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = forecast_delivery_date
+
+	column 'Order Forecast Lag'
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+
+		annotation 'Business Description' = The number of weeks between the forecast version date and forecast sales date
+
+		annotation sourceColumnDbr = lag
+
+	column 'Order Forecast Latest Flag'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = Latest forecast version indicator
+
+		annotation sourceColumnDbr = latest_flag
+
+	column 'Order Forecast Order Date'
+		dataType: dateTime
+		summarizeBy: none
+
+		annotation 'Business Description' = The date the warehouse Order Forecast was created
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = forecast_order_end_date
+
+	column 'Order Forecast Version Date'
+		dataType: dateTime
+		summarizeBy: none
+
+		annotation 'Business Description' = The date that the warehouse Order Forecast was was first created or updated. There may be more than one version date for each Order Date as the order get updated and modified.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = forecast_ver_period_end_date
+
+	column 'Order Forecast Version Order (Desc)'
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+
+		annotation 'Business Description' = The order of forecast versions.  1 is the most recent forecast version.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = ORDR_VERS_DATE
+
+	column 'Order Forecast Version Week (445)'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = The week name for the date of the forecast using 445 calendar
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = FRCST_VERS_445_WK_NAME
+
+	column 'Order Forecast Version Week (Cust)'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = The week name for the date of the forecast using Customer calendar
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = FRCST_VERS_CUST_WK_NAME
+
+	column 'Order Forecasted Week Version Order'
+		dataType: int64
+		formatString: 0
+		displayFolder: Historical Forecast Versions
+		summarizeBy: none
+
+		annotation 'Business Description' = TO BE CONFIRMED: Number of Weeks into the past from the Forecast Version Date that forecast is for. 1 is most recent forecast, 2 is one that is a week old etc.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = ORDR_VERS_FRCST
+
+	column 'Source System ID (Time Order Forecast)'
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+
+		annotation 'Business Description' = Customer Unique ID - used for access control. Sssigned to each during implementation. It is unique identification number of retailer and cannot be changed without complete re-implementation.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = SRCE_SYS_ID
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V22_Time_Order_Forecast
+
+	annotation fromClause = fmnadaily.pos_order_forecast_dim_vw
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = fmnadaily
+

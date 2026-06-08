@@ -1,0 +1,34 @@
+﻿table '91 Item Type Code'
+
+	column attr_key
+		dataType: string
+		isHidden
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = attr_key
+
+	column 'Item Type Code'
+		dataType: string
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = Item_Type_Code
+
+	column 'Source System ID (Item Type Code)'
+		dataType: string
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = Source_System_ID_Item_Type_Code
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = v91_item_type_code
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = lumweekly
+

@@ -1,0 +1,272 @@
+﻿table F_OTIF
+	isHidden
+
+	column Cases_Deliver_Early_Qty
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation sourceColumn = Cases_Deliver_Early_Qty
+
+	column Cases_Deliver_Late_Qty
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation sourceColumn = Cases_Deliver_Late_Qty
+
+	column Cases_Deliver_On_Time_Qty
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation sourceColumn = Cases_Deliver_On_Time_Qty
+
+	column Cases_Ordered_Qty
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation sourceColumn = Cases_Ordered_Qty
+
+	column Cases_Unfilled_Qty
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation sourceColumn = Cases_Unfilled_Qty
+
+	column Custom_Measure_Real_052
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation sourceColumn = Custom_Measure_Real_052
+
+	column Custom_Measure_Real_054
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation sourceColumn = Custom_Measure_Real_054
+
+	column Custom_Measure_Real_055
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation sourceColumn = Custom_Measure_Real_055
+
+	column Custom_Measure_Real_056
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation sourceColumn = Custom_Measure_Real_056
+
+	column Custom_Measure_Real_057
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation sourceColumn = Custom_Measure_Real_057
+
+	column Custom_Measure_Real_058
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation sourceColumn = Custom_Measure_Real_058
+
+	column Custom_Measure_Real_059
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation sourceColumn = Custom_Measure_Real_059
+
+	column Custom_Measure_Real_061
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation sourceColumn = Custom_Measure_Real_061
+
+	column Custom_Measure_Real_062
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation sourceColumn = Custom_Measure_Real_062
+
+	column Custom_Measure_Real_063
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation sourceColumn = Custom_Measure_Real_063
+
+	column Custom_Measure_Real_064
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation sourceColumn = Custom_Measure_Real_064
+
+	column Custom_Measure_Real_065
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation sourceColumn = Custom_Measure_Real_065
+
+	column Custom_Measure_Real_066
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation sourceColumn = Custom_Measure_Real_066
+
+	column data_provider_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		displayFolder: 000 Dim Keys
+		summarizeBy: none
+
+		annotation sourceColumn = data_provider_key
+
+	column dp_time_key
+		dataType: int64
+		isHidden
+		displayFolder: 000 Dim Keys
+		summarizeBy: none
+
+		annotation sourceColumn = dp_time_key
+
+	column order_type_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = order_type_key
+
+	column 'OTIF Buyer'
+		dataType: string
+		isHidden
+
+		annotation sourceColumn = OTIF_Buyer
+
+	column 'OTIF Distribution Channel'
+		dataType: string
+		isHidden
+
+		annotation sourceColumn = OTIF_Distribution_Channel
+
+	column 'OTIF Event Code'
+		dataType: string
+		isHidden
+
+		annotation sourceColumn = OTIF_Event_Code
+
+	column 'OTIF MABD'
+		dataType: dateTime
+		isHidden
+
+		annotation sourceColumn = OTIF_MABD
+
+	column 'OTIF OMS PO Number'
+		dataType: string
+		isHidden
+
+		annotation sourceColumn = OTIF_OMS_PO_Number
+
+	column 'OTIF Order Date'
+		dataType: dateTime
+		isHidden
+
+		annotation sourceColumn = OTIF_Order_Date
+
+	column 'OTIF PO Line Number'
+		dataType: decimal
+		isHidden
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = OTIF_PO_Line_Number
+
+	column 'OTIF PO Number'
+		dataType: string
+		isHidden
+
+		annotation sourceColumn = OTIF_PO_Number
+
+	column 'OTIF Walmart Week'
+		dataType: string
+		isHidden
+
+		annotation sourceColumn = OTIF_Walmart_Week
+
+	column prod_key
+		dataType: int64
+		isHidden
+		displayFolder: 000 Dim Keys
+		summarizeBy: none
+
+		annotation sourceColumn = prod_key
+
+	column wh_key
+		dataType: int64
+		isHidden
+		displayFolder: 000 Dim Keys
+		summarizeBy: none
+
+		annotation sourceColumn = wh_key
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = VF_OTIF
+
+	annotation mode = import
+
+	annotation partCount = many
+
+	annotation schema = wmuspg
+

@@ -1,0 +1,827 @@
+﻿table '81 Store Calls'
+
+	column 'Action At Display'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call Actions Taken
+		summarizeBy: none
+
+		annotation 'Business Description' = Action taken at Display [1,0,Null].
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Action_At_Display
+
+	column 'Action At Shelf'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call Actions Taken
+		summarizeBy: none
+
+		annotation 'Business Description' = Action taken at shelf [1,0,Null].
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Action_At_Shelf
+
+	column 'Action At Shelf Create More Space'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call Actions Taken
+		summarizeBy: none
+
+		annotation 'Business Description' = Increased Facings or Create more space for product on shelf [1,0,Null].
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Action_At_Shelf_Create_More_Space
+
+	column 'Action At Shelf Tag Replaced'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call Actions Taken
+		summarizeBy: none
+
+		annotation 'Business Description' = Tag, also known as Shelf Edge Label was replaced [1,0,Null].
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Action_At_Shelf_Tag_Replaced
+
+	column 'Action Corrected System On Hand'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call Actions Taken
+		summarizeBy: none
+
+		annotation 'Business Description' = A correction to the On Hand inventory was made to the store system  [1,0,Null].
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Action_Corrected_System_On_Hand
+
+	column 'Action Corrected System Plannogram'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call Actions Taken
+		summarizeBy: none
+
+		annotation 'Business Description' = A correction to the store plannogram was made to the store system  [1,0,Null].
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Action_Corrected_System_Plannogram
+
+	column 'Action Display Marketing Materials'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call Actions Taken
+		summarizeBy: none
+
+		annotation 'Business Description' = Display was corrected to include Marketting Materials or display materials or packaging [1,0,Null].
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Action_Display_Marketing_Materials
+
+	column 'Action Display Relocated'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call Actions Taken
+		summarizeBy: none
+
+		annotation 'Business Description' = Display location was moved to correct (or better) loaction   [1,0,Null].
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Action_Display_Relocated
+
+	column 'Action Display Space Increased'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call Actions Taken
+		summarizeBy: none
+
+		annotation 'Business Description' = The display size was increased [1,0,Null].
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Action_Display_Space_Increased
+
+	column 'Action Fixed Fault'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call Actions Taken
+		summarizeBy: none
+
+		annotation 'Business Description' = Was the ActionSuccessful and the issue Fixed in the call
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Action_Fixed_Fault
+
+	column 'Action In System'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call Actions Taken
+		summarizeBy: none
+
+		annotation 'Business Description' = A correction was made to the store system  [1,0,Null].
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Action_In_System
+
+	column 'Action Not Taken'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call Actions Taken
+		summarizeBy: none
+
+		annotation 'Business Description' = No action was taken (Reasons are given in Cause)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Action_Not_Taken
+
+	column 'Action Other'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call Actions Taken
+		summarizeBy: none
+
+		annotation 'Business Description' = Action not on list was taken - see field auditor notes
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Action_Other
+
+	column 'Action Part Of Contract'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call Actions Taken
+		summarizeBy: none
+
+		annotation 'Business Description' = Does the contract expect the auditor to fix the issue 1 = Yes, 0 or Null = No
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Action_Part_Of_Contract
+
+	column 'Action Product Moved to Display'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call Actions Taken
+		summarizeBy: none
+
+		annotation 'Business Description' = Product was moved to the Dislay  [1,0,Null].
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Action_Product_Moved_to_Display
+
+	column 'Action Product Moved to Shelf'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call Actions Taken
+		summarizeBy: none
+
+		annotation 'Business Description' = Product was moved to the Shelf  [1,0,Null].
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Action_Product_Moved_to_Shelf
+
+	column 'Action Product Ordered'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call Actions Taken
+		summarizeBy: none
+
+		annotation 'Business Description' = Product was ordered by store for the shelf or display  [1,0,Null].
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Action_Product_Ordered
+
+	column 'Action Promised by Store'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call Actions Taken
+		summarizeBy: none
+
+		annotation 'Business Description' = Action Promised by store but not yet done
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Action_Promised_by_Store
+
+	column 'Action Promised by Store Date'
+		dataType: string
+		formatString: 0
+		displayFolder: Store Calls\Call Actions Taken
+		summarizeBy: none
+
+		annotation 'Business Description' = Date of action promised
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Action_Promised_by_Store_Date
+
+	column 'Action Worked Fault'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call Actions Taken
+		summarizeBy: none
+
+		annotation 'Business Description' = Was the Action Worked in the Call
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Action_Worked_Fault
+
+	column 'Alternative Available Denominator'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call End Observations
+		summarizeBy: none
+
+		annotation 'Business Description' = Enables a Customer or Country Specific Availability Calculation. This requries a Standard answer variation for that Customer or Country.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Alternative_Available_Denominator
+
+	column 'Alternative Available Numerator'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call End Observations
+		summarizeBy: none
+
+		annotation 'Business Description' = Enables a Customer or Country Specific Availability Calculation. This requries a Standard answer variation for that Customer or Country.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Alternative_Available_Numerator
+
+	column Answered
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call Question and Answer
+		summarizeBy: none
+
+		annotation 'Business Description' = Was question answered [1/0/Null] - normally 1, Use 0 to exclude this answer from any calculations e.g. an answer of "I didn�t have time to check this"
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Answered
+
+	column 'Call End Available Denominator'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call End Observations
+		summarizeBy: none
+
+		annotation 'Business Description' = Denominator for Availability calculation based on the End of Call observations post and fixes. Typically sum(Answered) minus sum(Product NOT Valid In Store). In some circumstances this might be the sum(Alert Correct). The logic is set in the Standard Answer table.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Call_End_Available_Denominator
+
+	column 'Call End Available Numerator'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call End Observations
+		summarizeBy: none
+
+		annotation 'Business Description' = Numerator for Availability calculation based on the End of Call observations post and fixes. Typically 1 if product is available although the Standard Answer may allow for different circumstances.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Call_End_Available_Numerator
+
+	column 'Call End Product Available'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call End Observations
+		summarizeBy: none
+
+		annotation 'Business Description' = Product was in the correct location [1/0] at end of shelf/display audit
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Call_End_Product_Available
+
+	column 'Call End Product Valid In Store'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call End Observations
+		summarizeBy: none
+
+		annotation 'Business Description' = Product is Valid in this Store at end of call. In WalMart terms this means the product is traited, valid & has no cross references to other products.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Call_End_Product_Valid_In_Store
+
+	column 'Call End Units On Hand Correct'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call End Observations
+		summarizeBy: none
+
+		annotation 'Business Description' = The inventory level is correct. The physical number of units on hand equals the system number of units on hand.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Call_End_Units_On_Hand_Correct
+
+	column 'Call ID'
+		dataType: string
+		formatString: 0
+		displayFolder: Store Calls
+		summarizeBy: none
+
+		annotation 'Business Description' = The ID for this store Call.  May not exist or may be a repetition of the Alert ID if it is a REA Alert driven store call.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Call_ID
+
+	column 'Call Organization Name'
+		dataType: string
+		displayFolder: Store Calls
+		summarizeBy: none
+
+		annotation 'Business Description' = The Name of the Vendor or Organisation carrying out the Audit. Eg Acosta for WalMart, Quri for NA, CPM for UK etc.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Call_Organization_Name
+
+	column 'Call Start Alert Correct'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call Start Observations
+		summarizeBy: none
+
+		annotation 'Business Description' = The Alert is True and there is an issue in this store
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Call_Start_Alert_Correct
+
+	column 'Call Start Available Denominator'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call Start Observations
+		summarizeBy: none
+
+		annotation 'Business Description' = Denominator for Availability calculation based on the Start of Call observations. Typically sum(Answered) minus sum(Product NOT Valid In Store). In some circumstances this might be the sum(Alert Correct). The logic is set in the Standard Answer table.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Call_Start_Available_Denominator
+
+	column 'Call Start Available Numerator'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call Start Observations
+		summarizeBy: none
+
+		annotation 'Business Description' = Numerator for Availability calculation based on the Start of Call observations. Typically 1 if product is available although the Standard Answer may allow for different circumstances.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Call_Start_Available_Numerator
+
+	column 'Call Start Product Available'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call Start Observations
+		summarizeBy: none
+
+		annotation 'Business Description' = Product was in the correct location [1/0] before shelf/display audit started i.e. product is on the shelf, or on the display. Use Call Location to see whether this is shelf or display or both (store wide)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Call_Start_Product_Available
+
+	column 'Call Start Product Valid In Store'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call Start Observations
+		summarizeBy: none
+
+		annotation 'Business Description' = Product is Valid in this Store. In WalMart terms this means the product is traited, valid & has no cross references to other products.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Call_Start_Product_Valid_In_Store
+
+	column 'Call Start Units On Hand Correct'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call Start Observations
+		summarizeBy: none
+
+		annotation 'Business Description' = The inventroy level is correct. The physical number of units on hand equals the system number of units on hand.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Call_Start_Units_On_Hand_Correct
+
+	column 'Call System Description'
+		dataType: string
+		displayFolder: Store Calls
+		summarizeBy: none
+
+		annotation 'Business Description' = The Name of the Vendor and Type of audit, with the client retail team e.g. Acosta OSA audit for WalMart or Quri On-shelf audit for USA SDO or CPM Promo Compliance Audit for UK Retail X
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Call_System_Description
+
+	column call_key
+		dataType: string
+		isHidden
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = call_key
+
+	column 'Cause - Display Was Up, Now removed'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call Cause Of Fault
+		summarizeBy: none
+
+		annotation 'Business Description' = The cause of the fault is that the store has now removed the display
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Cause_-_Display_Was_Up__Now_removed
+
+	column 'Cause - No Fault'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call Cause Of Fault
+		summarizeBy: none
+
+		annotation 'Business Description' = There was no fault, the product was available, any alert was a "false positive".
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Cause_-_No_Fault
+
+	column 'Cause - No Time to Fix'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call Cause Of Fault
+		summarizeBy: none
+
+		annotation 'Business Description' = The cause of the fault has not been discovered as there was insuffient time in the call to root cause.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Cause_-_No_Time_to_Fix
+
+	column 'Cause - Not Enough Product On Display'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call Cause Of Fault
+		summarizeBy: none
+
+		annotation 'Business Description' = The cause of the fault is that there is not enough product for the display either some units or missing or there is not enough product to continue the promotion
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Cause_-_Not_Enough_Product_On_Display
+
+	column 'Cause - Not Found - No System Information'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call Cause Of Fault
+		summarizeBy: none
+
+		annotation 'Business Description' = The cause of the fault has not been discovered as there was no access to the people or system to look at inventory or system settings
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Cause_-_Not_Found_-_No_System_Information
+
+	column 'Cause - Other'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call Cause Of Fault
+		summarizeBy: none
+
+		annotation 'Business Description' = The cause of the fault is not in the list� please use the notes to determine the cause
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Cause_-_Other
+
+	column 'Cause - Product in Back Room'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call Cause Of Fault
+		summarizeBy: none
+
+		annotation 'Business Description' = The cause of the fault is that the product was in the back room or warehouse of the store
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Cause_-_Product_in_Back_Room
+
+	column 'Cause - Product in Transit'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call Cause Of Fault
+		summarizeBy: none
+
+		annotation 'Business Description' = The cause of the fault is that the product has not yet arrived but is on the way.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Cause_-_Product_in_Transit
+
+	column 'Cause - Product in Wrong Place'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call Cause Of Fault
+		summarizeBy: none
+
+		annotation 'Business Description' = The cause of the fault is that the product was in the wrong place or out of reach in racks above the shelf
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Cause_-_Product_in_Wrong_Place
+
+	column 'Cause - Store'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call Cause Of Fault
+		summarizeBy: none
+
+		annotation 'Business Description' = The cause of the fault is in the store
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Cause_-_Store
+
+	column 'Cause - Store Not Aligned to Fix'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call Cause Of Fault
+		summarizeBy: none
+
+		annotation 'Business Description' = The cause of the fault has been discovered but the store is not aligned to fix it.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Cause_-_Store_Not_Aligned_to_Fix
+
+	column 'Cause - Store Refused Display'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call Cause Of Fault
+		summarizeBy: none
+
+		annotation 'Business Description' = The cause of the fault is that the store refuses to display this item
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Cause_-_Store_Refused_Display
+
+	column 'Cause - Supply Chain'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call Cause Of Fault
+		summarizeBy: none
+
+		annotation 'Business Description' = The cause of the fault is in the supply chain ie the replenishment system has a fault eg wrong inventory or system settings
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Cause_-_Supply_Chain
+
+	column 'Cause - System On Hand Wrong'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call Cause Of Fault
+		summarizeBy: none
+
+		annotation 'Business Description' = The cause of the fault is that the store system has the wrong On hand
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Cause_-_System_On_Hand_Wrong
+
+	column 'Cause - Tag Missing'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call Cause Of Fault
+		summarizeBy: none
+
+		annotation 'Business Description' = The cause of the fault is that the tag (shelf edge label) was missing or incorrect.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Cause_-_Tag_Missing
+
+	column 'Field Answer'
+		dataType: string
+		displayFolder: Store Calls\Call Question and Answer
+		summarizeBy: none
+
+		annotation 'Business Description' = Answer to the question asked in store on the mobile device (phone, tablet, PC, paper). May be I Local Language.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Field_Answer
+
+	column 'Field Answer ID'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call Question and Answer
+		summarizeBy: none
+
+		annotation 'Business Description' = ID of the answer to the question from the Mobile Device
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Field_Answer_ID
+
+	column 'Field Question'
+		dataType: string
+		displayFolder: Store Calls\Call Question and Answer
+		summarizeBy: none
+
+		annotation 'Business Description' = Question Asked on mobile device. It may be in Local language. It may be implicit and so the value may be blank.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Field_Question
+
+	column 'Field Question ID'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call Question and Answer
+		summarizeBy: none
+
+		annotation 'Business Description' = ID of the Question Asked locally
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Field_Question_ID
+
+	column 'Local Answer'
+		dataType: string
+		displayFolder: Store Calls\Call Question and Answer
+		summarizeBy: none
+
+		annotation 'Business Description' = Answer to the question asked translated into the Market or Retailers standard list of answers.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Local_Answer
+
+	column 'Local Answer ID'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call Question and Answer
+		summarizeBy: none
+
+		annotation 'Business Description' = Answer to the question asked translated into the Market or Retailers standard list of answers.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Local_Answer_ID
+
+	column 'Local Question'
+		dataType: string
+		displayFolder: Store Calls\Call Question and Answer
+		summarizeBy: none
+
+		annotation 'Business Description' = Question Asked locally. It may be in Local language. It may be implicit and so the value may be blank.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Local_Question
+
+	column 'Local Question ID'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call Question and Answer
+		summarizeBy: none
+
+		annotation 'Business Description' = ID of the Question Asked on the Mobile Device
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Local_Question_ID
+
+	column 'Location Display'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Location in Store
+		summarizeBy: none
+
+		annotation 'Business Description' = Answer refers to Display [1/0/Null]
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Location_Display
+
+	column 'Location Shelf'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Location in Store
+		summarizeBy: none
+
+		annotation 'Business Description' = Answer refers to Shelf [1/0/Null]
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Location_Shelf
+
+	column 'Location System'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Location in Store
+		summarizeBy: none
+
+		annotation 'Business Description' = Answer refers to Store or HQ System Settings  [1/0/Null] eg Units on Hand
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Location_System
+
+	column 'Standard Answer'
+		dataType: string
+		displayFolder: Store Calls\Call Question and Answer
+		summarizeBy: none
+
+		annotation 'Business Description' = Answer to the question asked translated into the Global standard list of answers in English language. This is mapped to the Call Answer Code (Mobile Device) and enables market wide or global wide analysis of audit data.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Standard_Answer
+
+	column 'Standard Answer ID'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call Question and Answer
+		summarizeBy: none
+
+		annotation 'Business Description' = Answer to the question asked translated into the Global standard list of answers. This is mapped to the Call Answer Code (Mobile Device) and enables market wide or global wide analysis of audit data.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Standard_Answer_ID
+
+	column 'Standard Question'
+		dataType: string
+		displayFolder: Store Calls\Call Question and Answer
+		summarizeBy: none
+
+		annotation 'Business Description' = Question Asked Global Description in English - this is mapped to the Cal Question Code (Mobile Device) and enables market wide or global wide analysis of audit data.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Standard_Question
+
+	column 'Standard Question ID'
+		dataType: int64
+		formatString: 0
+		displayFolder: Store Calls\Call Question and Answer
+		summarizeBy: none
+
+		annotation 'Business Description' = Question Asked Global ID - this is mapped to the Cal Question Code (Mobile Device) and enables market wide or global wide analysis of audit data.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Standard_Question_ID
+
+	column 'Standard Question Type'
+		dataType: string
+		displayFolder: Store Calls\Call Question and Answer
+		summarizeBy: none
+
+		annotation 'Business Description' = Business grouping of Call Questions eg REA Phantom Inventory, REA Promo Compliance, REA Dvoid, Shelf Audit
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Standard_Question_Type
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V81_Store_Calls
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = wmcadaily
+

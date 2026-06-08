@@ -1,0 +1,193 @@
+﻿table '62 Store Group'
+
+	column 'Customer Name (Store Group)'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = cust_name
+
+	column 'Source System ID (Store Group)'
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumnDbr = srce_sys_id
+
+	column 'Store Group Action'
+		dataType: string
+		displayFolder: 10 Store Group Detail
+		summarizeBy: none
+
+		annotation 'Business Description' = Description of what action can be taken or was taken eg Stock Forceout, or promotion Uplift expected, Test or Control Stores
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = action_desc
+
+	column 'Store Group Detail'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = seg_val
+
+	column 'Store Group Event End Date'
+		dataType: dateTime
+		displayFolder: 10 Store Group Detail
+		summarizeBy: none
+
+		annotation 'Business Description' = Analysis that uses this group for an Event can hold the End Date for that event. We call the time between the Start and the End Date the "During-Period".
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = dur_end_date
+
+	column 'Store Group Event Start Date'
+		dataType: dateTime
+		displayFolder: 10 Store Group Detail
+		summarizeBy: none
+
+		annotation 'Business Description' = Analysis that uses this group for an Event can hold the Start Date for that event. We call the time between the Start and the End Date the "During-Period".
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = dur_start_date
+
+	column 'Store Group Level'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = Second Level mechaninism for finding store clusters quickly by grouping the Name-Detail pairs into groups eg Distribution clusters, Demographic clusters etc.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = level_name
+
+	column 'Store Group Measure 1'
+		dataType: decimal
+		displayFolder: 10 Store Group Detail
+		summarizeBy: none
+
+		annotation sourceColumnDbr = attr_1
+
+	column 'Store Group Measure 2'
+		dataType: decimal
+		displayFolder: 10 Store Group Detail
+		summarizeBy: none
+
+		annotation sourceColumnDbr = attr_2
+
+	column 'Store Group Measure 3'
+		dataType: decimal
+		displayFolder: 10 Store Group Detail
+		summarizeBy: none
+
+		annotation sourceColumnDbr = attr_3
+
+	column 'Store Group Name'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = Name of the store group that is used to cluster stores. E.g. for clustering stores by demographics they might be clustered by their "Income Level". This is an output of the Store Clustering Tool or can be loaded via MasterMinder from a spreadsheet sent by a Retailer. This can also be used as a simple data garage for store level data.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = group_name
+
+	column 'Store Group Notes'
+		dataType: string
+		displayFolder: 10 Store Group Detail
+		summarizeBy: none
+
+		annotation 'Business Description' = Description of why the group exists eg for grouping in reports, for setting targets, for an event
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = notes_text
+
+	column 'Store Group Owner'
+		dataType: string
+		displayFolder: 10 Store Group Detail
+		summarizeBy: none
+
+		annotation 'Business Description' = email of the owner e.g. birch.jc
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = owner_name
+
+	column 'Store Group Post-Event End Date'
+		dataType: dateTime
+		displayFolder: 10 Store Group Detail
+		summarizeBy: none
+
+		annotation 'Business Description' = Analysis that uses this group for an Event can set a period after the Event Start Date called the "Post-Period".
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = post_end_date
+
+	column 'Store Group Post-Event Start Date'
+		dataType: dateTime
+		displayFolder: 10 Store Group Detail
+		summarizeBy: none
+
+		annotation 'Business Description' = Analysis that uses this group for an Event can set a period after the Event Start Date called the "Post-Period".
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = post_start_date
+
+	column 'Store Group Pre-Event End Date'
+		dataType: dateTime
+		displayFolder: 10 Store Group Detail
+		summarizeBy: none
+
+		annotation 'Business Description' = Analysis that uses this group for an Event can set a period prior to the Event Start Date called the "Pre-Period".
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = pre_end_date
+
+	column 'Store Group Pre-Event Start Date'
+		dataType: dateTime
+		displayFolder: 10 Store Group Detail
+		summarizeBy: none
+
+		annotation 'Business Description' = Analysis that uses this group for an Event can set a period prior to the Event Start Date called the "Pre-Period".
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = pre_start_date
+
+	column 'Store Group Type'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = Top Level mechaninism for finding store clusters quickly by grouping the Name-Detail pairs into groups eg Distribution clusters, Demographic clusters etc.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = type_name
+
+	column store_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumnDbr = site_key
+
+	annotation connection = OLE_IMP
+
+	annotation dataStudioEditable = y
+
+	annotation fastTable = V62_Store_Group
+
+	annotation fromClause = wmcadaily.D_site_group_dim_vw
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = wmcadaily
+

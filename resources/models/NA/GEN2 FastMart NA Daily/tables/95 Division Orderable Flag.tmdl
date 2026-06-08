@@ -1,0 +1,20 @@
+﻿table '95 Division Orderable Flag'
+
+	column 'Division Orderable Flag'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = Division Orderable Flag
+
+		annotation sourceColumn = Division_Orderable_Flag
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V95_Division_Orderable_Flag
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = fmnadaily
+

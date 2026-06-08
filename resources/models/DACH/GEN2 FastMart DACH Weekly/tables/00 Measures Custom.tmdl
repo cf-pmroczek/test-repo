@@ -1,0 +1,30 @@
+﻿table '00 Measures Custom'
+
+	measure 'Test Prod Measure' = BLANK () + BLANK () + BLANK () + BLANK () + BLANK () + BLANK ()
+		displayFolder: test_mesures_DataStudio_team
+
+		annotation comments = test measure for production deployment
+
+		annotation created_by = machowiak.gm@pg.com
+
+		annotation last_updated_by = jamrozy.b@pg.com
+
+	column '00 Measures Custom'
+		dataType: string
+		isHidden
+		summarizeBy: none
+
+		annotation 'Business Description' = Dummy
+
+		annotation sourceColumn = 00_Measures_Custom
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V00_Measures
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = dachweekly
+

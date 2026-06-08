@@ -1,0 +1,22 @@
+﻿table '80 PO Status'
+
+	column 'PO Status'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = Status of Purchase Order. E.g. WalMart uses - 'C' - Cancelled,  'A' - Active
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = PO_Status
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = v80_po_status
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = lumdaily
+

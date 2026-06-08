@@ -1,0 +1,18 @@
+﻿table '90 Backroom Inventory'
+
+	column 'Backroom Inventory'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumn = Backroom_Inventory
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V90_Backroom_Inventory
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = fmnadaily
+

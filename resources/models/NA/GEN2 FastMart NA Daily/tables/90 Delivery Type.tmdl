@@ -1,0 +1,30 @@
+﻿table '90 Delivery Type'
+
+	column 'Delivery Type Name'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumn = Delivery_Type_Name
+
+	column 'Delivery Type Number'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumn = Delivery_Type_Number
+
+	column Key
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumn = Key
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V90_Delivery_Type
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = fmnadaily
+

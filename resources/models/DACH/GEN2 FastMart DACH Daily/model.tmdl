@@ -1,0 +1,36 @@
+﻿model 'GEN2 FastMart DACH Daily'
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	defaultMeasure: '00 Measures'.DefaultMeasure
+
+annotation __TEdtr = 1
+
+annotation PBI_ProTooling = ["TMDL-Extension"]
+
+annotation schemaPrefix = dach
+
+ref table '00 Measures'
+ref table '00 Measures Custom'
+ref table '10 Data Provider'
+ref table '20 Time'
+ref table '21 Time Rolling (Cust)'
+ref table '21 Time Rolling (Mkt)'
+ref table '21 Time Rolling Lagged (Cust)'
+ref table '21 Time Rolling Lagged (Mkt)'
+ref table '31 Product'
+ref table '51 Warehouse'
+ref table '61 Store'
+ref table '61 Store National'
+ref table '71 Event'
+ref table '99 Slicer'
+ref table AT
+ref table AT_Roles
+ref table F_Num_Days
+ref table F_POS_S
+ref table F_POS_S_S0
+ref table F_POS_S_SBCC
+ref table F_POS_W
+ref table F_POS_W_W0
+ref table RLS_AT
+ref table RLS_USERS
+

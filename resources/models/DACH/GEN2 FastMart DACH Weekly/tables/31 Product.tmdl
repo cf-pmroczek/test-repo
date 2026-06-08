@@ -1,0 +1,1108 @@
+﻿table '31 Product'
+
+	column 'Antitrust Authorised'
+		dataType: string
+		displayFolder: 80 Product Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = Has the AntiTrust Manuafcturer and Private Label Flag been Authorised in MasterMinder - LEGAL REQUIREMENT FOR USER TO CONFIRM
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = antitrust_authorized_ind
+
+	column 'Antitrust Manufacturer Type'
+		dataType: string
+		displayFolder: 80 Product Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = Manufacturer Type (P&G or Competitor) used for AntiTrust Filtering - LEGAL REQUIREMENT THAT THIS IS 100% POPULATED outside USA
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = antitrust_mfgr_type_code
+
+	column 'Antitrust Private Label'
+		dataType: string
+		displayFolder: 80 Product Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = The Private Label Flag (or Sacrificial Private Label Flag) - LEGAL REQUIREMENT THAT THIS IS 100% POPULATED outside USA
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = antitrust_private_label_code
+
+	column 'Cust Effective Date'
+		dataType: dateTime
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation 'Business Description' = Date when this product first went live in the Retailer's stores or supply chain as shown in the Retailer's system
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = cust_prod_eff_date
+
+	column 'Cust GTIN'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation 'Business Description' = STANDARD BARCODE -  GTIN, Global Trade Item Number as registered with GS1, Global Standards 1 organisation (called UPC in NA, EAN elsewhere). This is essential to enable corss referencing with other types of data
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = item_gtin
+
+	column 'Cust Item Number'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation 'Business Description' = Customer's Item Number. The unique product number within the Retailer's system. The visible 1:1 with CPOS_PROD_ID
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = cust_item_num
+
+	column 'Cust Product Level 1'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation 'Business Description' = The Customer's Product Hierarchy.  Do not populate if you don�t have a level (if only 4 levels, just populate 6, 5, 4, 3)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = cust_prod_level_6_name
+
+	column 'Cust Product Level 2'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation 'Business Description' = The Customer's Product Hierarchy.  Do not populate if you don�t have a level (if only 4 levels, just populate 6, 5, 4, 3)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = cust_prod_level_5_name
+
+	column 'Cust Product Level 3'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation 'Business Description' = The Customer's Product Hierarchy.  Do not populate if you don�t have a level (if only 4 levels, just populate 6, 5, 4, 3)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = cust_prod_level_4_name
+
+	column 'Cust Product Level 4'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation 'Business Description' = The Customer's Product Hierarchy.  Do not populate if you don�t have a level (if only 4 levels, just populate 6, 5, 4, 3)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = cust_prod_level_3_name
+
+	column 'Cust Product Level 5'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation 'Business Description' = The Customer's Product Hierarchy.  Do not populate if you don�t have a level (if only 4 levels, just populate 6, 5, 4, 3)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = cust_prod_level_2_name
+
+	column 'Cust Product Level 6 Top'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation 'Business Description' = The Customer's Product Hierarchy. e.g. Walmart ("Health & Beauty"), Kroger (TBD), Target (TBD
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = cust_prod_level_1_name
+
+	column 'Cust Product Name'
+		dataType: string
+		displayFolder: 20 Customer Product View
+		summarizeBy: none
+
+		annotation 'Business Description' = STANDARD EXTERNAL PRODUCT NAME - This may be the customers own name for the product or a local language version of the english name.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = cust_prod_name
+
+	column 'Custom Product Attribute Text 01'
+		dataType: string
+		displayFolder: 90 Product Custom Attributes
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation sourceColumnDbr = customer_product_attribute_01_text
+
+	column 'Custom Product Attribute Text 02'
+		dataType: string
+		displayFolder: 90 Product Custom Attributes
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation sourceColumnDbr = customer_product_attribute_02_text
+
+	column 'Custom Product Attribute Text 05'
+		dataType: string
+		displayFolder: 90 Product Custom Attributes
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation sourceColumnDbr = customer_product_attribute_05_text
+
+	column 'Custom Product Attribute Text 06'
+		dataType: string
+		displayFolder: 90 Product Custom Attributes
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation sourceColumnDbr = customer_product_attribute_06_text
+
+	column 'Custom Product Attribute Text 14'
+		dataType: string
+		displayFolder: 90 Product Custom Attributes
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = customer_product_attribute_14_text
+
+	column 'Customer Name'
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumnDbr = cust_name
+
+	column data_provider_key
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumnDbr = data_provider_key
+
+	column 'Default Product Filter'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = This is a parameter for a Total Roll-Up calculated on the Application side
+
+		annotation sourceColumnDbr = case when upper(prod_dim_vw.`product_exclude_code`) in ('EXCLUDE','NORPT') then 'Exclude' else 'Include' end
+
+	column Form
+		dataType: string
+		displayFolder: 50 Product Attributes
+		summarizeBy: none
+
+		annotation 'Business Description' = The Form of the product according to the customer team - could be mapped to Product 158 SAP hierarchy
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = prod_form_name
+
+	column 'Item Depth'
+		dataType: decimal
+		formatString: #,##0.00
+		displayFolder: 70 Package Dimensions
+		summarizeBy: none
+
+		annotation 'Business Description' = P&G item Depth
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = item_depth
+
+	column 'Item Height'
+		dataType: decimal
+		formatString: #,##0.00
+		displayFolder: 70 Package Dimensions
+		summarizeBy: none
+
+		annotation 'Business Description' = P&G item height
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = item_height
+
+	column 'Item Width'
+		dataType: decimal
+		formatString: #,##0.00
+		displayFolder: 70 Package Dimensions
+		summarizeBy: none
+
+		annotation 'Business Description' = P&G item width
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = item_width
+
+	column 'Items per Case'
+		dataType: decimal
+		formatString: #,##0
+		displayFolder: 70 Package Dimensions
+		summarizeBy: none
+
+		annotation 'Business Description' = The quantity of Consumer Units (with the GTIN that is the product key) that are found in the Case that P&G ships to the Retailer warehouse. Set equal to the Inner Case Quantity if there is only one level of packaging
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = supplier_to_whs_outer_case_quantity
+
+	column 'Items per GTIN'
+		dataType: decimal
+		formatString: #,##0
+		displayFolder: 70 Package Dimensions
+		summarizeBy: none
+
+		annotation 'Business Description' = IF IN DOUBT USE THIS ONE - the quantity of Consumer Units (with the GTIN that is the product key) that are found in the Inner Case that the Retailer warehouse ships to the Store. This may be the same as the Case Quantity for products that only have one level or case around consumer units. Sometimes called a Shrink Wrap
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = whs_to_store_inner_case_quantity
+
+	column 'Market Brand'
+		dataType: string
+		displayFolder: 10 Market Product View
+		summarizeBy: none
+
+		annotation 'Business Description' = Internal P&G SMO (Market wide) product hierarchy name for Brands in a Category. Brand names should NOT include the Category name if there are Brands that corss categories. (from Hierarchy 5005 / Product 158 SAP Hierarchy / SMO chosen Heierarchy eg AC Nielsen)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = market_brand
+
+	column 'Market Brand Group'
+		dataType: string
+		isHidden
+		displayFolder: 10 Market Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr =
+				case
+				    when prod_dim_vw.`market_brand` in ('Head & Shoulders','Pantene','Ol _Spice','Aussie','Herbal Essences') then 'Beauty'
+				    when prod_dim_vw.`market_brand` in ('Gillette') then'Gillette'
+				    when prod_dim_vw.`market_brand` in ('Kukis (p&g)','Blend-a-med','Kukident (p&g)','Oral-b','Blend-a-dent') then 'Oral Care'
+				    when prod_dim_vw.`market_brand` in ('Braun') then'Braun'
+				    when prod_dim_vw.`market_brand` in ('Ariel','Lenor') then 'Fabric'
+				    when prod_dim_vw.`market_brand` in ('Swiffer','Mr.proper','Febreze','Antikal','Fairy') then 'Homecare'
+				    when prod_dim_vw.`market_brand` in ('Pampers') then 'Baby Care'
+				    when prod_dim_vw.`market_brand` in ('Clearblue','Always') then 'Fem Care'
+				    else prod_dim_vw.`market_brand` end
+
+	column 'Market Category'
+		dataType: string
+		displayFolder: 10 Market Product View
+		summarizeBy: none
+
+		annotation 'Business Description' = Internal P&G SMO (Market wide) product hierarchy name for the Category to which this brand belongs. (from Hierarchy 5005 / Product 158 SAP Hierarchy / SMO chosen Heierarchy eg AC Nielsen)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = market_category
+
+	column 'Market GTIN'
+		dataType: string
+		displayFolder: 10 Market Product View
+		summarizeBy: none
+
+		annotation 'Business Description' = STANDARD BARCODE -  GTIN, Global Trade Item Number as registered with GS1, Global Standards 1 organisation (called UPC in NA, EAN elsewhere). This is essential to enable corss referencing with other types of data
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = item_gtin
+
+	column 'Market Manufacturer'
+		dataType: string
+		displayFolder: 10 Market Product View
+		summarizeBy: none
+
+		annotation 'Business Description' = Product Manufacturer Name. Always use "Procter & Gamble" without a country qualifier e.g. Inc. Co. In future we will also want to standardise our main comptitor names to "Unilever" or "Kimberly Clark" etc
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = market_manufacturer
+
+	column 'Market Product Group'
+		dataType: string
+		displayFolder: 10 Market Product View
+		summarizeBy: none
+
+		annotation 'Business Description' = Internal P&G SMO (Market wide) product hierarchy name for grouping Products in a Brand. Sometimes called sub-Brand. Repeat the Brand name if not required. (from Hierarchy 5005 / Product 158 SAP Hierarchy / SMO chosen Heierarchy eg AC Nielsen)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = market_sub_brand
+
+	column 'Market Product Name'
+		dataType: string
+		displayFolder: 10 Market Product View
+		summarizeBy: none
+
+		annotation 'Business Description' = STANDARD INTERNAL PRODUCT NAME for P&G and competitor products it is a full and unique name to be used for the product with that GTIN. English language preferred but not essential. This may be populated from SAP 158 for P&G products and for competitor needs to be populated either from the customer's product description, a syndicator or by local experts.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = market_product_name
+
+	column 'Market Sector'
+		dataType: string
+		displayFolder: 10 Market Product View
+		summarizeBy: none
+
+		annotation 'Business Description' = Internal P&G SMO (Market wide) product hierarchy name for the Global Business Unit, now called Sector, to which this category belongs. (from Hierarchy 5005 / Product 158 SAP Hierarchy / SMO chosen Heierarchy eg AC Nielsen)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = market_sector
+
+	column 'Market Stat Unit Factor'
+		dataType: double
+		formatString: #,##0.00000
+		displayFolder: 10 Market Product View
+		summarizeBy: none
+
+		annotation 'Business Description' = Stat Unit Factor - this is used to calculate all SU measures. If missing it will cause a zero in the measure. Populted from Product 158 SAP Hierarchy. REPORT IMMEDIATELY IF THIS IS INCORRECT.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = market_stat_unit_factor
+
+	column 'Market Sub Brand Group'
+		dataType: string
+		isHidden
+		displayFolder: 10 Market Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr =
+				case
+				    when prod_dim_vw.`market_sub_brand` in ('Ariel Vollwaschmittel Fluessig/Gel 0-30 WL','Ariel Vollwaschmittel Fluessig/Gel 120+ WL','Ariel Vollwaschmittel Fluessig/Gel 31-46 WL','Ariel Vollwaschmittel Fluessig/Gel 47-79 WL','Ariel Vollwaschmittel Fluessig/Gel 80-119 WL') then 'Ariel Fluessig'
+				    when prod_dim_vw.`market_sub_brand` in ('Ariel Vollwaschmittel Fluessig Tabs 0-30 WL','Ariel Vollwaschmittel Fluessig Tabs 31-46 WL','Ariel Vollwaschmittel Fluessig Tabs 47-79 WL','Ariel Vollwaschmittel Fluessig Tabs 80-119 WL') then 'Ariel Pods'
+				    when prod_dim_vw.`market_sub_brand` in ('Ariel Vollwaschmittel Pulver/Kompakt 0-30 WL','Ariel Vollwaschmittel Pulver/Kompakt 120+ WL','Ariel Vollwaschmittel Pulver/Kompakt 31-46 WL','Ariel Vollwaschmittel Pulver/Kompakt 47-79 WL','Ariel Vollwaschmittel Pulver/Kompakt 80-119 WL') then 'Ariel Powder'
+				    else prod_dim_vw.`market_sub_brand` end
+
+	column 'Market Sub Category'
+		dataType: string
+		displayFolder: 10 Market Product View
+		summarizeBy: none
+
+		annotation 'Business Description' = Internal P&G SMO (Market wide) product hierarchy name for grouping Brands in a Category. Repeat the Category name if not required. (from Hierarchy 5005 / Product 158 SAP Hierarchy / SMO chosen Heierarchy eg AC Nielsen)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = market_sub_category
+
+	column 'Market Sub Sector'
+		dataType: string
+		displayFolder: 10 Market Product View
+		summarizeBy: none
+
+		annotation 'Business Description' = Internal P&G SMO (Market wide) product hierarchy name for grouping categories in a Sector (GBU). Repeat the Sector (GBU) name if not required. (from Hierarchy 5005 / Product 158 SAP Hierarchy / SMO chosen Heierarchy eg AC Nielsen)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = market_sub_sector
+
+	column 'MasterMinder Create Date'
+		dataType: dateTime
+		displayFolder: 80 Product Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = Date item created in ADW <--- Original was not in ADW it was customer driven?
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = create_date
+
+	column 'MasterMinder Last Updated Date'
+		dataType: dateTime
+		displayFolder: 80 Product Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = Date item last updated in ADW
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = update_date
+
+	column 'MasterMinder Product ID'
+		dataType: string
+		displayFolder: 80 Product Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = The Product Key used by the system for a product to link it to the measures. In ADW it is called the CPOS_PROD_ID
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = prod_id
+
+	column 'Number of Item per Case'
+		dataType: string
+		displayFolder: 90 Product Custom Attributes
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = customer_product_attribute_16_text
+
+	column 'Parent Barcode'
+		dataType: string
+		displayFolder: 80 Product Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = Barcode of the Parent Item - all items in the same group will have the same barcode
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = parent_bar_code
+
+	column 'Parent Item Number'
+		dataType: string
+		displayFolder: 80 Product Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = WARNING This is NOT the same as Cust Parent Number. It is a P&G modified version of the Cust Parent Number or is completely populated by P&G people. It groups similar products together. E.g. those that over time replaced each other as packaging changes, weight changes, formula changes were launched.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = parent_item_number
+
+	column 'PG Std Brand'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View
+		summarizeBy: none
+
+		annotation 'Business Description' = Internal P&G SMO (Market wide) product hierarchy name for Brands in a Category. Brand names should NOT include the Category name if there are Brands that corss categories. (from Hierarchy 5005 / Product 158 SAP Hierarchy / SMO chosen Heierarchy eg AC Nielsen)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = corp_brand_name
+
+	column 'PG Std Brand (Hier)'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View\10 P&G Std Hierarchy
+		summarizeBy: none
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = corporate_brand_in_hierarchy
+
+	column 'PG Std Brand Detail (Hier)'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View\10 P&G Std Hierarchy
+		summarizeBy: none
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = corporate_brand_detail_in_hierarchy
+
+	column 'PG Std Brand Element (Hier)'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View\10 P&G Std Hierarchy
+		summarizeBy: none
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = corporate_brand_element_in_hierarchy
+
+	column 'PG Std Case GTIN Code'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = corp_case_gtin
+
+	column 'PG Std Category'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View
+		summarizeBy: none
+
+		annotation 'Business Description' = Internal P&G SMO (Market wide) product hierarchy name for the Category to which this brand belongs. (from Hierarchy 5005 / Product 158 SAP Hierarchy / SMO chosen Heierarchy eg AC Nielsen)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = corp_category_name
+
+	column 'PG Std Category (Hier)'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View\10 P&G Std Hierarchy
+		summarizeBy: none
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = corporate_category_in_hierarchy
+
+	column 'PG Std Form'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View
+		summarizeBy: none
+
+		annotation 'Business Description' = Internal P&G SMO (Market wide) product hierarchy name forThe Form of the product (from Hierarchy 5005 / Product 158 SAP Hierarchy / SMO chosen Heierarchy eg AC Nielsen)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = corp_form_name
+
+	column 'PG Std Form (Hier)'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View\10 P&G Std Hierarchy
+		summarizeBy: none
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = corporate_global_form_in_hierarchy
+
+	column 'PG Std FPC'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = corp_fpc
+
+	column 'PG Std Freq of Use'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = corp_freq_of_use_val
+
+	column 'PG Std GTIN'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View
+		summarizeBy: none
+
+		annotation 'Business Description' = STANDARD BARCODE -  GTIN, Global Trade Item Number as registered with GS1, Global Standards 1 organisation (called UPC in NA, EAN elsewhere). This is essential to enable corss referencing with other types of data
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = corp_item_gtin
+
+	column 'PG Std Life Cycle Stage'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = corp_prod_lifecycle_stage_name
+
+	column 'PG Std Manufacturer'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View
+		summarizeBy: none
+
+		annotation 'Business Description' = Product Manufacturer Name. Always use "Procter & Gamble" without a country qualifier e.g. Inc. Co. In future we will also want to standardise our main comptitor names to "Unilever" or "Kimberly Clark" etc
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = corp_company_name
+
+	column 'PG Std Price Tier'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = corp_price_tier_positioning_name
+
+	column 'PG Std Product Form Detail'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = corp_form_detail_name
+
+	column 'PG Std Product Form Group'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = corp_form_group_name
+
+	column 'PG Std Product Name'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View
+		summarizeBy: none
+
+		annotation 'Business Description' = STANDARD INTERNAL PRODUCT NAME for P&G and competitor products it is a full and unique name to be used for the product with that GTIN. English language preferred but not essential. This may be populated from SAP 158 for P&G products and for competitor needs to be populated either from the customer's product description, a syndicator or by local experts.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = corp_prod_name
+
+	column 'PG Std Product Size'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = corp_prod_size_val
+
+	column 'PG Std Product Tier'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = corp_tier_name
+
+	column 'PG Std Product Usage'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = corp_usage_name
+
+	column 'PG Std Scent Detail'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = corp_flavor_scent_detail_name
+
+	column 'PG Std Scent Group'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = corp_flavor_scent_group_name
+
+	column 'PG Std Sector'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View
+		summarizeBy: none
+
+		annotation 'Business Description' = Internal P&G SMO (Market wide) product hierarchy name for the Global Business Unit, now called Sector, to which this category belongs. (from Hierarchy 5005 / Product 158 SAP Hierarchy / SMO chosen Heierarchy eg AC Nielsen)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = corp_sector_name
+
+	column 'PG Std Sector (Hier)'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View\10 P&G Std Hierarchy
+		summarizeBy: none
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = corporate_sector_in_hierarchy
+
+	column 'PG Std Segment'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = corp_segment_name
+
+	column 'PG Std Segment (Hier)'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View\10 P&G Std Hierarchy
+		summarizeBy: none
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = corporate_segment_in_hierarchy
+
+	column 'PG Std Stat Factor'
+		dataType: double
+		formatString: #,##0.000000
+		displayFolder: 40 P&G Standard Product View
+		summarizeBy: none
+
+		annotation sourceColumnDbr = corp_stat_unit_qty
+
+	column 'PG Std Sub Brand'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View
+		summarizeBy: none
+
+		annotation 'Business Description' = Internal P&G SMO (Market wide) product hierarchy name for grouping Products in a Brand. Sometimes called sub-Brand. Repeat the Brand name if not required. (from Hierarchy 5005 / Product 158 SAP Hierarchy / SMO chosen Heierarchy eg AC Nielsen)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = corp_sub_brand_name
+
+	column 'PG Std Sub Sector'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View
+		summarizeBy: none
+
+		annotation 'Business Description' = Internal P&G SMO (Market wide) product hierarchy name for grouping categories in a Sector (GBU). Repeat the Sector (GBU) name if not required. (from Hierarchy 5005 / Product 158 SAP Hierarchy / SMO chosen Heierarchy eg AC Nielsen)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = corp_sub_sector_name
+
+	column 'PG Std Sub Sector (Hier)'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View\10 P&G Std Hierarchy
+		summarizeBy: none
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = corporate_sub_sector_in_hierarchy
+
+	column 'PG Std Total Products (Hier)'
+		dataType: string
+		displayFolder: 40 P&G Standard Product View\10 P&G Std Hierarchy
+		summarizeBy: none
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = corporate_product_name_in_hierarchy
+
+	column Print/Segment1
+		dataType: string
+		displayFolder: 50 Product Attributes\10 Category Specific
+		summarizeBy: none
+
+		annotation 'Business Description' = Tissue - Type of print on paper towels / napkins
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = print
+
+	column prod_key
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumnDbr = prod_key
+
+	column 'Product Depth'
+		dataType: string
+		displayFolder: 90 Product Custom Attributes
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = customer_product_attribute_15_text
+
+	column 'Product Height'
+		dataType: string
+		displayFolder: 90 Product Custom Attributes
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = customer_product_attribute_04_text
+
+	column 'Product Status'
+		dataType: string
+		displayFolder: 90 Product Custom Attributes
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = customer_product_attribute_03_text
+
+	column 'Product Width'
+		dataType: string
+		displayFolder: 90 Product Custom Attributes
+		summarizeBy: none
+
+		annotation 'Business Description' = Custom Attributes for your retailer. PLEASE SET AN ALIAS if you use these.  Meaning may vary by retailer and category within the retailer
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = customer_product_attribute_17_text
+
+	column 'Report Exclude Flag'
+		dataType: string
+		displayFolder: 80 Product Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = Used to enable or disable a product in a report. Generic (anyone can use this) so don�t expect that you have exclusive use of this flag. Other people may overwrite it unless a team agrees the rules of use.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = product_exclude_code
+
+	column 'Roll Equivalency/Segment2'
+		dataType: string
+		displayFolder: 50 Product Attributes\10 Category Specific
+		summarizeBy: none
+
+		annotation 'Business Description' = Tissue
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = roll_equivalency
+
+	column 'Roll Life/Segment3'
+		dataType: string
+		displayFolder: 50 Product Attributes\10 Category Specific
+		summarizeBy: none
+
+		annotation 'Business Description' = Tissue
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = roll_life
+
+	column 'Sales Brand'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation 'Business Description' = Internal Customer Team product hierarchy name for Brands in a Category. Brand names should NOT include the Category name if there are Brands that corss categories.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = brand_name
+
+	column 'Sales Category'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation 'Business Description' = Internal Customer Team product hierarchy name for the Category to which this brand belongs.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = category_name
+
+	column 'Sales GTIN'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation 'Business Description' = STANDARD BARCODE -  GTIN, Global Trade Item Number as registered with GS1, Global Standards 1 organisation (called UPC in NA, EAN elsewhere). This is essential to enable corss referencing with other types of data
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = item_gtin
+
+	column 'Sales Manufacturer'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation 'Business Description' = Product Manufacturer Name. Always use "Procter & Gamble" without a country qualifier e.g. Inc. Co. In future we will also want to standardise our main comptitor names to "Unilever" or "Kimberly Clark"
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = company_name
+
+	column 'Sales Product Family'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation 'Business Description' = Internal Customer Team product hierarchy name for grouping Products in a Brand. Sometimes called sub-Brand. Repeat the Brand name if not required.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = sub_brand_name
+
+	column 'Sales Product Family GTIN'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation 'Business Description' = WARNING This is NOT the same as Cust Parent Number. It is a P&G modified version of the Cust Parent Number or is completely populated by P&G people. It groups similar products together. E.g. those that over time replaced each other as packaging changes, weight changes, formula changes were launched.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = parent_item_number
+
+	column 'Sales Product Name'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation 'Business Description' = STANDARD INTERNAL PRODUCT NAME for P&G and competitor products it is a full and unique name to be used for the product with that GTIN. English language preferred but not essential. This may be populated from SAP 158 for P&G products and for competitor needs to be populated either from the customer's product description, a syndicator or by local experts.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = prod_name
+
+	column 'Sales Sector'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation 'Business Description' = Internal Customer Team product hierarchy name for the Global Business Unit, now called Sector, to which this category belongs.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = sector_name
+
+	column 'Sales Sub Category'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation 'Business Description' = Internal Customer Team product hierarchy name for grouping Brands in a Category. Repeat the Category name if not required.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = sub_category_name
+
+	column 'Sales Sub Sector'
+		dataType: string
+		displayFolder: 30 Sales Team Product View
+		summarizeBy: none
+
+		annotation 'Business Description' = Internal Customer Team product hierarchy name for grouping categories in a Sector (GBU). Repeat the Sector (GBU) name if not required.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = sub_sector_name
+
+	column Segment
+		dataType: string
+		displayFolder: 50 Product Attributes
+		summarizeBy: none
+
+		annotation 'Business Description' = Product Segment. It can be used group products or brands and the logic of the segment varies by category. This is used very differently across customers so there is no unique definition.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = segment_name
+
+	column 'Sheet Type/Segment4'
+		dataType: string
+		displayFolder: 50 Product Attributes\10 Category Specific
+		summarizeBy: none
+
+		annotation 'Business Description' = Tissue
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = sheet_type
+
+	column Size
+		dataType: string
+		displayFolder: 50 Product Attributes
+		summarizeBy: none
+
+		annotation 'Business Description' = must be a real value i.e. A number
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = size
+
+	column 'Size Description'
+		dataType: string
+		displayFolder: 50 Product Attributes
+		summarizeBy: none
+
+		annotation 'Business Description' = Size Description with a number and its unit of measure e.g. 250ml, 8oz, 3eaches
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = size_description
+
+	column 'Size Unit of Measure'
+		dataType: string
+		displayFolder: 50 Product Attributes
+		summarizeBy: none
+
+		annotation 'Business Description' = Size Unit Of Measure e.g. ml, oz, eaches
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = size_unit_of_measure
+
+	column 'Source System ID'
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumnDbr = srce_sys_id
+
+	column 'Stat Unit Factor'
+		dataType: double
+		formatString: #,##0.00000
+		displayFolder: 80 Product Status and Stats
+		summarizeBy: none
+
+		annotation 'Business Description' = Stat Unit Factor (SUF) used to calculate stat volume.  Comes from Prod 158 SAP Hierarchy - should be 100% popuated for P&G products and teams can set their own policy for Competitor products.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = stat_unit_factor
+
+	column 'Sub Segment'
+		dataType: string
+		displayFolder: 50 Product Attributes
+		summarizeBy: none
+
+		annotation 'Business Description' = A way of grouping products that make up a product segment. This is used very differently across customers so there is no unique definition.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = sales_team_sub_segment
+
+	column Thickness/Segment5
+		dataType: string
+		displayFolder: 50 Product Attributes\10 Category Specific
+		summarizeBy: none
+
+		annotation 'Business Description' = Tissue
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = thickness
+
+	column 'Total Business'
+		dataType: string
+		displayFolder: 00 Total Business
+		summarizeBy: none
+
+		annotation 'Business Description' = This is a parameter for a Total Roll-Up calculated on the Application side
+
+		annotation sourceColumnDbr = 'Total Business'
+
+	column Variety
+		dataType: string
+		displayFolder: 50 Product Attributes
+		summarizeBy: none
+
+		annotation 'Business Description' = Product Variety used to show consumer noticeable variants of a product. For example Shampoo regime, Laundry Fragrance, price or quality tiering. Used across categories but might have different meaning in each category eg. Colour for Cosmetics, Scent for Laundry, Hair type for Haircare.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumnDbr = variety
+
+	annotation connection = OLE_IMP
+
+	annotation dataStudioEditable = y
+
+	annotation fastTable = V31_Product
+
+	annotation fromClause = dachweekly.W_prod_dim_vw prod_dim_vw
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation RLS_filter_statement = '31 Product'[Source System ID] in {SSID}
+
+	annotation schema = dachweekly
+

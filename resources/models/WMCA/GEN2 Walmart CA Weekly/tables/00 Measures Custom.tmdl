@@ -1,0 +1,21 @@
+﻿table '00 Measures Custom'
+
+	column '00 Measures Custom'
+		dataType: string
+		isHidden
+		summarizeBy: none
+
+		annotation 'Business Description' = Dummy
+
+		annotation sourceColumn = 00_Measures_Custom
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V00_Measures
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = wmcaweekly
+

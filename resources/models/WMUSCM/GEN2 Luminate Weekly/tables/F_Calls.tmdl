@@ -1,0 +1,305 @@
+﻿table F_Calls
+	isHidden
+
+	column 'Action Fixed Fault'
+		dataType: int64
+		isHidden
+		formatString: 0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Was the ActionSuccessful and the issue Fixed in the call
+
+		annotation sourceColumn = Action_Fixed_Fault
+
+	column 'Action Worked Fault'
+		dataType: int64
+		isHidden
+		formatString: 0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Was the Action Worked in the Call
+
+		annotation sourceColumn = Action_Worked_Fault
+
+	column Answered
+		dataType: int64
+		isHidden
+		formatString: 0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Was question answered [1/0/Null] - normally 1, Use 0 to exclude this answer from any calculations e.g. an answer of "I didn�t have time to check this"
+
+		annotation sourceColumn = Answered
+
+	column 'Call Date'
+		dataType: dateTime
+		isHidden
+		displayFolder: 000 Dim Keys
+
+		annotation 'Business Description' = The Date that the Call to the store was made. This is a duplicate of "Date" in the Time diemsion.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Call_Date
+
+	column 'Call End Available Denominator'
+		dataType: int64
+		isHidden
+		formatString: 0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Denominator for Availability calculation based on the End of Call observations post and fixes. Typically sum(Answered) minus sum(Product NOT Valid In Store). In some circumstances this might be the sum(Alert Correct). The logic is set in the Standard Answer table.
+
+		annotation sourceColumn = Call_End_Available_Denominator
+
+	column 'Call End Available Numerator'
+		dataType: int64
+		isHidden
+		formatString: 0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Numerator for Availability calculation based on the End of Call observations post and fixes. Typically 1 if product is available although the Standard Answer may allow for different circumstances.
+
+		annotation sourceColumn = Call_End_Available_Numerator
+
+	column 'Call Latitude'
+		dataType: decimal
+		isHidden
+		formatString: #,##0.0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Latitude  at time of call - 0t needed if all stores have longitude populated
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Call_Latitude
+
+	column 'Call Longitude'
+		dataType: decimal
+		isHidden
+		formatString: #,##0.0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Longditude at time of call - 0t needed if all stores have longitude populated
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Call_Longitude
+
+	column 'Call Recorded Date'
+		dataType: dateTime
+		isHidden
+		displayFolder: 000 Dim Keys
+
+		annotation 'Business Description' = Date that call is recorded onto system
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Call_Recorded_Date
+
+	column 'Call Start Alert Correct'
+		dataType: int64
+		isHidden
+		formatString: 0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = The Alert is True and there is an issue in this store
+
+		annotation sourceColumn = Call_Start_Alert_Correct
+
+	column 'Call Start Available Denominator'
+		dataType: int64
+		isHidden
+		formatString: 0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Denominator for Availability calculation based on the Start of Call observations. Typically sum(Answered) minus sum(Product NOT Valid In Store). In some circumstances this might be the sum(Alert Correct). The logic is set in the Standard Answer table.
+
+		annotation sourceColumn = Call_Start_Available_Denominator
+
+	column 'Call Start Available Numerator'
+		dataType: int64
+		isHidden
+		formatString: 0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Numerator for Availability calculation based on the Start of Call observations. Typically 1 if product is available although the Standard Answer may allow for different circumstances.
+
+		annotation sourceColumn = Call_Start_Available_Numerator
+
+	column 'Call Start Product Valid In Store'
+		dataType: int64
+		isHidden
+		formatString: 0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Product is Valid in this Store. In WalMart terms this means the product is traited, valid & has no cross references to other products.
+
+		annotation sourceColumn = Call_Start_Product_Valid_In_Store
+
+	column 'Call Time'
+		dataType: dateTime
+		isHidden
+		displayFolder: 000 Dim Keys
+
+		annotation 'Business Description' = The Time that the Call to the store was made
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Call_Time
+
+	column call_key
+		dataType: string
+		isHidden
+		formatString: 0
+		displayFolder: 000 Dim Keys
+		summarizeBy: none
+
+		annotation sourceColumn = call_key
+
+	column data_provider_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		displayFolder: 000 Dim Keys
+		summarizeBy: none
+
+		annotation sourceColumn = data_provider_key
+
+	column data_provider_key_part
+		dataType: string
+		isHidden
+		formatString: 0
+		displayFolder: 000 Dim Keys
+		summarizeBy: none
+
+		annotation sourceColumn = data_provider_key_part
+
+	column day_date
+		dataType: dateTime
+		isHidden
+		displayFolder: 000 Dim Keys
+
+		annotation sourceColumn = day_date
+
+	column dp_time_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		displayFolder: 000 Dim Keys
+		summarizeBy: none
+
+		annotation sourceColumn = dp_time_key
+
+	column 'Event ID'
+		dataType: string
+		isHidden
+		displayFolder: 000 Dim Keys
+
+		annotation 'Business Description' = Not yet implemented.
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = Event_ID
+
+	column 'Local Question ID'
+		dataType: int64
+		isHidden
+		formatString: 0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = ID of the Question Asked on the Mobile Device
+
+		annotation sourceColumn = Local_Question_ID
+
+	column 'Location Display'
+		dataType: int64
+		isHidden
+		formatString: 0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Answer refers to Display [1/0/Null]
+
+		annotation sourceColumn = Location_Display
+
+	column 'Location Shelf'
+		dataType: int64
+		isHidden
+		formatString: 0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Answer refers to Shelf [1/0/Null]
+
+		annotation sourceColumn = Location_Shelf
+
+	column month_num_part
+		dataType: int64
+		isHidden
+		formatString: 0
+		displayFolder: 000 Dim Keys
+		summarizeBy: none
+
+		annotation sourceColumn = month_num_part
+
+	column pict_retail_exec_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		displayFolder: 000 Dim Keys
+		summarizeBy: none
+
+		annotation sourceColumn = pict_retail_exec_key
+
+	column prod_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		displayFolder: 000 Dim Keys
+		summarizeBy: none
+
+		annotation sourceColumn = prod_key
+
+	column 'Standard Answer ID'
+		dataType: int64
+		isHidden
+		formatString: 0
+		isAvailableInMdx: false
+		displayFolder: 000 Measures
+
+		annotation 'Business Description' = Question Asked Global ID - this is mapped to the Cal Question Code (Mobile Device) and enables market wide or global wide analysis of audit data.
+
+		annotation sourceColumn = Standard_Answer_ID
+
+	column store_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		displayFolder: 000 Dim Keys
+		summarizeBy: none
+
+		annotation sourceColumn = store_key
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = vf_calls
+
+	annotation mode = import
+
+	annotation partCount = many
+
+	annotation schema = lum
+

@@ -1,0 +1,38 @@
+﻿table RLS_AT
+	isHidden
+
+	column Catman
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumn = Catman
+
+	column CatmanRegular
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+
+		annotation sourceColumn = CatmanRegular
+
+	column Regular
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumn = Regular
+
+	column user_name
+		dataType: string
+		summarizeBy: none
+
+		annotation sourceColumn = user_name
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = VRLS_AT
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = dachweekly
+

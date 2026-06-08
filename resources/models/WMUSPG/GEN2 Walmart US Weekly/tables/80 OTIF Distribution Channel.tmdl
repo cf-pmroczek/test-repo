@@ -1,0 +1,22 @@
+﻿table '80 OTIF Distribution Channel'
+
+	column 'OTIF Distribution Channel'
+		dataType: string
+		summarizeBy: none
+
+		annotation 'Business Description' = Number assigned to the Purchase Order. Watchout: some customers reuse Order numbers after a period of time e.g. Walmart reuses POs after 1 year but they are unique for that year (rolling 52 weeks)
+
+		annotation 'Calculation Explanation' = Base Data - Data is pulled from ADW Database
+
+		annotation sourceColumn = OTIF_Distribution_Channel
+
+	annotation connection = OLE_IMP
+
+	annotation fastTable = V80_OTIF_Distribution_Channel
+
+	annotation mode = import
+
+	annotation partCount = one
+
+	annotation schema = wmuspgweekly
+
